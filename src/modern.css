@@ -1095,3 +1095,11 @@ hr.container { box-sizing: border-box; padding: 0; }
 .trial-success-wa { font-weight: 400; color: var(--ink-mute); }
 .trial-whatsapp { background: #1e8e4f; border-color: #1e8e4f; font-weight: 700; }
 .trial-whatsapp:hover { background: #17733f; border-color: #17733f; }
+
+/* Home key facts: stacked on phones. A wider table widens the whole page and pushes the menu button off screen */
+.facts-table td { overflow-wrap: anywhere; }
+@media (max-width: 575.98px) {
+    .facts-table, .facts-table tbody, .facts-table tr, .facts-table th, .facts-table td { display: block; width: 100% !important; }
+    .facts-table th { border-bottom: 0; padding-bottom: 0; }
+    .facts-table td { border-top: 0; }
+}

@@ -181,7 +181,7 @@ export default function Home() {
             <div className="container section-padding pb-0">
                 <h2 className="h3 font-weight-bold mb-3">{t('facts.title')}</h2>
                 <p className="lead">{t('seo.entity_description')}</p>
-                <table className="table table-sm">
+                <table className="table table-sm facts-table">
                     <tbody>
                         {['what', 'founded', 'fed', 'address', 'contact', 'classes', 'fees', 'play', 'events'].map((key) => (
                             <tr key={key}>
