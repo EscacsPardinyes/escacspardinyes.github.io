@@ -48,8 +48,8 @@ export default function School() {
                         <div className="success-badge mb-5 p-3 rounded" style={{ background: 'rgba(255, 193, 7, 0.15)', border: '1px solid #ffc107' }}>
                             <span className="h6 mb-0 text-dark d-flex align-items-center flex-wrap justify-content-center">
                                 <i className="fas fa-trophy text-warning mr-2 animate-pulse"></i>
-                                <strong>Èxit recent:</strong>&nbsp;Campions Sub-10 i Sub-20 a la Minicopa 2026! 🏆 
-                                <Link to="/noticies/minicopa-territorial-lleida-2026" className="ml-2 text-primary font-weight-bold" style={{ textDecoration: 'underline' }}>Llegir més</Link>
+                                <strong>{t('schoolpage.success_label')}</strong>&nbsp;{t('schoolpage.success')} 
+                                <Link to="/noticies/minicopa-territorial-lleida-2026" className="ml-2 text-primary font-weight-bold" style={{ textDecoration: 'underline' }}>{t('schoolpage.read_more')}</Link>
                             </span>
                         </div>
 
@@ -67,7 +67,7 @@ export default function School() {
                                     <p className="mb-0 h6 text-danger font-weight-bold">
                                         <i className="fas fa-exclamation-triangle mr-2"></i>
                                         {t('school.warning')}
-                                        <Link to="/federat" className="ml-2 text-danger" style={{textDecoration: 'underline'}}>Més info</Link>
+                                        <Link to="/federat" className="ml-2 text-danger" style={{textDecoration: 'underline'}}>{t('schoolpage.more_info')}</Link>
                                     </p>
                                 </div>
                             </div>

@@ -95,12 +95,12 @@ export default function TorneigGMMIAugost() {
                 <div className="row">
                     <div className="col-lg-6 mb-4 mb-lg-0 text-center">
                         <img src={posterImg}
-                            alt="Cartell oficial del Torneig de Setmana Santa 2027"
+                            alt={t('gmmi27.poster_alt')}
                             className="img-fluid rounded shadow"
                             onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/600x800/2A769C/ffffff?text=COMING+SOON' }}
                             loading="lazy"
                         />
-                        <small className="d-block text-muted mt-2" style={{ fontSize: '.75rem' }}>Peces d'escacs: cburnett (Lichess), GPLv2+</small>
+                        <small className="d-block text-muted mt-2" style={{ fontSize: '.75rem' }}>{t('gmmi27.pieces')}</small>
                     </div>
 
                     <div className="col-lg-6">
@@ -128,7 +128,7 @@ export default function TorneigGMMIAugost() {
                             </ul>
 
                             <div className="mb-4">
-                                <Link to="/tancats-setmana-santa-2026" className="btn btn-outline-primary btn-sm mr-2 mb-2"><i className="fa fa-calendar-alt mr-1"></i>Veure l'edició de l'any anterior</Link>
+                                <Link to="/tancats-setmana-santa-2026" className="btn btn-outline-primary btn-sm mr-2 mb-2"><i className="fa fa-calendar-alt mr-1"></i>{t('gmmi27.previous')}</Link>
                                 <Link to="/tancat-open-ciutat-de-lleida" className="btn btn-outline-primary btn-sm mb-2"><i className="fa fa-chess-knight mr-1"></i>Tancat «Ciutat de Lleida» (juliol 2027)</Link>
                             </div>
 
@@ -142,7 +142,7 @@ export default function TorneigGMMIAugost() {
                                 ) : status === 'success' ? (
                                     <div className="alert alert-success text-center py-3">
                                         <h5><i className="fa fa-check-circle mr-2"></i>{t('contact.form.success')}</h5>
-                                        <button onClick={() => setStatus(null)} className="btn btn-outline-success btn-sm mt-2">Enviar un altre</button>
+                                        <button onClick={() => setStatus(null)} className="btn btn-outline-success btn-sm mt-2">{t('gmmi27.send_another')}</button>
                                     </div>
                                 ) : (
                                     <form 
@@ -188,7 +188,7 @@ export default function TorneigGMMIAugost() {
                                         {status === 'error' && (
                                             <div className="mt-2 text-danger small text-center font-weight-bold">
                                                 <i className="fa fa-exclamation-circle mr-1"></i>
-                                                Error en el servei de correu. Envia un mail a <strong>escacspardinyes@gmail.com</strong>
+                                                {t('gmmi27.mail_error')} <strong>escacspardinyes@gmail.com</strong>
                                             </div>
                                         )}
                                     </form>
@@ -241,13 +241,13 @@ export default function TorneigGMMIAugost() {
                             className="position-absolute" 
                             style={{ top: '-40px', right: '0', fontSize: '2rem', background: 'none', border: 'none', color: 'white', cursor: 'pointer' }}
                             onClick={() => setSelectedImage(null)}
-                            aria-label="Tancar"
+                            aria-label={t('gmmi27.close')}
                         >
                             &times;
                         </button>
                         <img 
                             src={selectedImage} 
-                            alt="Imatge ampliada" 
+                            alt={t('gmmi27.enlarged')} 
                             style={{ maxWidth: '100%', maxHeight: '90vh', objectFit: 'contain' }} 
                             className="rounded shadow-lg"
                         />

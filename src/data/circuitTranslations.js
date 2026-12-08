@@ -189,6 +189,48 @@ export const circuitTranslations = {
             previous: { label: "See the previous edition", path: "/torneig-nadal-2025" },
         },
     },
+    "torneig-festa-major-pardinyes-2027": {
+        es: {
+            title: "Torneo de Fiesta Mayor de Pardinyes",
+            month: "Agosto 2027",
+            tagline: "El ajedrez en la calle, con los vecinos",
+            description: "Torneo de ajedrez de la Fiesta Mayor de Pardinyes en Lleida, organizado por el Club Escacs Pardinyes dentro del programa de fiestas del barrio.",
+            paragraphs: [
+                "El compromiso directo con nuestros orígenes. Un torneo dinámico pensado para formar parte activa del programa de fiestas del barrio, sacando el ajedrez a la calle y acercándolo a los vecinos para descubrir nuevos talentos locales.",
+            ],
+            facts: [
+                ["Format", "Torneo dinámico dentro del programa de fiestas del barrio"],
+                ["Sistema", "Suizo a 9 rondas"],
+                ["Ritme de joc", "3 minutos + 2 segundos por jugada (3+2)"],
+                ["Vàlid per a", "Elo FIDE y Elo catalán"],
+                ["Inscripció", "5 €"],
+                ["Inscripció jugadors del club", "Gratuita"],
+                ["Inscripció participants de l'Open", "Gratuita"],
+            ],
+            dates: "1 de agosto de 2027",
+            previous: { label: "Ver el torneo y el historial", path: "/torneig-festa-major" },
+        },
+        en: {
+            title: "Pardinyes Festa Major Tournament",
+            month: "August 2027",
+            tagline: "Chess in the street, with the neighbours",
+            description: "Chess tournament of the Pardinyes Festa Major in Lleida, organised by Club Escacs Pardinyes as part of the district's festival programme.",
+            paragraphs: [
+                "Our direct commitment to our roots. A lively tournament that is an active part of the district's festival programme, taking chess out into the street and bringing it to the neighbours to discover new local talent.",
+            ],
+            facts: [
+                ["Format", "A lively tournament within the district's festival programme"],
+                ["Sistema", "Swiss, 9 rounds"],
+                ["Ritme de joc", "3 minutes + 2 seconds per move (3+2)"],
+                ["Vàlid per a", "FIDE and Catalan Elo"],
+                ["Inscripció", "5 €"],
+                ["Inscripció jugadors del club", "Free"],
+                ["Inscripció participants de l'Open", "Free"],
+            ],
+            dates: "1 August 2027",
+            previous: { label: "See the tournament and its history", path: "/torneig-festa-major" },
+        },
+    },
 };
 
 const NOTE_FR = "Les prix en espèces ne sont pas cumulables. Il est obligatoire de retirer son prix en personne ; à défaut, le prix est considéré comme abandonné.";
@@ -282,6 +324,26 @@ const FR = {
         dates: "3 janvier 2027",
         previous: { label: "Voir l'édition précédente", path: "/torneig-nadal-2025" },
     },
+    "torneig-festa-major-pardinyes-2027": {
+        title: "Tournoi de la Festa Major de Pardinyes",
+        month: "Août 2027",
+        tagline: "Les échecs dans la rue, avec les voisins",
+        description: "Tournoi d'échecs de la Festa Major de Pardinyes à Lleida, organisé par le Club Escacs Pardinyes dans le programme des fêtes du quartier.",
+        paragraphs: [
+            "Notre engagement direct envers nos origines. Un tournoi dynamique qui fait partie du programme des fêtes du quartier : les échecs descendent dans la rue, au plus près des voisins, pour découvrir de nouveaux talents locaux.",
+        ],
+        facts: [
+            ["Format", "Tournoi dynamique dans le programme des fêtes du quartier"],
+            ["Sistema", "Système suisse en 9 rondes"],
+            ["Ritme de joc", "3 minutes + 2 secondes par coup (3+2)"],
+            ["Vàlid per a", "Elo FIDE et Elo catalan"],
+            ["Inscripció", "5 €"],
+            ["Inscripció jugadors del club", "Gratuite"],
+            ["Inscripció participants de l'Open", "Gratuite"],
+        ],
+        dates: "1er août 2027",
+        previous: { label: "Voir le tournoi et son historique", path: "/torneig-festa-major" },
+    },
 };
 for (const [id, overlay] of Object.entries(FR)) circuitTranslations[id].fr = overlay;
 
@@ -291,6 +353,13 @@ const ORD_EN = { "1r": "1st", "2n": "2nd", "3r": "3rd", "4t": "4th", "5è": "5th
 
 const TERMS = {
     es: {
+        "Campió absolut": "Campeón absoluto",
+        "Subcampió": "Subcampeón",
+        "Tercer classificat": "Tercer clasificado",
+        "Trams d'Elo català": "Tramos de Elo catalán",
+        "Millor veterà +50": "Mejor veterano +50",
+        "Millor veterà +65": "Mejor veterano +65",
+        "Categories infantils i juvenils": "Categorías infantiles y juveniles",
         ...ORD_ES,
         "Classificació general": "Clasificación general",
         "Trams d'Elo FIDE": "Tramos de Elo FIDE",
@@ -327,6 +396,13 @@ const TERMS = {
         "Copa": "Copa",
     },
     en: {
+        "Campió absolut": "Overall champion",
+        "Subcampió": "Runner-up",
+        "Tercer classificat": "Third place",
+        "Trams d'Elo català": "Catalan Elo groups",
+        "Millor veterà +50": "Best veteran +50",
+        "Millor veterà +65": "Best veteran +65",
+        "Categories infantils i juvenils": "Junior categories",
         ...ORD_EN,
         "Classificació general": "Overall standings",
         "Trams d'Elo FIDE": "FIDE Elo bands",
@@ -370,6 +446,13 @@ const TERMS = {
 };
 
 TERMS.fr = {
+    "Campió absolut": "Champion",
+    "Subcampió": "Deuxième",
+    "Tercer classificat": "Troisième",
+    "Trams d'Elo català": "Tranches d'Elo catalan",
+    "Millor veterà +50": "Meilleur vétéran +50",
+    "Millor veterà +65": "Meilleur vétéran +65",
+    "Categories infantils i juvenils": "Catégories jeunes",
     "1r": "1er", "2n": "2e", "3r": "3e", "4t": "4e", "5è": "5e", "6è": "6e", "7è": "7e", "8è": "8e", "9è": "9e", "10è": "10e",
     "Classificació general": "Classement général",
     "Trams d'Elo FIDE": "Tranches d'Elo FIDE",

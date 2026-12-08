@@ -61,9 +61,9 @@ export default function TorneigFestaMajor() {
                                     <div className="p-4 bg-light rounded h-100">
                                         <h5 className="font-weight-bold text-dark border-bottom pb-3 mb-3">{t('festamajor.prizes_general_title')}</h5>
                                         <ul className="list-unstyled" style={{ fontSize: '1.1rem' }}>
-                                            <li className="mb-3">🥇 <strong>1r:</strong> Daniel Badia (C.E. Balaguer) - <em>7 pts</em></li>
-                                            <li className="mb-3">🥈 <strong>2n:</strong> Daniel Sastre (C.E. Lleida) - <em>7 pts</em></li>
-                                            <li className="mb-3">🥉 <strong>3r:</strong> Edgar Niubo (C.E. Mollerussa) - <em>7 pts</em></li>
+                                            <li className="mb-3">🥇 <strong>{t('fmw.first')}:</strong> Daniel Badia (C.E. Balaguer) - <em>7 pts</em></li>
+                                            <li className="mb-3">🥈 <strong>{t('fmw.second')}:</strong> Daniel Sastre (C.E. Lleida) - <em>7 pts</em></li>
+                                            <li className="mb-3">🥉 <strong>{t('fmw.third')}:</strong> Edgar Niubo (C.E. Mollerussa) - <em>7 pts</em></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -71,10 +71,10 @@ export default function TorneigFestaMajor() {
                                     <div className="p-4 bg-light rounded h-100">
                                         <h5 className="font-weight-bold text-dark border-bottom pb-3 mb-3">{t('festamajor.prizes_elo_title')}</h5>
                                         <ul className="list-unstyled" style={{ fontSize: '1.1rem' }}>
-                                            <li className="mb-2"><strong>Grup A:</strong> Héctor Garcia (C.E. Almenar) - <em>6,5 pts</em></li>
-                                            <li className="mb-2"><strong>Grup B:</strong> Dídac Gómez (C.E. Lleida) - <em>5 pts</em></li>
-                                            <li className="mb-2"><strong>Grup C:</strong> Elias Belmonte (Monzón) - <em>6 pts</em></li>
-                                            <li className="mb-2"><strong>Grup D:</strong> Oliver Bencosme (C.E. Torreblanca) - <em>4,5 pts</em></li>
+                                            <li className="mb-2"><strong>{t('fmw.group')} A:</strong> Héctor Garcia (C.E. Almenar) - <em>6,5 pts</em></li>
+                                            <li className="mb-2"><strong>{t('fmw.group')} B:</strong> Dídac Gómez (C.E. Lleida) - <em>5 pts</em></li>
+                                            <li className="mb-2"><strong>{t('fmw.group')} C:</strong> Elias Belmonte (Monzón) - <em>6 pts</em></li>
+                                            <li className="mb-2"><strong>{t('fmw.group')} D:</strong> Oliver Bencosme (C.E. Torreblanca) - <em>4,5 pts</em></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -85,16 +85,16 @@ export default function TorneigFestaMajor() {
                                         <div className="row">
                                             <div className="col-md-6">
                                                 <ul className="list-unstyled" style={{ fontSize: '1.05rem' }}>
-                                                    <li className="mb-2">🏠 <strong>Millor Local / Vet. +50:</strong> Àngel Blanch (C.E. Pardinyes)</li>
-                                                    <li className="mb-2">👦 <strong>Millor Sub-14 (Local):</strong> Eloi Canales (C.E. Pardinyes)</li>
-                                                    <li className="mb-2">👴 <strong>Millor Veterà +65:</strong> Velimir Stankov (C.E. Pardinyes)</li>
+                                                    <li className="mb-2">🏠 <strong>{t('fmw.local_vet50')}:</strong> Àngel Blanch (C.E. Pardinyes)</li>
+                                                    <li className="mb-2">👦 <strong>{t('fmw.u14_local')}:</strong> Eloi Canales (C.E. Pardinyes)</li>
+                                                    <li className="mb-2">👴 <strong>{t('fmw.vet65')}:</strong> Velimir Stankov (C.E. Pardinyes)</li>
                                                 </ul>
                                             </div>
                                             <div className="col-md-6">
                                                 <ul className="list-unstyled" style={{ fontSize: '1.05rem' }}>
-                                                    <li className="mb-2">👩 <strong>Millor Femenina:</strong> Arlet Calabria (C.E. Montblanc)</li>
-                                                    <li className="mb-2">👦 <strong>Millor Sub-16:</strong> Aleix Ramon Argiles (C.E. Pardinyes)</li>
-                                                    <li className="mb-2">👦 <strong>Millor Sub-10:</strong> Oliver Bencosme (C.E. Torreblanca)</li>
+                                                    <li className="mb-2">👩 <strong>{t('fmw.female')}:</strong> Arlet Calabria (C.E. Montblanc)</li>
+                                                    <li className="mb-2">👦 <strong>{t('fmw.u16')}:</strong> Aleix Ramon Argiles (C.E. Pardinyes)</li>
+                                                    <li className="mb-2">👦 <strong>{t('fmw.u10')}:</strong> Oliver Bencosme (C.E. Torreblanca)</li>
                                                 </ul>
                                             </div>
                                         </div>
