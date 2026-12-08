@@ -22,7 +22,7 @@ export default function CircuitPage({ id }) {
     const translated = config !== base;
     const u = translated ? ui : circuitUi.ca;
 
-    const { poster, posterPieces, title, month, tagline, description, paragraphs, facts, dates, place, previous, prizes = [], prizeTotal, prizeNote, prizeGroups, time, formType, related, federatedOnly, roundTimes, organizer, collaborators = [], birthFrom, birthTo } = config;
+    const { poster, posterPieces, title, month, tagline, description, paragraphs, facts, dates, place, previous, prizes = [], prizeTotal, prizeNote, prizeGroups, time, formType, related, federatedOnly, roundTimes, organizer, collaborators = [], birthFrom, birthTo, signupOpen } = config;
     const breadcrumbs = [{ label: t('tornejos.breadcrumb'), path: '/tornejos' }, { label: title }];
     const rules = facts.filter(([label]) => RULE_LABELS.includes(label));
 
@@ -136,7 +136,7 @@ export default function CircuitPage({ id }) {
                             {time && <li><strong>{roundTimes ? u.roundStart : u.startTime}:</strong> {time}</li>}
                             <li><strong>{u.place}:</strong> {place || u.placeTbc}</li>
                         </ul>
-                        {CIRCUIT_SIGNUP_OPEN ? (
+                        {(CIRCUIT_SIGNUP_OPEN || signupOpen) ? (
                             <>
                                 <p className="mb-4">{u.signupText}</p>
                                 <CircuitSignupForm tournament={title} birthFrom={birthFrom} birthTo={birthTo} federatedOnly={federatedOnly} formType={formType} lang={translated ? language : 'ca'} />
