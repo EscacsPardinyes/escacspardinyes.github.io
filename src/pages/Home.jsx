@@ -7,7 +7,7 @@ import SEO from '../components/SEO';
 import ScheduleTable from '../components/ScheduleTable';
 import TrialClassForm from '../components/TrialClassForm';
 
-const SLIDE_COUNT = 4;
+const SLIDE_COUNT = 5;
 const CIRCUIT_POSTERS = ['nadal', 'tancats', 'actiu', 'open', 'tancat-juliol', 'pardinyes'];
 
 export default function Home() {
@@ -92,7 +92,20 @@ export default function Home() {
                                 </div>
                             </div>
                         </div>
-                        <div className={`carousel-item carousel-circuit ${slide === 1 ? 'active' : ''}`}>
+                        <div className={`carousel-item carousel-nadal ${slide === 1 ? 'active' : ''}`}>
+                            {/* Same night-blue sky as the tournament poster */}
+                            <div className="nadal-slide-bg" aria-hidden="true"></div>
+                            <div className="carousel-caption d-flex align-items-center justify-content-center">
+                                <img className="nadal-slide-poster d-none d-md-block" src="/cartells/nadal-sm.webp" alt="" width="560" height="700" loading="lazy" decoding="async" />
+                                <div className="d-flex flex-column align-items-center">
+                                    <p className="text-primary m-0 font-weight-bold text-uppercase" style={{ letterSpacing: '3px', fontSize: '1rem' }}>{t('carousel.nadal.kicker')}</p>
+                                    <h2 className="display-2 m-0 mt-2 mt-md-3 text-white font-weight-bold">{t('carousel.nadal.title')}</h2>
+                                    <p className="hero-sub mt-2 mb-0">{t('carousel.nadal.sub')}</p>
+                                    <Link to="/torneig-nadal-2027" className="btn btn-lg btn-primary mt-3 mt-md-4 px-md-5">{t('carousel.nadal.btn')}</Link>
+                                </div>
+                            </div>
+                        </div>
+                        <div className={`carousel-item carousel-circuit ${slide === 2 ? 'active' : ''}`}>
                             {/* Black and gold background, the same look as the circuit images for social media */}
                             <div className="circuit-slide-bg" aria-hidden="true"></div>
                             <div className="carousel-caption d-flex flex-column align-items-center justify-content-center">
@@ -105,7 +118,7 @@ export default function Home() {
                                 <Link to="/circuit-2027" className="btn btn-lg btn-primary mt-3 mt-md-4 px-md-5">{t('carousel.circuit.btn')}</Link>
                             </div>
                         </div>
-                        <div className={`carousel-item ${slide === 2 ? 'active' : ''}`}>
+                        <div className={`carousel-item ${slide === 3 ? 'active' : ''}`}>
                             <img className="w-100" src="/img/galeria/Carousel/carousel-3.webp" alt="Competició d'escacs organitzada pel club" loading="lazy" width="1920" height="1080" />
                             <div className="carousel-caption d-flex flex-column align-items-center justify-content-center">
                                 <p className="text-primary m-0 font-weight-bold text-uppercase" style={{ letterSpacing: '3px', fontSize: '1rem' }}>{t('carousel.club')}</p>
@@ -113,7 +126,7 @@ export default function Home() {
                                 <a href="https://www.chess.com/club/club-escacs-pardinyes" target="_blank" rel="noopener noreferrer" className="btn btn-lg btn-outline-light mt-3 mt-md-5 py-md-3 px-md-5">{t('carousel.slide3.btn')}</a>
                             </div>
                         </div>
-                        <div className={`carousel-item ${slide === 3 ? 'active' : ''}`}>
+                        <div className={`carousel-item ${slide === 4 ? 'active' : ''}`}>
                             <img className="w-100" src="/img/galeria/Minicopa2026/Fotogrup.webp" alt="Equip del Club d'Escacs Pardinyes a la Mini Copa 2026" loading="lazy" width="1920" height="1080" />
                             <div className="carousel-caption d-flex flex-column align-items-center justify-content-center">
                                 <p className="text-primary m-0 font-weight-bold text-uppercase" style={{ letterSpacing: '3px', fontSize: '1rem' }}>{t('carousel.club')}</p>
