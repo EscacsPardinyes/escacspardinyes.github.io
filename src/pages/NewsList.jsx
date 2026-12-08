@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { news } from '../data/news';
+import { useState, use } from 'react';
+import { loadNews } from '../data/newsByLang';
 import { useLanguage } from '../context/LanguageContext';
 import PageHeader from '../components/PageHeader';
 import NewsCard from '../components/NewsCard';
@@ -9,6 +9,7 @@ const ITEMS_PER_PAGE = 12;
 
 export default function NewsList() {
     const { language, t } = useLanguage();
+    const news = use(loadNews(language));
     const [searchQuery, setSearchQuery] = useState('');
     const [activeCategory, setActiveCategory] = useState('all');
     const [sortOrder, setSortOrder] = useState('desc');

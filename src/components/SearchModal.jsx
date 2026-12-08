@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
+import { loadNews } from '../data/newsByLang';
 
 export default function SearchModal() {
     const { t, language, localize } = useLanguage();
@@ -10,14 +11,15 @@ export default function SearchModal() {
     const [query, setQuery] = useState('');
     const [results, setResults] = useState([]);
     const [selectedIndex, setSelectedIndex] = useState(0);
-    // news.js is large: load it only the first time the search is opened (not on every page)
-    const [news, setNews] = useState(null);
+    // News are loaded only when the search is opened (not on every page), in the current language
+    const [loadedNews, setLoadedNews] = useState(null);
+    const news = loadedNews?.lang === language ? loadedNews.list : null;
     const inputRef = useRef(null);
 
     useEffect(() => {
         if (!isOpen || news) return;
-        import('../data/news').then((m) => setNews(m.news));
-    }, [isOpen, news]);
+        loadNews(language).then((list) => setLoadedNews({ lang: language, list })).catch(() => {});
+    }, [isOpen, news, language]);
     const listRef = useRef(null);
 
     // Global keyboard listener for Cmd+K / Ctrl+K

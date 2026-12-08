@@ -1,6 +1,4 @@
-// Français (partiel): on traduit l'essentiel du site (menu, accueil, nouvelles, contact, tournois,
-// cookies, pages d'erreur). Les clés qui ne sont pas ici s'affichent en anglais (base `en`).
-import en from './en.js';
+// Français: complet, sans dépendre de l'anglais. Une clé absente s'affiche en catalan (repli de t()).
 
 const fr = {
     // Menu
@@ -972,9 +970,23 @@ const fr = {
     "schools.faq_a4": "Oui. Nous les informons des tournois scolaires et officiels à Lleida, et ceux qui le souhaitent peuvent continuer à l'école du club.",
     "schools.faq_q5": "Proposez-vous des activités ponctuelles, comme un atelier ou une journée spéciale ?",
     "schools.faq_a5": "Oui. Nous proposons des ateliers d'initiation, des tournois et des simultanées pour des journées spéciales comme la Sant Jordi ou la semaine culturelle.",
+    // Textos que abans agafava de l'anglès
+    "facts.v_contact": "escacspardinyes@gmail.com · +34 641 91 52 66",
+    "school.val_concentration": "Concentration",
+    "masterclass.list_header": "Masterclass",
+    "masterclass.list_breadcrumb": "Masterclass",
+    "masterclass.list_title": "Masterclass",
+    "contact.form.link": "/privacy",
+    "cafiv.organizer_pardinyes": "<strong class='text-dark'>Club Escacs Pardinyes</strong>",
+    "cafiv.form.no": "Non",
+    "bordeta.collaborator_club": "<strong class='text-dark'>Club Escacs Pardinyes</strong>.",
+    "bordeta.collaborator_casal": "<strong class='text-dark'>Casal d'Avis de la Bordeta</strong>.",
+    "gmmi.form_fide": "Identifiant FIDE",
+    "festamajor.contact_val": "+34 641 91 52 66",
+    "enquesta.form.no": "Non"
 };
 
-export default { ...en, ...fr,
+export default { ...fr,
     "circuitinfo.header": "Circuit 2027",
     "circuitinfo.seo_title": "Circuit 2027 du 35e anniversaire",
     "circuitinfo.description": "Six tournois d'échecs à Lleida de janvier à août 2027 pour fêter les 35 ans du Club Escacs Pardinyes : dates, lieux et informations sur chaque tournoi.",

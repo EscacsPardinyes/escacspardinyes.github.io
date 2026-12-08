@@ -26,5 +26,5 @@ Web del club d'escacs de Lleida. React 19 + Vite, GitHub Pages, deploy automàti
 
 ## Notes
 
-- Dev: l'inici de la pàgina fa servir `virtual:latest-news` (`vite.config.js`), que carrega `news.js` amb Node. Si edites una notícia en dev i la targeta de la Home no canvia, reinicia el servidor.
+- Notícies al navegador: ningú importa `news.js` directament. `vite.config.js` en fa `virtual:latest-news` (les 3 últimes, per a la Home) i `virtual:news/<idioma>` (totes, només amb aquell idioma); les pàgines les carreguen amb `loadNews(language)` de `src/data/newsByLang.js`. Si edites una notícia en dev i no canvia, reinicia el servidor.
 - El vault d'Obsidian (`C:\Obsidian\WebClub`) enllaça aquest projecte a `Projecte/`. Les notes van fora d'aquesta carpeta.

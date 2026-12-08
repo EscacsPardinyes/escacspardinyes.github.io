@@ -1,7 +1,7 @@
 import { useParams, useNavigate } from 'react-router-dom';
 import { Link } from '../components/LocalizedLink';
-import { useEffect, useState, useMemo } from 'react';
-import { news } from '../data/news';
+import { useEffect, useState, useMemo, use } from 'react';
+import { loadNews } from '../data/newsByLang';
 import { useLanguage } from '../context/LanguageContext';
 import PageHeader from '../components/PageHeader';
 import NewsCard from '../components/NewsCard';
@@ -11,6 +11,7 @@ import { stripEmoji } from '../utils/plainText';
 export default function NewsDetail() {
     const { id } = useParams();
     const { language, t, localize } = useLanguage();
+    const news = use(loadNews(language));
     const navigate = useNavigate();
     const [isImageModalOpen, setIsImageModalOpen] = useState(false);
     const [modalImageIndex, setModalImageIndex] = useState(0);
@@ -20,7 +21,7 @@ export default function NewsDetail() {
     const item = news.find(n => n.id === id) || news.find(n => n.oldIds?.includes(id));
 
     // Navigation logic (sorted by date)
-    const sortedNews = useMemo(() => [...news].sort((a, b) => new Date(b.date) - new Date(a.date)), []);
+    const sortedNews = useMemo(() => [...news].sort((a, b) => new Date(b.date) - new Date(a.date)), [news]);
     const currentSortedIndex = sortedNews.findIndex(n => n.id === item?.id);
     const nextItem = currentSortedIndex > 0 ? sortedNews[currentSortedIndex - 1] : null;
     const prevItem = currentSortedIndex < sortedNews.length - 1 ? sortedNews[currentSortedIndex + 1] : null;
@@ -32,7 +33,7 @@ export default function NewsDetail() {
             .filter(n => n.id !== item.id && (n.category === item.category))
             .sort((a, b) => new Date(b.date) - new Date(a.date))
             .slice(0, 3);
-    }, [item]);
+    }, [item, news]);
 
     // The cover is often repeated inside the gallery: dedupe so the viewer doesn't show it twice
     const allImages = useMemo(() => (item ? [...new Set([item.image, ...(item.gallery || [])])] : []), [item]);
