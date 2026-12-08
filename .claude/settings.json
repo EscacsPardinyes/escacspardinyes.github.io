@@ -7,5 +7,19 @@
       "Read(./package-lock.json)",
       "Read(./*.pdf)"
     ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/scripts/i18n-hook.mjs\"",
+            "timeout": 60,
+            "statusMessage": "Comprovant traduccions..."
+          }
+        ]
+      }
+    ]
   }
 }

@@ -1,3 +1,4 @@
+import newsFr from './news-fr.js'
 import escacsPerANensLleida from './news/escacs-per-a-nens-lleida.js'
 import comFederarSeEscacsLleida from './news/com-federar-se-escacs-lleida.js'
 import reglesBasiquesEscacsPares from './news/regles-basiques-escacs-pares.js'
@@ -147,11 +148,12 @@ const rawNews = [
   campionatCatalunyaEquipsEdats2026,
 ]
 
-// Francès: les notícies no estan traduïdes i es mostren en anglès
+// Francès: les traduccions són a news-fr.js (npm run i18n:news); si en falta una, surt l'anglès
 const withFrench = (item) => {
     const out = { ...item };
+    const fr = newsFr[item.id] || {};
     for (const [k, v] of Object.entries(item)) {
-        if (v && typeof v === 'object' && !Array.isArray(v) && v.en !== undefined && v.fr === undefined) out[k] = { ...v, fr: v.en };
+        if (v && typeof v === 'object' && !Array.isArray(v) && v.en !== undefined && v.fr === undefined) out[k] = { ...v, fr: fr[k] || v.en };
     }
     return out;
 };
