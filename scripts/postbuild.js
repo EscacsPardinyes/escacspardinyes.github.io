@@ -102,7 +102,6 @@ const staticPages = [
     { path: '/patrocini', sitemap: false, noindex: true, title: k('patrocini.header'), desc: k('patrocini.description') },
     { path: '/privacy',  sitemap: false, title: k('privacy.header'),       desc: k('seo.privacy_description') },
     { path: '/cookies',  sitemap: false, title: k('cookies.header'),       desc: k('seo.cookies_description') },
-    { path: '/enquesta', sitemap: false, title: k('enquesta.title'),       desc: k('enquesta.subtitle') },
     { path: '/baixa',    sitemap: false, title: k('unsubscribe.title'),    desc: k('unsubscribe.subtitle') },
 ];
 

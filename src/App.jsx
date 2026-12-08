@@ -34,7 +34,6 @@ const TorneigBordeta = lazy(() => import('./pages/TorneigBordeta'));
 const TornejosList = lazy(() => import('./pages/TornejosList'));
 const TorneigCAFIV = lazy(() => import('./pages/TorneigCAFIV'));
 const HistorialFestaMajor = lazy(() => import('./pages/HistorialFestaMajor'));
-const Enquesta = lazy(() => import('./pages/Enquesta'));
 const Unsubscribe = lazy(() => import('./pages/Unsubscribe'));
 
 const SimultaniesArami = lazy(() => import('./pages/SimultaniesArami'));
@@ -106,7 +105,6 @@ function pageRoutes() {
             <Route path="circuit-2027" element={<CircuitInfo />} />
             <Route path="torneig-biblioteca-cafiv" element={<TorneigCAFIV />} />
             <Route path="torneig-festa-major/historial" element={<HistorialFestaMajor />} />
-            <Route path="enquesta" element={<Enquesta />} />
             <Route path="baixa" element={<Unsubscribe />} />
 
             <Route path="simultanies-ivette" element={<EventPage id="ivette" />} />
