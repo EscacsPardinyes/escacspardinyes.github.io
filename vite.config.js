@@ -96,8 +96,9 @@ export default defineConfig({
         ]
       },
       workbox: {
-        // Precache only the app shell; gallery images (~48 MB) are cached on demand below
-        globPatterns: ['**/*.{js,css,html,ico,svg,woff2}'],
+        // Precache only code and fonts; gallery images (~48 MB) are cached on demand below.
+        // No HTML: at this point of the build it is still the empty shell (prerender runs later)
+        globPatterns: ['**/*.{js,css,ico,svg,woff2}'],
         // Every route has its own prerendered HTML (scripts/prerender.js): don't answer all
         // navigations with index.html (the home page). Pages come from the network, with the
         // last visited copy as offline fallback.
@@ -109,6 +110,9 @@ export default defineConfig({
             options: {
               cacheName: 'pages-cache',
               networkTimeoutSeconds: 5,
+              // Ask the server again even within GitHub Pages' 10 min browser cache: an old page
+              // after a deploy asks for styles that no longer exist
+              plugins: [{ requestWillFetch: async ({ request }) => new Request(request, { cache: 'no-cache' }) }],
               expiration: {
                 maxEntries: 50
               }
