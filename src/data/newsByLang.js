@@ -13,7 +13,9 @@ const cache = {};
 export function loadNews(lang) {
     const key = loaders[lang] ? lang : 'ca';
     if (!cache[key]) {
-        cache[key] = loaders[key]().then((m) => m.news);
+        const promise = loaders[key]().then((m) => m.news);
+        promise.then((news) => Object.assign(promise, { status: 'fulfilled', value: news }), () => {});
+        cache[key] = promise;
         // A failed download (e.g. offline) may be retried later
         cache[key].catch(() => delete cache[key]);
     }

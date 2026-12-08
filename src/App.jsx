@@ -1,5 +1,8 @@
-import { BrowserRouter, Routes, Route, useLocation, useNavigate } from 'react-router-dom';
-import { lazy, Suspense, useEffect } from 'react';
+import { BrowserRouter, Routes, Route, useLocation, useNavigate, createRoutesFromElements, matchRoutes } from 'react-router-dom';
+import { Suspense, useEffect } from 'react';
+import { lazyPage } from './utils/lazyPage';
+import { loadNews } from './data/newsByLang';
+import { getLangFromPath } from './utils/i18nRouting';
 import Layout from './components/Layout';
 import ScrollToTop from './components/ScrollToTop';
 import { LanguageProvider } from './context/LanguageContext';
@@ -7,42 +10,42 @@ import { circuitConfig } from './data/circuitConfig';
 
 
 // Lazy load pages
-const Home = lazy(() => import('./pages/Home'));
-const About = lazy(() => import('./pages/About'));
-const School = lazy(() => import('./pages/School'));
-const AdultClasses = lazy(() => import('./pages/AdultClasses'));
-const WhereToPlay = lazy(() => import('./pages/WhereToPlay'));
-const SchoolsProgram = lazy(() => import('./pages/SchoolsProgram'));
-const MasterclassList = lazy(() => import('./pages/MasterclassList'));
-const MasterclassPage = lazy(() => import('./pages/MasterclassPage'));
-const Feature = lazy(() => import('./pages/Feature'));
-const Federat = lazy(() => import('./pages/Federat'));
-const Contact = lazy(() => import('./pages/Contact'));
-const Privacy = lazy(() => import('./pages/Privacy'));
-const Patrocini = lazy(() => import('./pages/Patrocini'));
-const CircuitPage = lazy(() => import('./pages/CircuitPage'));
-const CircuitInfo = lazy(() => import('./pages/CircuitInfo'));
-const Cookies = lazy(() => import('./pages/Cookies'));
-const EloCalculator = lazy(() => import('./pages/EloCalculator'));
-const TorneigAlcarras = lazy(() => import('./pages/TorneigAlcarras'));
-const TorneigAlcarras2 = lazy(() => import('./pages/TorneigAlcarras2'));
-const TorneigNadal2025 = lazy(() => import('./pages/TorneigNadal2025'));
-const TorneigGMMI = lazy(() => import('./pages/TorneigGMMI'));
-const TorneigGMMIAugost = lazy(() => import('./pages/TorneigGMMIAugost'));
-const TorneigFestaMajor = lazy(() => import('./pages/TorneigFestaMajor'));
-const TorneigBordeta = lazy(() => import('./pages/TorneigBordeta'));
-const TornejosList = lazy(() => import('./pages/TornejosList'));
-const TorneigCAFIV = lazy(() => import('./pages/TorneigCAFIV'));
-const HistorialFestaMajor = lazy(() => import('./pages/HistorialFestaMajor'));
-const Unsubscribe = lazy(() => import('./pages/Unsubscribe'));
+const Home = lazyPage(() => import('./pages/Home'));
+const About = lazyPage(() => import('./pages/About'));
+const School = lazyPage(() => import('./pages/School'));
+const AdultClasses = lazyPage(() => import('./pages/AdultClasses'));
+const WhereToPlay = lazyPage(() => import('./pages/WhereToPlay'));
+const SchoolsProgram = lazyPage(() => import('./pages/SchoolsProgram'));
+const MasterclassList = lazyPage(() => import('./pages/MasterclassList'));
+const MasterclassPage = lazyPage(() => import('./pages/MasterclassPage'));
+const Feature = lazyPage(() => import('./pages/Feature'));
+const Federat = lazyPage(() => import('./pages/Federat'));
+const Contact = lazyPage(() => import('./pages/Contact'));
+const Privacy = lazyPage(() => import('./pages/Privacy'));
+const Patrocini = lazyPage(() => import('./pages/Patrocini'));
+const CircuitPage = lazyPage(() => import('./pages/CircuitPage'));
+const CircuitInfo = lazyPage(() => import('./pages/CircuitInfo'));
+const Cookies = lazyPage(() => import('./pages/Cookies'));
+const EloCalculator = lazyPage(() => import('./pages/EloCalculator'));
+const TorneigAlcarras = lazyPage(() => import('./pages/TorneigAlcarras'));
+const TorneigAlcarras2 = lazyPage(() => import('./pages/TorneigAlcarras2'));
+const TorneigNadal2025 = lazyPage(() => import('./pages/TorneigNadal2025'));
+const TorneigGMMI = lazyPage(() => import('./pages/TorneigGMMI'));
+const TorneigGMMIAugost = lazyPage(() => import('./pages/TorneigGMMIAugost'));
+const TorneigFestaMajor = lazyPage(() => import('./pages/TorneigFestaMajor'));
+const TorneigBordeta = lazyPage(() => import('./pages/TorneigBordeta'));
+const TornejosList = lazyPage(() => import('./pages/TornejosList'));
+const TorneigCAFIV = lazyPage(() => import('./pages/TorneigCAFIV'));
+const HistorialFestaMajor = lazyPage(() => import('./pages/HistorialFestaMajor'));
+const Unsubscribe = lazyPage(() => import('./pages/Unsubscribe'));
 
-const SimultaniesArami = lazy(() => import('./pages/SimultaniesArami'));
-const SimultaniesList = lazy(() => import('./pages/SimultaniesList'));
-const TancatsList = lazy(() => import('./pages/TancatsList'));
-const EventPage = lazy(() => import('./pages/EventPage'));
-const NewsList = lazy(() => import('./pages/NewsList'));
-const NewsDetail = lazy(() => import('./pages/NewsDetail'));
-const NotFound = lazy(() => import('./pages/NotFound'));
+const SimultaniesArami = lazyPage(() => import('./pages/SimultaniesArami'));
+const SimultaniesList = lazyPage(() => import('./pages/SimultaniesList'));
+const TancatsList = lazyPage(() => import('./pages/TancatsList'));
+const EventPage = lazyPage(() => import('./pages/EventPage'));
+const NewsList = lazyPage(() => import('./pages/NewsList'));
+const NewsDetail = lazyPage(() => import('./pages/NewsDetail'));
+const NotFound = lazyPage(() => import('./pages/NotFound'));
 
 // Loading component
 const PageLoader = () => (
@@ -118,6 +121,24 @@ function pageRoutes() {
   );
 }
 
+const routeTree = (
+  <>
+    <Route path="/" element={<Layout />}>{pageRoutes()}</Route>
+    <Route path="/es" element={<Layout />}>{pageRoutes()}</Route>
+    <Route path="/en" element={<Layout />}>{pageRoutes()}</Route>
+    <Route path="/fr" element={<Layout />}>{pageRoutes()}</Route>
+  </>
+);
+
+// Downloads the code (and news) of the page at this URL, before the first render (main.jsx)
+// eslint-disable-next-line react-refresh/only-export-components
+export function preloadRoute(pathname) {
+  const matches = matchRoutes(createRoutesFromElements(routeTree), pathname) || [];
+  const tasks = matches.map(({ route }) => route.element?.type?.preload?.());
+  if (pathname.includes('/noticies')) tasks.push(loadNews(getLangFromPath(pathname)));
+  return Promise.all(tasks);
+}
+
 function App() {
   return (
     <BrowserRouter>
@@ -125,12 +146,7 @@ function App() {
         <ScrollToTop />
         <LegacyRedirect />
         <Suspense fallback={<PageLoader />}>
-          <Routes>
-            <Route path="/" element={<Layout />}>{pageRoutes()}</Route>
-            <Route path="/es" element={<Layout />}>{pageRoutes()}</Route>
-            <Route path="/en" element={<Layout />}>{pageRoutes()}</Route>
-            <Route path="/fr" element={<Layout />}>{pageRoutes()}</Route>
-          </Routes>
+          <Routes>{routeTree}</Routes>
         </Suspense>
       </LanguageProvider>
     </BrowserRouter>

@@ -81,7 +81,7 @@ export default function Home() {
                 >
                     <div className="carousel-inner">
                         <div className={`carousel-item ${slide === 0 ? 'active' : ''}`}>
-                            <img className="w-100" src="/img/galeria/Carousel/carousel-1.webp" alt={t('home.alt_slide1')} width="1920" height="1080" fetchPriority="high" />
+                            <img className="w-100" sizes="(max-width: 767px) 320px, 100vw" srcSet="/img/galeria/Carousel/carousel-1-960.webp 960w, /img/galeria/Carousel/carousel-1.webp 1600w" src="/img/galeria/Carousel/carousel-1.webp" alt={t('home.alt_slide1')} width="1920" height="1080" fetchPriority="high" />
                             <div className="carousel-caption d-flex flex-column align-items-center justify-content-center">
                                 <p className="text-primary m-0 font-weight-bold text-uppercase" style={{ letterSpacing: '3px', fontSize: '1rem' }}>{t('carousel.club')}</p>
                                 <h1 className="display-2 m-0 mt-2 mt-md-4 text-white font-weight-bold">{t('carousel.slide1.title')}</h1>
@@ -119,7 +119,7 @@ export default function Home() {
                             </div>
                         </div>
                         <div className={`carousel-item ${slide === 3 ? 'active' : ''}`}>
-                            <img className="w-100" src="/img/galeria/Carousel/carousel-3.webp" alt={t('home.alt_slide3')} loading="lazy" width="1920" height="1080" />
+                            <img className="w-100" sizes="(max-width: 767px) 320px, 100vw" srcSet="/img/galeria/Carousel/carousel-3-960.webp 960w, /img/galeria/Carousel/carousel-3.webp 1600w" src="/img/galeria/Carousel/carousel-3.webp" alt={t('home.alt_slide3')} loading="lazy" width="1920" height="1080" />
                             <div className="carousel-caption d-flex flex-column align-items-center justify-content-center">
                                 <p className="text-primary m-0 font-weight-bold text-uppercase" style={{ letterSpacing: '3px', fontSize: '1rem' }}>{t('carousel.club')}</p>
                                 <h2 className="display-2 m-0 mt-2 mt-md-4 text-white font-weight-bold">{t('carousel.slide3.title')}</h2>
@@ -127,7 +127,7 @@ export default function Home() {
                             </div>
                         </div>
                         <div className={`carousel-item ${slide === 4 ? 'active' : ''}`}>
-                            <img className="w-100" src="/img/galeria/Minicopa2026/Fotogrup.webp" alt={t('home.alt_minicopa')} loading="lazy" width="1920" height="1080" />
+                            <img className="w-100" sizes="(max-width: 767px) 320px, 100vw" srcSet="/img/galeria/Minicopa2026/Fotogrup-960.webp 960w, /img/galeria/Minicopa2026/Fotogrup.webp 1600w" src="/img/galeria/Minicopa2026/Fotogrup.webp" alt={t('home.alt_minicopa')} loading="lazy" width="1920" height="1080" />
                             <div className="carousel-caption d-flex flex-column align-items-center justify-content-center">
                                 <p className="text-primary m-0 font-weight-bold text-uppercase" style={{ letterSpacing: '3px', fontSize: '1rem' }}>{t('carousel.club')}</p>
                                 <h2 className="display-2 m-0 mt-2 mt-md-4 text-white font-weight-bold">{t('carousel.slide4.title')}</h2>
@@ -197,7 +197,7 @@ export default function Home() {
             <div className="container section-padding">
                 <div className="row align-items-center">
                     <div className="col-lg-6">
-                        <img className="img-fluid mb-4 mb-lg-0 rounded-lg shadow-lg" src="/img/grup-club.webp" alt={t('home.alt_cloenda')} loading="lazy" width="600" height="450" style={{ borderRadius: '24px' }} />
+                        <img className="img-fluid mb-4 mb-lg-0 rounded-lg shadow-lg" sizes="(max-width: 575px) 320px, (min-width: 992px) 540px, 100vw" srcSet="/img/grup-club-960.webp 960w, /img/grup-club.webp 1080w" src="/img/grup-club.webp" alt={t('home.alt_cloenda')} loading="lazy" width="600" height="450" style={{ borderRadius: '24px' }} />
                     </div>
                     <div className="col-lg-6 pl-lg-5">
                         <h2 className="display-4 font-weight-bold mb-4 text-uppercase" style={{ letterSpacing: '1px' }}>{t('about.title')}</h2>
