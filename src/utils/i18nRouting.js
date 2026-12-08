@@ -3,6 +3,8 @@
 // at module level).
 export const LANGUAGES = ['ca', 'es', 'en', 'fr'];
 export const DEFAULT_LANGUAGE = 'ca';
+// S'envia amb els formularis perquè el club sàpiga en quin idioma contestar
+export const FORM_LANGUAGE_NAMES = { ca: 'Català', es: 'Castellà', en: 'Anglès', fr: 'Francès' };
 const PREFIXED = ['es', 'en', 'fr'];
 
 export function getLangFromPath(pathname) {

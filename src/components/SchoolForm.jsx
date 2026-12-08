@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
+import { FORM_LANGUAGE_NAMES } from '../utils/i18nRouting';
 
 export default function SchoolForm() {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const [status, setStatus] = useState(null); // null, 'sending', 'success', 'error'
 
     const handleSubmit = async (e) => {
@@ -58,9 +59,10 @@ export default function SchoolForm() {
                 <input type="hidden" name="_template" value="table" />
                 <input type="hidden" name="_subject" value="Nova Inscripció Escola d'Escacs" />
                 <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="idioma" value={FORM_LANGUAGE_NAMES[language]} />
 
                 {/* Autoresponse */}
-                <input type="hidden" name="_autoresponse" value="Hem rebut la teva sol·licitud d'inscripció correctament. Ens posarem en contacte amb tu ben aviat. / Hemos recibido tu solicitud correctamente. Contactaremos contigo pronto." />
+                <input type="hidden" name="_autoresponse" value={t('school.form.autoresponse')} />
 
                 <div className="form-group mb-3">
                     <input type="text" className="form-control p-4" id="name" name="name" placeholder={t('contact.form.name')} required />

@@ -4,12 +4,12 @@
 //
 // Errors (trenquen la web o la deixen en català en un altre idioma):
 //   - claus que es fan servir al codi amb t('...') i no existeixen a ca.js
-//   - claus de ca.js que falten a es.js o en.js
+//   - claus de ca.js que falten a es.js, en.js o fr.js
 //   - notícies sense títol, resum o contingut en es o en
 //   - tornejos del circuit sense traducció es/en/fr (circuitTranslations.js)
 //   - text escrit directament dins d'un .jsx (s'hauria de posar a translations/ i fer servir t())
 // Avisos (no bloquegen):
-//   - claus que en francès es mostren en anglès (fr.js no les té)
+//   - claus que en francès tenen el mateix text que en anglès (potser sense traduir)
 //   - notícies sense francès (es mostren en anglès)
 //
 // Per a un text que no s'ha de traduir (un nom propi, un exemple), posa el comentari
@@ -35,10 +35,10 @@ const L = {};
 for (const l of ['ca', 'es', 'en', 'fr']) L[l] = (await load(`src/data/translations/${l}.js`)).default;
 const caKeys = Object.keys(L.ca);
 
-for (const l of ['es', 'en']) {
+for (const l of ['es', 'en', 'fr']) {
     for (const k of caKeys) if (!(k in L[l])) err(`Falten a ${l}.js`, `${k} = ${JSON.stringify(L.ca[k]).slice(0, 90)}`);
 }
-// fr.js fa { ...en, ...fr }: si el valor és el de l'anglès (i no és un nom igual en català), surt en anglès
+// Francès igual que l'anglès (i no és un nom igual en català): probablement està sense traduir
 for (const k of caKeys) {
     const v = L.fr[k];
     // Només frases (3 paraules o més): «Contact» o «Masterclass» són correctes en francès

@@ -3,6 +3,7 @@ import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
 import { Link } from '../components/LocalizedLink';
 import { useLanguage } from '../context/LanguageContext';
+import { FORM_LANGUAGE_NAMES } from '../utils/i18nRouting';
 import SignupSoon from '../components/SignupSoon';
 import { CIRCUIT_SIGNUP_OPEN } from '../data/circuitConfig';
 
@@ -10,7 +11,7 @@ import { CIRCUIT_SIGNUP_OPEN } from '../data/circuitConfig';
 const posterImg = '/cartells/tancats.webp';
 
 export default function TorneigGMMIAugost() {
-    const { t, tHtml } = useLanguage();
+    const { t, tHtml, language } = useLanguage();
     const [selectedImage, setSelectedImage] = useState(null);
     const [formData, setFormData] = useState({
         title: '', name: '', fideId: '', flag: '', elo: '', phone: ''
@@ -33,7 +34,7 @@ export default function TorneigGMMIAugost() {
                     'Content-Type': 'application/json',
                     'Accept': 'application/json'
                 },
-                body: JSON.stringify(formData)
+                body: JSON.stringify({ ...formData, idioma: FORM_LANGUAGE_NAMES[language] })
             });
 
             if (response.ok) {

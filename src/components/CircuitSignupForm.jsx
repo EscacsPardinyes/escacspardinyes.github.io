@@ -1,11 +1,12 @@
 import { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
+import { FORM_LANGUAGE_NAMES } from '../utils/i18nRouting';
 import { circuitUi } from '../data/circuitStrings';
 
 const currentYear = 2027;
 
 export default function CircuitSignupForm({ tournament, birthFrom = 1940, birthTo = 2022, federatedOnly = false, formType = 'standard', lang = 'ca' }) {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const f = (circuitUi[lang] || circuitUi.ca).form;
     const [status, setStatus] = useState(null); // null, 'sending', 'success', 'error'
     const titled = formType === 'tancat';
@@ -46,6 +47,7 @@ export default function CircuitSignupForm({ tournament, birthFrom = 1940, birthT
                 <input type="hidden" name="_template" value="table" />
                 <input type="hidden" name="_subject" value={`Inscripció: ${tournament}`} />
                 <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="idioma" value={FORM_LANGUAGE_NAMES[language]} />
                 <input type="hidden" name="_autoresponse" value={f.autoresponse(tournament)} />
                 <input type="hidden" name="tournament" value={tournament} />
 

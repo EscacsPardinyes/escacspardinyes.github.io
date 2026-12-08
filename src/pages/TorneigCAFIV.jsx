@@ -2,7 +2,6 @@ import { useLanguage } from '../context/LanguageContext';
 import { Link } from '../components/LocalizedLink';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
-import CafivForm from '../components/CafivForm';
 
 const organizers = [
     { src: '/img/galeria/logos/logo.webp', key: 'cafiv.organizer_pardinyes', alt: 'Club Escacs Pardinyes', col: 'col-sm-5' },
@@ -136,22 +135,8 @@ export default function TorneigCAFIV() {
                         </div>
                     </div>
 
-                    <div className="col-lg-6 order-1 order-lg-2 mb-5 mb-lg-0" id="inscripcio">
-                        <h3 className="font-weight-bold mb-3">
-                            <i className="fa fa-clipboard-list text-primary mr-2" aria-hidden="true"></i>
-                            {t('cafiv.signup_title')}
-                        </h3>
-                        <ul className="list-unstyled d-lg-none mb-3">
-                            <li dangerouslySetInnerHTML={tHtml('cafiv.date')}></li>
-                            <li dangerouslySetInnerHTML={tHtml('cafiv.time')}></li>
-                            <li dangerouslySetInnerHTML={tHtml('cafiv.location')}></li>
-                        </ul>
-                        <p className="mb-4">{t('cafiv.signup_text')}</p>
-                        <CafivForm />
-                        <p className="mt-3 mb-0 small text-center">
-                            <Link to="/contact">{t('cafiv.signup_btn')}</Link>
-                        </p>
-                        <div className="text-center mt-5">
+                    <div className="col-lg-6 order-1 order-lg-2 mb-5 mb-lg-0">
+                        <div className="text-center">
                             <img
                                 src="/img/galeria/TorneigCAFIV/cartell-cafiv.webp"
                                 alt={t('cafiv.poster_alt')}

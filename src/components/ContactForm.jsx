@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
+import { FORM_LANGUAGE_NAMES } from '../utils/i18nRouting';
 
 export default function ContactForm() {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const [status, setStatus] = useState(null); // null, 'sending', 'success', 'error'
 
     const handleSubmit = async (e) => {
@@ -56,7 +57,8 @@ export default function ContactForm() {
                 <input type="hidden" name="_template" value="table" />
                 <input type="hidden" name="_subject" value="Nou missatge de web Escacs Pardinyes" />
                 <input type="hidden" name="_captcha" value="false" />
-                <input type="hidden" name="_autoresponse" value="Hem rebut el teu missatge correctament. Ens posarem en contacte amb tu ben aviat." />
+                <input type="hidden" name="idioma" value={FORM_LANGUAGE_NAMES[language]} />
+                <input type="hidden" name="_autoresponse" value={t('contact.form.autoresponse')} />
 
                 <div className="row">
                     <div className="col-md-6 mb-3">

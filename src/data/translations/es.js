@@ -285,6 +285,8 @@ export default {
     "contact.form.message": "Mensaje",
     "contact.form.send": "Enviar Mensaje",
     "contact.form.success": "¡Mensaje enviado correctamente! Te responderemos pronto.",
+    "contact.form.autoresponse": "Hemos recibido tu mensaje correctamente. Nos pondremos en contacto contigo muy pronto.",
+    "school.form.autoresponse": "Hemos recibido tu solicitud de inscripción correctamente. Nos pondremos en contacto contigo muy pronto.",
     "contact.form.link": "/privacy",
     "contact.form.privacy": "He leído y acepto la ",
     "contact.form.policy": "política de privacidad",

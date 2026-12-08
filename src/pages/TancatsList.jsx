@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from '../components/LocalizedLink';
 import { useLanguage } from '../context/LanguageContext';
+import { FORM_LANGUAGE_NAMES } from '../utils/i18nRouting';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
 import SignupSoon from '../components/SignupSoon';
@@ -14,7 +15,7 @@ const UPCOMING = ['tancats', 'tancat-open-ciutat-de-lleida'];
 const posterImg = '/img/galeria/Setmana Santa 2026/CERRADOS DE GM Y MI SEMANA SANTA 2026 DEL CLUB ESCACS DE PARDINYES.webp';
 
 export default function TancatsList() {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const getTournament = useCircuitTournament();
 
     const [formData, setFormData] = useState({
@@ -40,7 +41,7 @@ export default function TancatsList() {
                     'Content-Type': 'application/json',
                     'Accept': 'application/json'
                 },
-                body: JSON.stringify(formData)
+                body: JSON.stringify({ ...formData, idioma: FORM_LANGUAGE_NAMES[language] })
             });
 
             if (response.ok) {

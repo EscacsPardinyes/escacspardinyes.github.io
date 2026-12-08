@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { useLanguage } from '../context/LanguageContext';
+import { FORM_LANGUAGE_NAMES } from '../utils/i18nRouting';
 import { getConsent, CONSENT_CHANGE_EVENT } from '../utils/consent';
 
 const DISMISSED_KEY = 'newsletter_dismissed';
@@ -13,7 +14,7 @@ function isDismissed() {
 }
 
 export default function NewsletterModal() {
-    const { t, tHtml } = useLanguage();
+    const { t, tHtml, language } = useLanguage();
     const [showModal, setShowModal] = useState(false);
     const [status, setStatus] = useState(null); // null, 'sending', 'success', 'error'
     const [dismissed, setDismissed] = useState(isDismissed);
@@ -155,6 +156,7 @@ export default function NewsletterModal() {
                         >
                             <input type="hidden" name="_subject" value="Nova Subscripció Newsletter" />
                             <input type="hidden" name="_captcha" value="false" />
+                            <input type="hidden" name="idioma" value={FORM_LANGUAGE_NAMES[language]} />
                             <input type="text" name="_honey" style={{ display: 'none' }} tabIndex="-1" autoComplete="off" />
 
                             <div className="form-group mb-3">

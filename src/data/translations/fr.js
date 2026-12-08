@@ -228,6 +228,8 @@ const fr = {
     "contact.form.message": "Message",
     "contact.form.send": "Envoyer le message",
     "contact.form.success": "Message envoyé avec succès ! Nous vous répondrons bientôt.",
+    "contact.form.autoresponse": "Nous avons bien reçu votre message. Nous vous contacterons très bientôt.",
+    "school.form.autoresponse": "Nous avons bien reçu votre demande d'inscription. Nous vous contacterons très bientôt.",
     "contact.form.privacy": "J'ai lu et j'accepte la ",
     "contact.form.policy": "politique de confidentialité",
 

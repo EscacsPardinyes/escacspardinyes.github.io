@@ -95,33 +95,6 @@ export default function TorneigBordeta() {
                 </div>
             </div>
 
-            {/* Formulari d'Inscripció */}
-            <div className="container pb-5">
-                <hr className="mb-5" />
-                <h3 className="text-center font-weight-bold mb-4">
-                    <i className="fa fa-clipboard-list text-primary mr-2"></i>
-                    {t('bordeta.form_title')}
-                </h3>
-                <div className="row justify-content-center">
-                    <div className="col-lg-8">
-                        <div className="rounded shadow p-3" style={{ backgroundColor: '#fff' }}>
-                            <iframe
-                                src="https://docs.google.com/forms/d/e/1FAIpQLSfxLuUGFq3U7arqV6eVOn_umFXhc1lC3fLS4eFzbXmT0SHG1A/viewform?embedded=true"
-                                width="100%"
-                                height="1279"
-                                frameBorder="0"
-                                marginHeight="0"
-                                marginWidth="0"
-                                title={t('bordeta.form_title')}
-                                style={{ border: 'none', maxWidth: '100%' }}
-                            >
-                                S&apos;està carregant…
-                            </iframe>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
             {/* Secció Classes d'Escacs */}
             <div className="container pb-5">
                 <hr className="mb-5" />

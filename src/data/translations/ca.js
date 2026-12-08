@@ -280,6 +280,8 @@ export default {
     "contact.form.message": "Missatge",
     "contact.form.send": "Enviar Missatge",
     "contact.form.success": "Missatge enviat correctament! Et respondrem aviat.",
+    "contact.form.autoresponse": "Hem rebut el teu missatge correctament. Ens posarem en contacte amb tu ben aviat.",
+    "school.form.autoresponse": "Hem rebut la teva sol·licitud d'inscripció correctament. Ens posarem en contacte amb tu ben aviat.",
     "contact.form.link": "/privacy",
     "contact.form.privacy": "He llegit i accepto la ",
     "contact.form.policy": "política de privacitat",

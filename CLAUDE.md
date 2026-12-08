@@ -13,7 +13,7 @@ Web del club d'escacs de Lleida. React 19 + Vite, GitHub Pages, deploy automàti
 
 ## Convencions
 
-- Tot el contingut va en 4 idiomes: `ca`, `es`, `en`, `fr` (el francès agafa l'anglès com a base i només té les claus que sobreescriu). El francès de les notícies és a `src/data/news-fr.js`: `npm run i18n:news` el genera amb el model local (Ollama, `gemma2:9b`) per a les notícies que no en tenen; revisa'l abans de publicar. Un hook de Claude Code (`scripts/i18n-hook.mjs`) no deixa acabar si hi ha canvis a `src/` i `npm run i18n` dona errors.
+- Tot el contingut va en 4 idiomes: `ca`, `es`, `en`, `fr` (`fr.js` és complet, com els altres; si hi falta una clau, `npm run i18n` dona error). El francès de les notícies és a `src/data/news-fr.js`: `npm run i18n:news` el genera amb el model local (Ollama, `gemma2:9b`) per a les notícies que no en tenen; revisa'l abans de publicar. Un hook de Claude Code (`scripts/i18n-hook.mjs`) no deixa acabar si hi ha canvis a `src/` i `npm run i18n` dona errors.
 - Cap text visible escrit directament en un `.jsx` (ni `alt`, `title`, `aria-label`, `placeholder`): sempre una clau a `src/data/translations/` i `t('clau')`. En acabar qualsevol canvi, `npm run i18n` ha de donar 0 errors; GitHub ho comprova a cada PR. Un nom propi que no es tradueix porta el comentari `i18n-ignore` a la mateixa línia. Els enllaços interns porten el prefix d'idioma (`/es/...`, `/en/...`); en components fes servir `LocalizedLink`.
 - Camps d'una notícia: `id`, `title`, `date` (`YYYY-MM-DD`), `category`, `image`, `summary`, `content` (HTML) i opcionalment `oldIds`, `gallery`. Cada idioma és `{ ca, es, en }`.
 - Sense emojis decoratius a encapçalaments ni títols de notícies.

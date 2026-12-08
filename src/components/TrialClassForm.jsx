@@ -1,10 +1,11 @@
 import { useState } from 'react';
 import { Link } from './LocalizedLink';
 import { useLanguage } from '../context/LanguageContext';
+import { FORM_LANGUAGE_NAMES } from '../utils/i18nRouting';
 
 // Short "free trial class" form shown on the first screen of the Home page
 export default function TrialClassForm() {
-    const { t, localize } = useLanguage();
+    const { t, localize, language } = useLanguage();
     const [status, setStatus] = useState(null); // null, 'sending', 'success', 'error'
 
     const handleSubmit = async (e) => {
@@ -53,6 +54,7 @@ export default function TrialClassForm() {
                     <input type="hidden" name="_template" value="table" />
                     <input type="hidden" name="_subject" value="Classe de prova gratuïta (web, pàgina d'inici)" />
                     <input type="hidden" name="_captcha" value="false" />
+                    <input type="hidden" name="idioma" value={FORM_LANGUAGE_NAMES[language]} />
 
                     <div className="trial-field">
                         <label htmlFor="trial-name">{t('trial.name')}</label>
