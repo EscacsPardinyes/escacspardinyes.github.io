@@ -1,0 +1,19 @@
+name: Traduccions
+
+# Comprova que no quedi res sense traduir (npm run i18n). No instal·la dependències:
+# l'script només llegeix els fitxers de dades.
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+
+jobs:
+  i18n:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Comprova les traduccions
+        run: node scripts/check-i18n.mjs --ci

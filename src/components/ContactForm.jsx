@@ -41,8 +41,8 @@ export default function ContactForm() {
                     <i className="fas fa-check fa-2x"></i>
                 </div>
                 <h4 className="font-weight-bold mb-3">{t('contact.form.success')}</h4>
-                <p className="text-muted mb-4">Hem rebut el teu missatge. T'escriurem ben aviat!</p>
-                <button onClick={() => setStatus(null)} className="btn btn-primary rounded-pill">Enviar un altre missatge</button>
+                <p className="text-muted mb-4">{t('contactform.success')}</p>
+                <button onClick={() => setStatus(null)} className="btn btn-primary rounded-pill">{t('contactform.send_another')}</button>
             </div>
         );
     }

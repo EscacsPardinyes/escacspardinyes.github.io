@@ -13,7 +13,8 @@ Web del club d'escacs de Lleida. React 19 + Vite, GitHub Pages, deploy automàti
 
 ## Convencions
 
-- Tot el contingut va en 3 idiomes: `ca`, `es`, `en`. Els enllaços interns porten el prefix d'idioma (`/es/...`, `/en/...`); en components fes servir `LocalizedLink`.
+- Tot el contingut va en 4 idiomes: `ca`, `es`, `en`, `fr` (el francès agafa l'anglès com a base i només té les claus que sobreescriu).
+- Cap text visible escrit directament en un `.jsx` (ni `alt`, `title`, `aria-label`, `placeholder`): sempre una clau a `src/data/translations/` i `t('clau')`. En acabar qualsevol canvi, `npm run i18n` ha de donar 0 errors; GitHub ho comprova a cada PR. Un nom propi que no es tradueix porta el comentari `i18n-ignore` a la mateixa línia. Els enllaços interns porten el prefix d'idioma (`/es/...`, `/en/...`); en components fes servir `LocalizedLink`.
 - Camps d'una notícia: `id`, `title`, `date` (`YYYY-MM-DD`), `category`, `image`, `summary`, `content` (HTML) i opcionalment `oldIds`, `gallery`. Cada idioma és `{ ca, es, en }`.
 - Sense emojis decoratius a encapçalaments ni títols de notícies.
 - Imatges de notícies a `public/img/galeria/Noticies/<slug>/`, en `.webp` (`npm run optimize`).

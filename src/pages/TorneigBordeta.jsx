@@ -51,7 +51,7 @@ export default function TorneigBordeta() {
                     <div className="col-lg-6 mb-4 mb-lg-0 text-center">
                         <img
                             src="/img/galeria/TorneigBordeta/cartell-bordeta.webp"
-                            alt="Cartell oficial del Torneig d'Escacs Casal d'Avis de la Bordeta"
+                            alt={t('bordeta.poster_alt')}
                             className="img-fluid rounded shadow"
                             onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/600x800/2A769C/ffffff?text=TORNEIG+BORDETA' }}
                         />

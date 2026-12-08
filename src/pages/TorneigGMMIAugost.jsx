@@ -129,7 +129,7 @@ export default function TorneigGMMIAugost() {
 
                             <div className="mb-4">
                                 <Link to="/tancats-setmana-santa-2026" className="btn btn-outline-primary btn-sm mr-2 mb-2"><i className="fa fa-calendar-alt mr-1"></i>{t('gmmi27.previous')}</Link>
-                                <Link to="/tancat-open-ciutat-de-lleida" className="btn btn-outline-primary btn-sm mb-2"><i className="fa fa-chess-knight mr-1"></i>Tancat «Ciutat de Lleida» (juliol 2027)</Link>
+                                <Link to="/tancat-open-ciutat-de-lleida" className="btn btn-outline-primary btn-sm mb-2"><i className="fa fa-chess-knight mr-1"></i>{t('gmmi27.tancat_link')}</Link>
                             </div>
 
                             {/* Formulari d'Inscripció / Reserva de Plaça */}

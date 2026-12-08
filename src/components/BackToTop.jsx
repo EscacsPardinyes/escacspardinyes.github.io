@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react';
+import { useLanguage } from '../context/LanguageContext';
 
 export default function BackToTop() {
+    const { t } = useLanguage();
     const [isVisible, setIsVisible] = useState(false);
 
     const toggleVisibility = () => {
@@ -27,7 +29,7 @@ export default function BackToTop() {
         <button
             onClick={scrollToTop}
             className={`btn btn-primary back-to-top ${isVisible ? 'show' : ''}`}
-            aria-label="Back to top"
+            aria-label={t('common.back_to_top')}
             style={{
                 position: 'fixed',
                 bottom: '30px',

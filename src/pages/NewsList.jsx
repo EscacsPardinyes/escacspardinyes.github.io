@@ -162,7 +162,7 @@ export default function NewsList() {
                 {/* Pagination Controls */}
                 {totalPages > 1 && (
                     <div className="d-flex justify-content-center align-items-center mt-5 mb-4">
-                        <nav aria-label="Page navigation">
+                        <nav aria-label={t('common.page_navigation')}>
                             <ul className="pagination pagination-lg mb-0" style={{ gap: '8px' }}>
                                 <li className={`page-item ${currentPage === 1 ? 'disabled' : ''}`}>
                                     <button

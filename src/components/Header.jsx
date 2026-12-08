@@ -79,7 +79,7 @@ export default function Header() {
                         display: 'block'
                     }}>Club Escacs Pardinyes</span>
                 </Link>
-                <button type="button" className="navbar-toggler border-0" onClick={toggleMenu} aria-label="Toggle navigation">
+                <button type="button" className="navbar-toggler border-0" onClick={toggleMenu} aria-label={t('nav.toggle')}>
                     <span className="navbar-toggler-icon"></span>
                 </button>
                 <div className={`collapse navbar-collapse justify-content-between ${isMenuOpen ? 'show' : ''}`} id="navbarCollapse">

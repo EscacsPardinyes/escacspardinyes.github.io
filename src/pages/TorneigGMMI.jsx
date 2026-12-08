@@ -80,7 +80,7 @@ export default function TorneigGMMI() {
                 <div className="row">
                     <div className="col-lg-6 mb-4 mb-lg-0 text-center">
                         <img src={posterImg}
-                            alt="Cartell oficial del Torneig de GM i MI"
+                            alt={t('gmmi.poster_alt')}
                             className="img-fluid rounded shadow"
                             onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/600x800/2A769C/ffffff?text=CARTEL+TORNEIG+ESCASCS' }}
                             loading="lazy"
@@ -219,7 +219,7 @@ export default function TorneigGMMI() {
                         </button>
                         <img 
                             src={selectedImage} 
-                            alt="Imatge ampliada" 
+                            alt={t('common.enlarged_image')} 
                             style={{ maxWidth: '100%', maxHeight: '90vh', objectFit: 'contain' }} 
                             className="rounded shadow-lg"
                         />
