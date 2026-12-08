@@ -70,7 +70,7 @@ export default function Header() {
                 right: 0,
                 zIndex: 1050
              }}>
-            <nav className={`navbar navbar-expand-lg navbar-dark py-3 ${isScrolled ? 'py-lg-1' : 'py-lg-3'}`} style={{ transition: 'all 0.5s' }}>
+            <nav className={`navbar navbar-expand-xl navbar-dark py-3 ${isScrolled ? 'py-xl-1' : 'py-xl-3'}`} style={{ transition: 'all 0.5s' }}>
                 <Link to="/" className="navbar-brand">
                     {/* Font size comes from modern.css (.navbar-brand span) */}
                     <span className="m-0 display-4 font-weight-bold text-uppercase text-white" style={{
@@ -79,11 +79,11 @@ export default function Header() {
                         display: 'block'
                     }}>Club Escacs Pardinyes</span>
                 </Link>
-                <button type="button" className="navbar-toggler border-0" onClick={toggleMenu} aria-label="Toggle navigation">
+                <button type="button" className="navbar-toggler border-0" onClick={toggleMenu} aria-label={t('nav.toggle')}>
                     <span className="navbar-toggler-icon"></span>
                 </button>
                 <div className={`collapse navbar-collapse justify-content-between ${isMenuOpen ? 'show' : ''}`} id="navbarCollapse">
-                    <div className="navbar-nav ml-auto p-4 p-lg-0 bg-lg-transparent">
+                    <div className="navbar-nav ml-auto p-4 p-xl-0 bg-xl-transparent">
                         <NavLink to="/" className={({ isActive }) => `nav-item nav-link ${isActive ? 'active' : ''}`} onClick={() => setIsMenuOpen(false)}>{t('nav.home')}</NavLink>
                         <NavLink to="/about" className={({ isActive }) => `nav-item nav-link ${isActive ? 'active' : ''}`} onClick={() => setIsMenuOpen(false)}>{t('nav.about')}</NavLink>
 
@@ -91,6 +91,7 @@ export default function Header() {
                         <NavLink to="/school" className={({ isActive }) => `nav-item nav-link ${isActive ? 'active' : ''}`} onClick={() => setIsMenuOpen(false)}>{t('nav.school')}</NavLink>
                         <NavLink to="/federat" className={({ isActive }) => `nav-item nav-link ${isActive ? 'active' : ''}`} onClick={() => setIsMenuOpen(false)}>{t('nav.federated')}</NavLink>
                         <NavLink to="/tancats" className={({ isActive }) => `nav-item nav-link ${isActive ? 'active' : ''}`} onClick={() => setIsMenuOpen(false)}>{t('nav.tancats')}</NavLink>
+                        <NavLink to="/torneig-nadal-2027" className={({ isActive }) => `nav-item nav-link ${isActive ? 'active' : ''}`} onClick={() => setIsMenuOpen(false)}>{t('nav.nadal2027')}</NavLink>
                         <NavLink to="/contact" className={({ isActive }) => `nav-item nav-link ${isActive ? 'active' : ''}`} onClick={() => setIsMenuOpen(false)}>{t('nav.contact')}</NavLink>
 
                         <button 
@@ -100,10 +101,10 @@ export default function Header() {
                                 setIsMenuOpen(false);
                                 window.dispatchEvent(new CustomEvent('open-search-modal'));
                             }}
-                            title="Cerca (Cmd/Ctrl + K)"
+                            title={t('nav.search_title')}
                         >
                             <i className="fa fa-search"></i>
-                            <span className="d-lg-none ml-2">Cercar</span>
+                            <span className="d-xl-none ml-2">{t('nav.search')}</span>
                         </button>
 
                         <ThemeToggle />

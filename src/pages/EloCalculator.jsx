@@ -16,7 +16,7 @@ export default function EloCalculator() {
 
     const addGame = () => {
         if (rivals.length >= 9) {
-            setErrorLimit("❌ Màxim 10 rivals."); // This could also be translated if needed
+            setErrorLimit(t('elopage.max_rivals'));
             return;
         }
         setErrorLimit('');
@@ -72,7 +72,7 @@ export default function EloCalculator() {
 
     return (
         <>
-            <SEO title={t('elo.header')} description="Calcula la variació del teu ELO FIDE/FCE de forma ràpida i senzilla. Eina gratuïta per als jugadors del Club Escacs Pardinyes i de Lleida." />
+            <SEO title={t('elo.header')} description={t('elopage.seo_description')} />
             {/* Page Header Start */}
             <div className="container-fluid page-header mb-5">
                 <div className="d-flex flex-column align-items-center justify-content-center pt-0 pt-lg-5" style={{ minHeight: '400px' }}>
@@ -92,7 +92,7 @@ export default function EloCalculator() {
                 <div className="text-center mb-5">
                     <h2 className="display-3 font-weight-bold mb-3">{t('elo.title')}</h2>
                     <p className="lead mx-auto text-muted" style={{ maxWidth: '700px' }}>
-                        Calcula la teva variació d'Elo FIDE/FCE de forma ràpida i senzilla. Afegeix tantes rondes com hagis jugat al torneig.
+                        {t('elopage.intro')}
                     </p>
                 </div>
 
@@ -112,9 +112,9 @@ export default function EloCalculator() {
                                     <div className="input-group">
                                         <span className="input-group-text bg-white border-right-0"><i className="fas fa-bolt text-primary"></i></span>
                                         <select id="kFactor" className="form-control border-left-0 shadow-none" value={kFactor} onChange={(e) => setKFactor(e.target.value)} style={{ height: '50px' }}>
-                                            <option value="40">K = 40 (Joves / Nous)</option>
-                                            <option value="20">K = 20 (General)</option>
-                                            <option value="10">K = 10 (Pro / +2400)</option>
+                                            <option value="40">{t('elopage.k40')}</option>
+                                            <option value="20">{t('elopage.k20')}</option>
+                                            <option value="10">{t('elopage.k10')}</option>
                                         </select>
                                     </div>
                                 </div>
@@ -123,12 +123,12 @@ export default function EloCalculator() {
                             <div className="p-4 mb-4" style={{ backgroundColor: 'rgba(255, 193, 7, 0.05)', borderRadius: '20px', border: '1px dashed var(--primary-color)' }}>
                                 <h5 className="mb-4 font-weight-bold d-flex align-items-center">
                                     <span className="badge bg-primary text-dark mr-2 rounded-circle d-flex align-items-center justify-content-center" style={{ width: '24px', height: '24px' }}>1</span>
-                                    Ronda inicial
+                                    {t('elopage.round_first')}
                                 </h5>
                                 <div className="row">
                                     <div className="col-md-7">
                                         <label htmlFor="opponentElo" className="small text-muted">{t('elo.opponent_elo')}</label>
-                                        <input type="number" id="opponentElo" name="opponentElo" className="form-control" placeholder="Elo rival" value={opponentElo} onChange={(e) => setOpponentElo(e.target.value)} />
+                                        <input type="number" id="opponentElo" name="opponentElo" className="form-control" placeholder={t('elopage.rival_ph')} value={opponentElo} onChange={(e) => setOpponentElo(e.target.value)} />
                                     </div>
                                     <div className="col-md-5">
                                         <label htmlFor="result" className="small text-muted">{t('elo.result')}</label>
@@ -142,7 +142,7 @@ export default function EloCalculator() {
                                 {firstVariation !== null && (
                                     <div className="mt-3 font-weight-bold" style={{ color: firstVariation >= 0 ? '#28a745' : '#dc3545' }}>
                                         <i className={`fas fa-caret-${firstVariation >= 0 ? 'up' : 'down'} mr-1`}></i>
-                                        Variació: {firstVariation > 0 ? '+' : ''}{firstVariation.toFixed(1)}
+                                        {t('elopage.variation')}: {firstVariation > 0 ? '+' : ''}{firstVariation.toFixed(1)}
                                     </div>
                                 )}
                             </div>
@@ -155,12 +155,12 @@ export default function EloCalculator() {
                                         </button>
                                         <h5 className="mb-4 font-weight-bold d-flex align-items-center">
                                             <span className="badge bg-dark text-white mr-2 rounded-circle d-flex align-items-center justify-content-center" style={{ width: '24px', height: '24px' }}>{index + 2}</span>
-                                            Ronda {index + 2}
+                                            {t('elopage.round')} {index + 2}
                                         </h5>
                                         <div className="row">
                                             <div className="col-md-7">
                                                 <label htmlFor={`opponentElo-${index}`} className="small text-muted">{t('elo.opponent_elo')}</label>
-                                                <input type="number" id={`opponentElo-${index}`} name={`opponentElo-${index}`} className="form-control" placeholder="Elo rival" value={rival.opponentElo} onChange={(e) => updateRivalElo(index, e.target.value)} />
+                                                <input type="number" id={`opponentElo-${index}`} name={`opponentElo-${index}`} className="form-control" placeholder={t('elopage.rival_ph')} value={rival.opponentElo} onChange={(e) => updateRivalElo(index, e.target.value)} />
                                             </div>
                                             <div className="col-md-5">
                                                 <label htmlFor={`result-${index}`} className="small text-muted">{t('elo.result')}</label>
@@ -174,7 +174,7 @@ export default function EloCalculator() {
                                         {rival.variation !== null && (
                                             <div className="mt-3 font-weight-bold" style={{ color: rival.variation >= 0 ? '#28a745' : '#dc3545' }}>
                                                 <i className={`fas fa-caret-${rival.variation >= 0 ? 'up' : 'down'} mr-1`}></i>
-                                                Variació: {rival.variation > 0 ? '+' : ''}{rival.variation.toFixed(1)}
+                                                {t('elopage.variation')}: {rival.variation > 0 ? '+' : ''}{rival.variation.toFixed(1)}
                                             </div>
                                         )}
                                     </div>
@@ -233,15 +233,15 @@ export default function EloCalculator() {
                                     </div>
                                     <div className="p-3 bg-white rounded-xl shadow-sm border-left border-danger mt-3" style={{ borderLeftWidth: '4px !important' }}>
                                         <h6 className="font-weight-bold mb-1">K = 10</h6>
-                                        <p className="small mb-0 text-muted">Per a jugadors que han arribat a 2400 Elo en algun moment.</p>
+                                        <p className="small mb-0 text-muted">{t('elopage.k10_text')}</p>
                                     </div>
                                 </div>
                             </div>
                             
                             <div className="p-4 bg-primary rounded-xl shadow-md text-dark">
-                                <h5 className="font-weight-bold mb-2">Com funciona?</h5>
+                                <h5 className="font-weight-bold mb-2">{t('elopage.how_title')}</h5>
                                 <p className="small mb-0 opacity-80">
-                                    L'Elo es calcula basant-se en la probabilitat de victòria segons la diferència de punts entre els jugadors. La fórmula utilitzada és la oficial de la FIDE.
+                                    {t('elopage.how_text')}
                                 </p>
                             </div>
                         </div>

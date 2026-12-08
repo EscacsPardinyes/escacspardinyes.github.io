@@ -1,4 +1,4 @@
-// Traduccions (es, en) dels tornejos del circuit que en tenen: Open, el seu Tancat i el Premi Actiu.
+// Traduccions (es, en, fr) dels tornejos del circuit que en tenen: Open, el seu Tancat, el Premi Actiu i el Torneig de Nadal.
 // Els altres tornejos queden en català. Cada idioma sobreescriu només els camps que defineix;
 // els premis (prizeGroups) es tradueixen amb el diccionari de termes de sota.
 const NOTE_FALLBACK = {
@@ -133,6 +133,104 @@ export const circuitTranslations = {
             related: { text: "Would you rather play the Open?", label: "See the Open for everyone", path: "/open-internacional-ciutat-de-lleida" },
         },
     },
+    "torneig-nadal-2027": {
+        es: {
+            title: "IV Torneo de Navidad",
+            month: "Enero 2027",
+            tagline: "La cita familiar para empezar el año ajedrecístico",
+            description: "Torneo de ajedrez de Navidad del Club Escacs Pardinyes en Lleida, para jugadores de hasta 16 años y con un máximo de 1.700 de Elo.",
+            paragraphs: [
+                "El evento clásico para empezar el año ajedrecístico. Un torneo para jugadores de hasta 16 años y con un máximo de 1.700 de Elo, aprovechando la recta final de las vacaciones de invierno.",
+                "Es la cita ideal para fomentar el deporte base, atraer a familias enteras a nuestras instalaciones y apoyar el desarrollo intelectual de los futuros talentos de la provincia.",
+            ],
+            facts: [
+                ["Per a qui", "Hasta 16 años (sub-16) y Elo máximo 1.700"],
+                ["Ritme de joc", "5 minutos + 3 segundos por jugada (5+3)"],
+                ["Inscripció", "Gratuita"],
+            ],
+            prizes: [
+                "1.º y 2.º de la clasificación general",
+                "1.º y 2.º sub-8",
+                "1.º y 2.º sub-10",
+                "1.º y 2.º sub-12",
+                "1.º y 2.º sub-14",
+                "1.º y 2.º sub-16",
+                "Mejor jugador local",
+                "Medalla para todos los participantes",
+            ],
+            dates: "3 de enero de 2027",
+            previous: { label: "Ver la edición anterior", path: "/torneig-nadal-2025" },
+        },
+        en: {
+            title: "4th Christmas Tournament",
+            month: "January 2027",
+            tagline: "The family event to start the chess year",
+            description: "Christmas chess tournament of Club Escacs Pardinyes in Lleida, for players up to 16 years old with a maximum Elo of 1,700.",
+            paragraphs: [
+                "The classic event to start the chess year. A tournament for players up to 16 years old with a maximum Elo of 1,700, held in the last days of the winter holidays.",
+                "It is the ideal event to promote grassroots chess, bring whole families to our club and support the intellectual development of the province's future talents.",
+            ],
+            facts: [
+                ["Per a qui", "Up to 16 years old (under-16) and maximum Elo 1,700"],
+                ["Ritme de joc", "5 minutes + 3 seconds per move (5+3)"],
+                ["Inscripció", "Free"],
+            ],
+            prizes: [
+                "1st and 2nd overall",
+                "1st and 2nd under-8",
+                "1st and 2nd under-10",
+                "1st and 2nd under-12",
+                "1st and 2nd under-14",
+                "1st and 2nd under-16",
+                "Best local player",
+                "Medal for every participant",
+            ],
+            dates: "3 January 2027",
+            previous: { label: "See the previous edition", path: "/torneig-nadal-2025" },
+        },
+    },
+    "torneig-festa-major-pardinyes-2027": {
+        es: {
+            title: "Torneo de Fiesta Mayor de Pardinyes",
+            month: "Agosto 2027",
+            tagline: "El ajedrez en la calle, con los vecinos",
+            description: "Torneo de ajedrez de la Fiesta Mayor de Pardinyes en Lleida, organizado por el Club Escacs Pardinyes dentro del programa de fiestas del barrio.",
+            paragraphs: [
+                "El compromiso directo con nuestros orígenes. Un torneo dinámico pensado para formar parte activa del programa de fiestas del barrio, sacando el ajedrez a la calle y acercándolo a los vecinos para descubrir nuevos talentos locales.",
+            ],
+            facts: [
+                ["Format", "Torneo dinámico dentro del programa de fiestas del barrio"],
+                ["Sistema", "Suizo a 9 rondas"],
+                ["Ritme de joc", "3 minutos + 2 segundos por jugada (3+2)"],
+                ["Vàlid per a", "Elo FIDE y Elo catalán"],
+                ["Inscripció", "5 €"],
+                ["Inscripció jugadors del club", "Gratuita"],
+                ["Inscripció participants de l'Open", "Gratuita"],
+            ],
+            dates: "1 de agosto de 2027",
+            previous: { label: "Ver el torneo y el historial", path: "/torneig-festa-major" },
+        },
+        en: {
+            title: "Pardinyes Festa Major Tournament",
+            month: "August 2027",
+            tagline: "Chess in the street, with the neighbours",
+            description: "Chess tournament of the Pardinyes Festa Major in Lleida, organised by Club Escacs Pardinyes as part of the district's festival programme.",
+            paragraphs: [
+                "Our direct commitment to our roots. A lively tournament that is an active part of the district's festival programme, taking chess out into the street and bringing it to the neighbours to discover new local talent.",
+            ],
+            facts: [
+                ["Format", "A lively tournament within the district's festival programme"],
+                ["Sistema", "Swiss, 9 rounds"],
+                ["Ritme de joc", "3 minutes + 2 seconds per move (3+2)"],
+                ["Vàlid per a", "FIDE and Catalan Elo"],
+                ["Inscripció", "5 €"],
+                ["Inscripció jugadors del club", "Free"],
+                ["Inscripció participants de l'Open", "Free"],
+            ],
+            dates: "1 August 2027",
+            previous: { label: "See the tournament and its history", path: "/torneig-festa-major" },
+        },
+    },
 };
 
 const NOTE_FR = "Les prix en espèces ne sont pas cumulables. Il est obligatoire de retirer son prix en personne ; à défaut, le prix est considéré comme abandonné.";
@@ -199,6 +297,53 @@ const FR = {
         previous: { label: "Voir les tournois fermés de Pâques", path: "/tancats-setmana-santa-2027" },
         related: { text: "Vous préférez l'Open ?", label: "Voir l'Open ouvert à tous", path: "/open-internacional-ciutat-de-lleida" },
     },
+    "torneig-nadal-2027": {
+        title: "IVe Tournoi de Noël",
+        month: "Janvier 2027",
+        tagline: "Le rendez-vous familial pour commencer l'année échiquéenne",
+        description: "Tournoi d'échecs de Noël du Club Escacs Pardinyes à Lleida, pour les joueurs jusqu'à 16 ans avec un Elo maximum de 1 700.",
+        paragraphs: [
+            "Le rendez-vous classique pour commencer l'année échiquéenne. Un tournoi pour les joueurs jusqu'à 16 ans avec un Elo maximum de 1 700, à la fin des vacances d'hiver.",
+            "C'est le rendez-vous idéal pour développer les échecs chez les jeunes, accueillir des familles entières dans nos installations et soutenir le développement intellectuel des futurs talents de la province.",
+        ],
+        facts: [
+            ["Per a qui", "Jusqu'à 16 ans (moins de 16 ans) et Elo maximum 1 700"],
+            ["Ritme de joc", "5 minutes + 3 secondes par coup (5+3)"],
+            ["Inscripció", "Gratuite"],
+        ],
+        prizes: [
+            "1er et 2e du classement général",
+            "1er et 2e moins de 8 ans",
+            "1er et 2e moins de 10 ans",
+            "1er et 2e moins de 12 ans",
+            "1er et 2e moins de 14 ans",
+            "1er et 2e moins de 16 ans",
+            "Meilleur joueur local",
+            "Médaille pour tous les participants",
+        ],
+        dates: "3 janvier 2027",
+        previous: { label: "Voir l'édition précédente", path: "/torneig-nadal-2025" },
+    },
+    "torneig-festa-major-pardinyes-2027": {
+        title: "Tournoi de la Festa Major de Pardinyes",
+        month: "Août 2027",
+        tagline: "Les échecs dans la rue, avec les voisins",
+        description: "Tournoi d'échecs de la Festa Major de Pardinyes à Lleida, organisé par le Club Escacs Pardinyes dans le programme des fêtes du quartier.",
+        paragraphs: [
+            "Notre engagement direct envers nos origines. Un tournoi dynamique qui fait partie du programme des fêtes du quartier : les échecs descendent dans la rue, au plus près des voisins, pour découvrir de nouveaux talents locaux.",
+        ],
+        facts: [
+            ["Format", "Tournoi dynamique dans le programme des fêtes du quartier"],
+            ["Sistema", "Système suisse en 9 rondes"],
+            ["Ritme de joc", "3 minutes + 2 secondes par coup (3+2)"],
+            ["Vàlid per a", "Elo FIDE et Elo catalan"],
+            ["Inscripció", "5 €"],
+            ["Inscripció jugadors del club", "Gratuite"],
+            ["Inscripció participants de l'Open", "Gratuite"],
+        ],
+        dates: "1er août 2027",
+        previous: { label: "Voir le tournoi et son historique", path: "/torneig-festa-major" },
+    },
 };
 for (const [id, overlay] of Object.entries(FR)) circuitTranslations[id].fr = overlay;
 
@@ -208,6 +353,13 @@ const ORD_EN = { "1r": "1st", "2n": "2nd", "3r": "3rd", "4t": "4th", "5è": "5th
 
 const TERMS = {
     es: {
+        "Campió absolut": "Campeón absoluto",
+        "Subcampió": "Subcampeón",
+        "Tercer classificat": "Tercer clasificado",
+        "Trams d'Elo català": "Tramos de Elo catalán",
+        "Millor veterà +50": "Mejor veterano +50",
+        "Millor veterà +65": "Mejor veterano +65",
+        "Categories infantils i juvenils": "Categorías infantiles y juveniles",
         ...ORD_ES,
         "Classificació general": "Clasificación general",
         "Trams d'Elo FIDE": "Tramos de Elo FIDE",
@@ -244,6 +396,13 @@ const TERMS = {
         "Copa": "Copa",
     },
     en: {
+        "Campió absolut": "Overall champion",
+        "Subcampió": "Runner-up",
+        "Tercer classificat": "Third place",
+        "Trams d'Elo català": "Catalan Elo groups",
+        "Millor veterà +50": "Best veteran +50",
+        "Millor veterà +65": "Best veteran +65",
+        "Categories infantils i juvenils": "Junior categories",
         ...ORD_EN,
         "Classificació general": "Overall standings",
         "Trams d'Elo FIDE": "FIDE Elo bands",
@@ -287,6 +446,13 @@ const TERMS = {
 };
 
 TERMS.fr = {
+    "Campió absolut": "Champion",
+    "Subcampió": "Deuxième",
+    "Tercer classificat": "Troisième",
+    "Trams d'Elo català": "Tranches d'Elo catalan",
+    "Millor veterà +50": "Meilleur vétéran +50",
+    "Millor veterà +65": "Meilleur vétéran +65",
+    "Categories infantils i juvenils": "Catégories jeunes",
     "1r": "1er", "2n": "2e", "3r": "3e", "4t": "4e", "5è": "5e", "6è": "6e", "7è": "7e", "8è": "8e", "9è": "9e", "10è": "10e",
     "Classificació general": "Classement général",
     "Trams d'Elo FIDE": "Tranches d'Elo FIDE",

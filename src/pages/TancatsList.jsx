@@ -83,7 +83,7 @@ export default function TancatsList() {
                             {status === 'success' ? (
                                 <div className="alert alert-success text-center py-4">
                                     <h4><i className="fa fa-check-circle mr-2"></i>{t('contact.form.success')}</h4>
-                                    <button onClick={() => setStatus(null)} className="btn btn-outline-success mt-3">Enviar un altre</button>
+                                    <button onClick={() => setStatus(null)} className="btn btn-outline-success mt-3">{t('common.send_another')}</button>
                                 </div>
                             ) : (
                                 <form 

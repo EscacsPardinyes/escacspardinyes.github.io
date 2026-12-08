@@ -7,7 +7,7 @@ export default function NotFound() {
 
     return (
         <>
-            <SEO title="404 - Pàgina No Trobada" description={t('notfound.title')} />
+            <SEO title={t('notfound.seo_title')} description={t('notfound.title')} />
             <Link to="/" style={{
                 display: 'block',
                 position: 'relative', // Context for absolute positioning

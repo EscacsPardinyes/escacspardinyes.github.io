@@ -13,7 +13,8 @@ Web del club d'escacs de Lleida. React 19 + Vite, GitHub Pages, deploy automàti
 
 ## Convencions
 
-- Tot el contingut va en 3 idiomes: `ca`, `es`, `en`. Els enllaços interns porten el prefix d'idioma (`/es/...`, `/en/...`); en components fes servir `LocalizedLink`.
+- Tot el contingut va en 4 idiomes: `ca`, `es`, `en`, `fr` (el francès agafa l'anglès com a base i només té les claus que sobreescriu). El francès de les notícies és a `src/data/news-fr.js`: `npm run i18n:news` el genera amb el model local (Ollama, `gemma2:9b`) per a les notícies que no en tenen; revisa'l abans de publicar. Un hook de Claude Code (`scripts/i18n-hook.mjs`) no deixa acabar si hi ha canvis a `src/` i `npm run i18n` dona errors.
+- Cap text visible escrit directament en un `.jsx` (ni `alt`, `title`, `aria-label`, `placeholder`): sempre una clau a `src/data/translations/` i `t('clau')`. En acabar qualsevol canvi, `npm run i18n` ha de donar 0 errors; GitHub ho comprova a cada PR. Un nom propi que no es tradueix porta el comentari `i18n-ignore` a la mateixa línia. Els enllaços interns porten el prefix d'idioma (`/es/...`, `/en/...`); en components fes servir `LocalizedLink`.
 - Camps d'una notícia: `id`, `title`, `date` (`YYYY-MM-DD`), `category`, `image`, `summary`, `content` (HTML) i opcionalment `oldIds`, `gallery`. Cada idioma és `{ ca, es, en }`.
 - Sense emojis decoratius a encapçalaments ni títols de notícies.
 - Imatges de notícies a `public/img/galeria/Noticies/<slug>/`, en `.webp` (`npm run optimize`).
@@ -25,5 +26,5 @@ Web del club d'escacs de Lleida. React 19 + Vite, GitHub Pages, deploy automàti
 
 ## Notes
 
-- Dev: l'inici de la pàgina fa servir `virtual:latest-news` (`vite.config.js`), que carrega `news.js` amb Node. Si edites una notícia en dev i la targeta de la Home no canvia, reinicia el servidor.
+- Notícies al navegador: ningú importa `news.js` directament. `vite.config.js` en fa `virtual:latest-news` (les 3 últimes, per a la Home) i `virtual:news/<idioma>` (totes, només amb aquell idioma); les pàgines les carreguen amb `loadNews(language)` de `src/data/newsByLang.js`. Si edites una notícia en dev i no canvia, reinicia el servidor.
 - El vault d'Obsidian (`C:\Obsidian\WebClub`) enllaça aquest projecte a `Projecte/`. Les notes van fora d'aquesta carpeta.

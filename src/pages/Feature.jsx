@@ -21,7 +21,7 @@ export default function Feature() {
                     <div className="col-md-6 mb-5">
                         <div className="row align-items-center">
                             <div className="col-sm-5">
-                                <img className="img-fluid mb-3 mb-sm-0" src="/img/galeria/feature/Classes-1.webp" alt="Imatge de classes d'escacs" />
+                                <img className="img-fluid mb-3 mb-sm-0" src="/img/galeria/feature/Classes-1.webp" alt={t('feature.alt_classes')} />
                                 <i className="flaticon-chess"></i>
                             </div>
                             <div className="col-sm-7">
@@ -33,7 +33,7 @@ export default function Feature() {
                     <div className="col-md-6 mb-5">
                         <div className="row align-items-center">
                             <div className="col-sm-5">
-                                <img className="img-fluid mb-3 mb-sm-0" src="/img/galeria/feature/feature-2.webp" alt="Imatge de tornejos d'escacs" />
+                                <img className="img-fluid mb-3 mb-sm-0" src="/img/galeria/feature/feature-2.webp" alt={t('feature.alt_tournaments')} />
                                 <i className="flaticon-strategy"></i>
                             </div>
                             <div className="col-sm-7">
@@ -45,7 +45,7 @@ export default function Feature() {
                     <div className="col-md-6 mb-5">
                         <div className="row align-items-center">
                             <div className="col-sm-5">
-                                <img className="img-fluid mb-3 mb-sm-0" src="/img/galeria/Carousel/carousel-3.webp" alt="Imatge de la comunitat d'escacs" />
+                                <img className="img-fluid mb-3 mb-sm-0" src="/img/galeria/Carousel/carousel-3.webp" alt={t('feature.alt_community')} />
                                 <i className="flaticon-community"></i>
                             </div>
                             <div className="col-sm-7">

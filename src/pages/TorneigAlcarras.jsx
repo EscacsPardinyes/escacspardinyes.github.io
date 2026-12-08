@@ -31,7 +31,7 @@ export default function TorneigAlcarras() {
                     <div className="col-lg-6 mb-4 mb-lg-0 text-center">
                         <img
                             src="/img/galeria/TorneigAlcarras2025/cartell-alcarras.webp"
-                            alt="Cartell oficial del 1r Torneig d'Escacs Vila d'Alcarràs La Marató"
+                            alt={t('alcarras1.poster_alt')}
                             className="img-fluid rounded shadow"
                             onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/600x800/2A769C/ffffff?text=CARTEL+TORNEIG+ESCASCS' }}
                         />

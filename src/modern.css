@@ -138,7 +138,7 @@ a { transition: color 0.2s ease; }
 .nav-bar .dropdown-menu { border-radius: var(--radius-sm); padding: 8px; overflow: hidden; }
 .nav-bar .dropdown-item { border-radius: 8px; font-family: var(--font-sans); }
 
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
     .nav-bar { padding: 10px 12px 0; }
     .nav-bar > .navbar { border-radius: 24px; padding: 10px 16px; }
     .nav-bar .navbar-collapse { padding-top: 8px; }
@@ -679,9 +679,9 @@ article img { border-radius: var(--radius-md); }
 @media (max-width: 575.98px) {
     #cookie-banner > span { float: none; display: flex !important; margin: 12px 0 0 !important; }
 }
-/* Header: keep links on one line and tighten spacing before the burger menu takes over */
+/* Header: keep links on one line and tighten spacing before the burger menu takes over (below 1200 px) */
 .nav-bar .nav-link { white-space: nowrap; }
-@media (min-width: 992px) and (max-width: 1199.98px) {
+@media (min-width: 1200px) and (max-width: 1399.98px) {
     .nav-bar > .navbar { padding-left: 16px; padding-right: 12px; }
     .navbar-brand span { font-size: 1.1rem !important; }
     .nav-bar .nav-link { padding: 8px 9px !important; font-size: 0.85rem; }
@@ -1079,6 +1079,15 @@ hr.container { box-sizing: border-box; padding: 0; }
     .circuit-slide-bg { height: 100%; aspect-ratio: auto; }
     .carousel-circuit .carousel-caption::before { inset: 10px; }
 }
+/* Home slide: IV Torneig de Nadal (night-blue sky like the poster) */
+.nadal-slide-bg {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: radial-gradient(ellipse 70% 60% at 50% 35%, #3550b8 0%, #243a8c 55%, #18245e 100%);
+}
+.carousel-nadal .carousel-caption { background: none; flex-direction: row !important; gap: clamp(20px, 4vw, 56px); }
+.carousel-nadal .nadal-slide-poster { height: min(36vh, 320px); width: auto; border-radius: 10px; border: 3px solid #fff6dc; box-shadow: 0 14px 30px rgba(0, 0, 0, .45); transform: rotate(-3deg); }
+@media (max-width: 767.98px) { .nadal-slide-bg { height: 100%; aspect-ratio: auto; } }
 .trial-head .trial-more { margin-left: auto; white-space: nowrap; }
 @media (max-width: 767.98px) {
     .trial-head .trial-more { margin-left: 0; margin-top: 4px; }

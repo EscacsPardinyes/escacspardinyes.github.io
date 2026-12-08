@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { news } from '../data/news';
+import { useState, use } from 'react';
+import { loadNews } from '../data/newsByLang';
 import { useLanguage } from '../context/LanguageContext';
 import PageHeader from '../components/PageHeader';
 import NewsCard from '../components/NewsCard';
@@ -9,6 +9,7 @@ const ITEMS_PER_PAGE = 12;
 
 export default function NewsList() {
     const { language, t } = useLanguage();
+    const news = use(loadNews(language));
     const [searchQuery, setSearchQuery] = useState('');
     const [activeCategory, setActiveCategory] = useState('all');
     const [sortOrder, setSortOrder] = useState('desc');
@@ -162,7 +163,7 @@ export default function NewsList() {
                 {/* Pagination Controls */}
                 {totalPages > 1 && (
                     <div className="d-flex justify-content-center align-items-center mt-5 mb-4">
-                        <nav aria-label="Page navigation">
+                        <nav aria-label={t('common.page_navigation')}>
                             <ul className="pagination pagination-lg mb-0" style={{ gap: '8px' }}>
                                 <li className={`page-item ${currentPage === 1 ? 'disabled' : ''}`}>
                                     <button

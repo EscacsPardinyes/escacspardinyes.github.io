@@ -10,7 +10,7 @@ export default function Collaborators() {
                 <div className="col-lg-8 text-center">
                     <img
                         src="/img/galeria/WIMIvetteGarcía2025/cartell-colaboradors.webp"
-                        alt="Cartell de Col·laboradors del Club Escacs Pardinyes"
+                        alt={t('collab.poster_alt')}
                         className="img-fluid rounded shadow"
                         loading="lazy"
                     />

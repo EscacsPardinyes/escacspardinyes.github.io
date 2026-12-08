@@ -16,7 +16,7 @@ export default function Contact() {
                 <div className="text-center mb-5 animate-fade-in">
                     <h4 className="text-primary font-weight-bold text-uppercase letter-spacing-2 mb-2">{t('contact.title')}</h4>
                     <h2 className="display-3 font-weight-bold">{t('contact.subtitle')}</h2>
-                    <p className="lead text-muted mx-auto" style={{ maxWidth: '600px' }}>Estem aquí per ajudar-te. Contacta amb nosaltres per qualsevol dubte o per venir a provar un dia.</p>
+                    <p className="lead text-muted mx-auto" style={{ maxWidth: '600px' }}>{t('contactpage.intro')}</p>
                 </div>
 
                 <div className="row align-items-stretch">
@@ -28,7 +28,7 @@ export default function Contact() {
                                 allowFullScreen=""
                                 loading="lazy"
                                 referrerPolicy="no-referrer-when-downgrade"
-                                title="Ubicació del Club Escacs Pardinyes a Google Maps"
+                                title={t('contactpage.map_title')}
                             ></iframe>
                         </div>
                     </div>
@@ -36,7 +36,7 @@ export default function Contact() {
                         <div className="glass-card p-4 p-md-5 h-100" style={{ borderRadius: '32px' }}>
                             <h3 className="font-weight-bold mb-4 d-flex align-items-center">
                                 <i className="fas fa-paper-plane text-primary mr-3"></i>
-                                Envia'ns un missatge
+                                {t('contactpage.form_title')}
                             </h3>
                             <ContactForm />
                         </div>
@@ -50,7 +50,7 @@ export default function Contact() {
                             </div>
                             <h4 className="font-weight-bold mb-3">{t('contact.address_title')}</h4>
                             <p className="mb-0 text-muted">{t('contact.address_val')}</p>
-                            <a href="https://maps.app.goo.gl/..." target="_blank" rel="noopener noreferrer" className="btn btn-link text-primary mt-3 font-weight-bold">Com arribar <i className="fas fa-external-link-alt ml-1 small"></i></a>
+                            <a href="https://maps.app.goo.gl/..." target="_blank" rel="noopener noreferrer" className="btn btn-link text-primary mt-3 font-weight-bold">{t('contactpage.directions')} <i className="fas fa-external-link-alt ml-1 small"></i></a>
                         </div>
                     </div>
                     <div className="col-md-4">
@@ -60,7 +60,7 @@ export default function Contact() {
                             </div>
                             <h4 className="font-weight-bold mb-3">{t('contact.phone_title')}</h4>
                             <p className="mb-0"><a href="https://wa.me/34641915266" target="_blank" rel="noopener noreferrer" className="text-dark font-weight-bold">+34 641 91 52 66</a></p>
-                            <p className="small text-muted mt-2">(WhatsApp disponible)</p>
+                            <p className="small text-muted mt-2">{t('contactpage.whatsapp')}</p>
                         </div>
                     </div>
                     <div className="col-md-4">
@@ -70,7 +70,7 @@ export default function Contact() {
                             </div>
                             <h4 className="font-weight-bold mb-3">{t('contact.email_title')}</h4>
                             <p className="mb-0 text-muted font-weight-bold">escacspardinyes@gmail.com</p>
-                            <p className="small text-muted mt-2">Responem en menys de 24h</p>
+                            <p className="small text-muted mt-2">{t('contactpage.reply_time')}</p>
                         </div>
                     </div>
                 </div>

@@ -16,7 +16,7 @@ export default function About() {
             <div className="container py-5">
                 <div className="row align-items-center">
                     <div className="col-lg-6">
-                        <img className="img-fluid mb-4 mb-lg-0" src="/img/about.webp" alt="Imatge del club" loading="lazy" />
+                        <img className="img-fluid mb-4 mb-lg-0" src="/img/about.webp" alt={t('about.alt_club')} loading="lazy" />
                     </div>
                     <div className="col-lg-6">
                         <h2 className="display-4 font-weight-bold mb-4">{t('about.founded_title')}</h2>
@@ -42,14 +42,14 @@ export default function About() {
                         <p dangerouslySetInnerHTML={tHtml('about.training_text')}></p>
                     </div>
                     <div className="col-md-6 text-center">
-                        <img src="/img/galeria/feature/Classes-1.webp" alt="Formació d'escacs" className="img-fluid" style={{ maxWidth: '300px' }} loading="lazy" />
+                        <img src="/img/galeria/feature/Classes-1.webp" alt={t('about.alt_training')} className="img-fluid" style={{ maxWidth: '300px' }} loading="lazy" />
                     </div>
                 </div>
 
                 {/* Comunitat i Voluntariat */}
                 <div className="row align-items-center">
                     <div className="col-md-6 text-center order-md-1 order-2">
-                        <img src="/img/galeria/feature/community.webp" alt="Comunitat i Voluntariat" className="img-fluid" style={{ maxWidth: '300px' }} loading="lazy" />
+                        <img src="/img/galeria/feature/community.webp" alt={t('about.alt_community')} className="img-fluid" style={{ maxWidth: '300px' }} loading="lazy" />
                     </div>
                     <div className="col-md-6 order-md-2 order-1">
                         <h3 className="font-weight-bold mb-3">{t('about.community_title')}</h3>
@@ -98,7 +98,7 @@ export default function About() {
                     </div>
                     <div className="col-lg-4 col-md-6 mb-4 d-flex flex-column align-items-center">
                         <a href="https://www.instagram.com/orvepard/" target="_blank" rel="noopener noreferrer">
-                            <img src="/img/galeria/logos/orvepard.webp" alt="Logotip d'Orvepard, Organització de Veïns de Pardinyes, entitat col·laboradora del club" style={{ width: '150px', height: '150px', objectFit: 'contain' }} loading="lazy" />
+                            <img src="/img/galeria/logos/orvepard.webp" alt={t('about.alt_orvepard')} style={{ width: '150px', height: '150px', objectFit: 'contain' }} loading="lazy" />
                         </a>
                         <h5 className="mt-3" dangerouslySetInnerHTML={tHtml('about.collab_orvepard')}></h5>
                     </div>
@@ -108,13 +108,13 @@ export default function About() {
                 <div className="row justify-content-center text-center py-4 align-items-center">
                     <div className="col-lg-6 col-md-6 mb-4 d-flex flex-column align-items-center">
                         <a href="https://www.chess.com/club/club-escacs-pardinyes" target="_blank" rel="noopener noreferrer">
-                            <img src="/img/galeria/logos/chesscom.webp" alt="Logotip de Chess.com, plataforma d'escacs en línia amb el club Escacs Pardinyes" style={{ width: '150px', height: '150px', objectFit: 'contain' }} loading="lazy" />
+                            <img src="/img/galeria/logos/chesscom.webp" alt={t('about.alt_chesscom')} style={{ width: '150px', height: '150px', objectFit: 'contain' }} loading="lazy" />
                         </a>
                         <h5 className="mt-3">Chess.com</h5>
                     </div>
                     <div className="col-lg-6 col-md-6 mb-4 d-flex flex-column align-items-center">
                         <a href="https://www.chesskid.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="/img/galeria/logos/chesskid.webp" alt="Logotip de ChessKid, plataforma d'escacs per a nens col·laboradora del club" style={{ width: '150px', height: '150px', objectFit: 'contain' }} loading="lazy" />
+                            <img src="/img/galeria/logos/chesskid.webp" alt={t('about.alt_chesskid')} style={{ width: '150px', height: '150px', objectFit: 'contain' }} loading="lazy" />
                         </a>
                         <h5 className="mt-3">ChessKid</h5>
                     </div>

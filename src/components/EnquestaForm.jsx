@@ -69,7 +69,7 @@ export default function EnquestaForm() {
                         name="phone" 
                         placeholder={t('enquesta.form.phone')} 
                         pattern="[\d\s\+]+"
-                        title="Només números, espais i el signe +"
+                        title={t('enquesta.phone_title')}
                         onInput={(e) => {
                             e.target.value = e.target.value.replace(/[^\d\s+]/g, '');
                         }}
