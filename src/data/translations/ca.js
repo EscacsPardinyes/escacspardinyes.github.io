@@ -598,6 +598,8 @@ export default {
     "nadal2025.gallery_title": "Galeria d'Imatges",
     "nav.tancats": "Tancats",
     "nav.nadal2027": "Torneig de Nadal",
+    "nav.search": "Cercar",
+    "nav.search_title": "Cerca (Cmd/Ctrl + K)",
     "tancats.list_breadcrumb": "Tancats de GM i MI",
     "tancats.list_header": "Llista de Tornejos Tancats",
     "tancats.list_title": "Els nostres Tornejos Tancats",

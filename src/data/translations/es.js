@@ -604,6 +604,8 @@ export default {
     "nadal2025.gallery_title": "Galería de Imágenes",
     "nav.tancats": "Cerrados",
     "nav.nadal2027": "Torneo de Navidad",
+    "nav.search": "Buscar",
+    "nav.search_title": "Buscar (Cmd/Ctrl + K)",
     "tancats.list_breadcrumb": "Cerrados de GM y MI",
     "tancats.list_header": "Lista de Torneos Cerrados",
     "tancats.list_title": "Nuestros Torneos Cerrados",

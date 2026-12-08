@@ -592,6 +592,8 @@ export default {
     "nadal2025.gallery_title": "Image Gallery",
     "nav.tancats": "Closed Tournaments",
     "nav.nadal2027": "Christmas Tournament",
+    "nav.search": "Search",
+    "nav.search_title": "Search (Cmd/Ctrl + K)",
     "tancats.list_breadcrumb": "GM & IM Closed",
     "tancats.list_header": "Closed Tournaments List",
     "tancats.list_title": "Our Closed Tournaments",

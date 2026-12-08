@@ -1,4 +1,4 @@
-// Traduccions (es, en) dels tornejos del circuit que en tenen: Open, el seu Tancat i el Premi Actiu.
+// Traduccions (es, en, fr) dels tornejos del circuit que en tenen: Open, el seu Tancat, el Premi Actiu i el Torneig de Nadal.
 // Els altres tornejos queden en català. Cada idioma sobreescriu només els camps que defineix;
 // els premis (prizeGroups) es tradueixen amb el diccionari de termes de sota.
 const NOTE_FALLBACK = {
@@ -133,6 +133,62 @@ export const circuitTranslations = {
             related: { text: "Would you rather play the Open?", label: "See the Open for everyone", path: "/open-internacional-ciutat-de-lleida" },
         },
     },
+    "torneig-nadal-2027": {
+        es: {
+            title: "IV Torneo de Navidad",
+            month: "Enero 2027",
+            tagline: "La cita familiar para empezar el año ajedrecístico",
+            description: "Torneo de ajedrez de Navidad del Club Escacs Pardinyes en Lleida, para jugadores de hasta 16 años y con un máximo de 1.700 de Elo.",
+            paragraphs: [
+                "El evento clásico para empezar el año ajedrecístico. Un torneo para jugadores de hasta 16 años y con un máximo de 1.700 de Elo, aprovechando la recta final de las vacaciones de invierno.",
+                "Es la cita ideal para fomentar el deporte base, atraer a familias enteras a nuestras instalaciones y apoyar el desarrollo intelectual de los futuros talentos de la provincia.",
+            ],
+            facts: [
+                ["Per a qui", "Hasta 16 años (sub-16) y Elo máximo 1.700"],
+                ["Ritme de joc", "5 minutos + 3 segundos por jugada (5+3)"],
+                ["Inscripció", "Gratuita"],
+            ],
+            prizes: [
+                "1.º y 2.º de la clasificación general",
+                "1.º y 2.º sub-8",
+                "1.º y 2.º sub-10",
+                "1.º y 2.º sub-12",
+                "1.º y 2.º sub-14",
+                "1.º y 2.º sub-16",
+                "Mejor jugador local",
+                "Medalla para todos los participantes",
+            ],
+            dates: "3 de enero de 2027",
+            previous: { label: "Ver la edición anterior", path: "/torneig-nadal-2025" },
+        },
+        en: {
+            title: "4th Christmas Tournament",
+            month: "January 2027",
+            tagline: "The family event to start the chess year",
+            description: "Christmas chess tournament of Club Escacs Pardinyes in Lleida, for players up to 16 years old with a maximum Elo of 1,700.",
+            paragraphs: [
+                "The classic event to start the chess year. A tournament for players up to 16 years old with a maximum Elo of 1,700, held in the last days of the winter holidays.",
+                "It is the ideal event to promote grassroots chess, bring whole families to our club and support the intellectual development of the province's future talents.",
+            ],
+            facts: [
+                ["Per a qui", "Up to 16 years old (under-16) and maximum Elo 1,700"],
+                ["Ritme de joc", "5 minutes + 3 seconds per move (5+3)"],
+                ["Inscripció", "Free"],
+            ],
+            prizes: [
+                "1st and 2nd overall",
+                "1st and 2nd under-8",
+                "1st and 2nd under-10",
+                "1st and 2nd under-12",
+                "1st and 2nd under-14",
+                "1st and 2nd under-16",
+                "Best local player",
+                "Medal for every participant",
+            ],
+            dates: "3 January 2027",
+            previous: { label: "See the previous edition", path: "/torneig-nadal-2025" },
+        },
+    },
 };
 
 const NOTE_FR = "Les prix en espèces ne sont pas cumulables. Il est obligatoire de retirer son prix en personne ; à défaut, le prix est considéré comme abandonné.";
@@ -198,6 +254,33 @@ const FR = {
         dates: "Du 3 au 11 juillet 2027",
         previous: { label: "Voir les tournois fermés de Pâques", path: "/tancats-setmana-santa-2027" },
         related: { text: "Vous préférez l'Open ?", label: "Voir l'Open ouvert à tous", path: "/open-internacional-ciutat-de-lleida" },
+    },
+    "torneig-nadal-2027": {
+        title: "IVe Tournoi de Noël",
+        month: "Janvier 2027",
+        tagline: "Le rendez-vous familial pour commencer l'année échiquéenne",
+        description: "Tournoi d'échecs de Noël du Club Escacs Pardinyes à Lleida, pour les joueurs jusqu'à 16 ans avec un Elo maximum de 1 700.",
+        paragraphs: [
+            "Le rendez-vous classique pour commencer l'année échiquéenne. Un tournoi pour les joueurs jusqu'à 16 ans avec un Elo maximum de 1 700, à la fin des vacances d'hiver.",
+            "C'est le rendez-vous idéal pour développer les échecs chez les jeunes, accueillir des familles entières dans nos installations et soutenir le développement intellectuel des futurs talents de la province.",
+        ],
+        facts: [
+            ["Per a qui", "Jusqu'à 16 ans (moins de 16 ans) et Elo maximum 1 700"],
+            ["Ritme de joc", "5 minutes + 3 secondes par coup (5+3)"],
+            ["Inscripció", "Gratuite"],
+        ],
+        prizes: [
+            "1er et 2e du classement général",
+            "1er et 2e moins de 8 ans",
+            "1er et 2e moins de 10 ans",
+            "1er et 2e moins de 12 ans",
+            "1er et 2e moins de 14 ans",
+            "1er et 2e moins de 16 ans",
+            "Meilleur joueur local",
+            "Médaille pour tous les participants",
+        ],
+        dates: "3 janvier 2027",
+        previous: { label: "Voir l'édition précédente", path: "/torneig-nadal-2025" },
     },
 };
 for (const [id, overlay] of Object.entries(FR)) circuitTranslations[id].fr = overlay;

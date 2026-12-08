@@ -22,6 +22,8 @@ const fr = {
     "nav.alcarras2": "Tournoi d'Alcarràs 2",
     "nav.tancats": "Tournois fermés",
     "nav.nadal2027": "Tournoi de Noël",
+    "nav.search": "Rechercher",
+    "nav.search_title": "Rechercher (Cmd/Ctrl + K)",
     "nav.gmmi": "Fermés GM et MI 2026",
     "nav.arami": "Simultanée Aramí Lobo",
     "nav.adults": "Cours pour adultes",

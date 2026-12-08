@@ -101,10 +101,10 @@ export default function Header() {
                                 setIsMenuOpen(false);
                                 window.dispatchEvent(new CustomEvent('open-search-modal'));
                             }}
-                            title="Cerca (Cmd/Ctrl + K)"
+                            title={t('nav.search_title')}
                         >
                             <i className="fa fa-search"></i>
-                            <span className="d-xl-none ml-2">Cercar</span>
+                            <span className="d-xl-none ml-2">{t('nav.search')}</span>
                         </button>
 
                         <ThemeToggle />
