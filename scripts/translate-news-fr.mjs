@@ -43,20 +43,28 @@ async function ask(text) {
     return (await res.json()).message.content.trim().replace(/^```(?:html)?\s*|\s*```$/g, '');
 }
 
-const tags = (s) => (s.match(/<\/?[a-z][^>]*>/gi) || []).length;
+// Etiquetes i atributs han de ser idèntics (alt i title es tradueixen)
+const tags = (s) => (s.match(/<\/?[a-z][^>]*>/gi) || []).join('').replace(/ (alt|title)="[^"]*"/g, '');
+// El model de vegades hi enganxa les instruccions o s'inventa un text molt més llarg
+const looksWrong = (src, out) => out.length > src.length * 2 + 40 || /Output ONLY|Keep every HTML|Règles\s*:|Rules\s*:/i.test(out);
 
 async function translate(text) {
     if (!text || !text.trim()) return text;
-    for (let i = 0; i < 2; i++) {
-        const out = await ask(text);
-        if (tags(out) === tags(text)) return out;
-        console.log(`   etiquetes diferents (${tags(text)} -> ${tags(out)}), ho torno a provar`);
+    for (let i = 0; i < 3; i++) {
+        let out;
+        try { out = await ask(text); } catch (e) {
+            if (/ECONNREFUSED/.test(String(e.cause))) throw e;
+            console.log(`   error de connexió (${e.message}), ho torno a provar`);
+            continue;
+        }
+        if (tags(out) === tags(text) && !looksWrong(text, out)) return out;
+        console.log('   resultat sospitós (HTML diferent o text inventat), ho torno a provar');
     }
     return null;
 }
 
-// Talla l'HTML en trossos d'uns 1500 caràcters, sempre després d'un tancament de bloc
-function chunks(html, max = 1500) {
+// Talla l'HTML en trossos d'uns 700 caràcters, sempre després d'un tancament de bloc
+function chunks(html, max = 700) {
     const parts = html.split(/(?<=<\/(?:p|ul|ol|h[1-6]|div|table|blockquote)>)/i);
     const out = [];
     let cur = '';
@@ -88,13 +96,13 @@ for (const item of todo) {
             if (t === null) { ok = false; break; }
             pieces.push(t);
         }
-        if (!ok) { console.log('   NO TRADUÏDA (HTML diferent): la deixo en anglès'); continue; }
+        if (!ok) { console.log('   NO TRADUÏDA: la deixo en anglès'); continue; }
         done[item.id] = { title, summary, content: pieces.join('') };
         save();
         console.log(`   feta en ${Math.round((Date.now() - t0) / 1000)} s`);
     } catch (e) {
         console.log(`   ERROR: ${e.message}`);
-        if (/ECONNREFUSED|fetch failed/.test(e.message)) process.exit(1);
+        if (/ECONNREFUSED/.test(String(e.cause))) process.exit(1);
     }
 }
 console.log('Acabat.');
