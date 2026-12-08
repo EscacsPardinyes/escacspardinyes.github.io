@@ -3,6 +3,8 @@
 // (El II Tancats de Setmana Santa té la seva pròpia pàgina: /tancats-setmana-santa-2027.)
 // De moment les inscripcions del circuit estan tancades: les pàgines mostren "Inscripcions properament".
 // Posa-ho a true per tornar a mostrar els formularis.
+// Per obrir-ne només un, posa `signupOpen: true` a la seva entrada.
+// Amb `formIframe` (URL d'un Google Form amb ?embedded=true) es mostra aquell formulari en lloc del propi.
 export const CIRCUIT_SIGNUP_OPEN = false;
 
 export const circuitConfig = {
@@ -35,6 +37,9 @@ export const circuitConfig = {
         dates: '3 de gener de 2027',
         birthFrom: 2011,
         birthTo: 2023,
+        signupOpen: true,
+        formIframe: 'https://docs.google.com/forms/d/e/1FAIpQLSdTty9mWcxErTYZXVVhRPbpLTynazn5fi203AXW9muRxovr5g/viewform?embedded=true',
+        formHeight: 1358,
         place: 'Orvepard, Lleida',
         organizer: { name: 'Club Escacs Pardinyes', logo: '/img/galeria/logos/logo.webp' },
         collaborators: [
