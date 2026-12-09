@@ -14,9 +14,9 @@ export default {
         "en": "An afternoon of street chess in Pardinyes to celebrate Sant Jordi with the local library and the community education plan."
     },
     "content": {
-        "ca": "<p>Vam celebrar Sant Jordi amb escacs i llibres a Pardinyes! Una tarda plena de moviments gràcies a la col·laboració de la Biblioteca de Pardinyes, el Pla educatiu d'entorn de Lleida i la Carlota. 🌹📚</p><p>La passió pel joc i la literatura ens uneix i fa créixer el nostre barri. 🏰♟️</p>",
-        "es": "<p>¡Celebramos Sant Jordi con ajedrez y libros en Pardinyes! Una tarde llena de movimientos gracias a la colaboración de la Biblioteca de Pardinyes, el Plan educativo de entorno de Lleida y Carlota. 🌹📚</p><p>La pasión por el juego y la literatura nos une y hace crecer nuestro barrio. 🏰♟️</p>",
-        "en": "<p>We celebrated Sant Jordi with chess and books in Pardinyes! An afternoon full of moves, thanks to the Pardinyes Library, Lleida's community education plan and Carlota. 🌹📚</p><p>A passion for the game and for literature brings us together and helps our neighbourhood grow. 🏰♟️</p>"
+        "ca": "<p>Vam celebrar Sant Jordi amb escacs i llibres a Pardinyes! Una tarda plena de moviments gràcies a la col·laboració de la Biblioteca de Pardinyes, el Pla educatiu d'entorn de Lleida i la Carlota.</p><p>La passió pel joc i la literatura ens uneix i fa créixer el nostre barri.</p>",
+        "es": "<p>¡Celebramos Sant Jordi con ajedrez y libros en Pardinyes! Una tarde llena de movimientos gracias a la colaboración de la Biblioteca de Pardinyes, el Plan educativo de entorno de Lleida y Carlota.</p><p>La pasión por el juego y la literatura nos une y hace crecer nuestro barrio.</p>",
+        "en": "<p>We celebrated Sant Jordi with chess and books in Pardinyes! An afternoon full of moves, thanks to the Pardinyes Library, Lleida's community education plan and Carlota.</p><p>A passion for the game and for literature brings us together and helps our neighbourhood grow.</p>"
     },
     "gallery": [
         "/img/galeria/Noticies/sant-jordi-2024/img1.webp",

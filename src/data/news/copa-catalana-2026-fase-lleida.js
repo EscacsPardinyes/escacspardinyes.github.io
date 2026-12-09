@@ -41,16 +41,16 @@ Per la seva banda, el Pardinyes C va aconseguir una meritòria segona posició a
     <div class="col-12 mb-4">
         <div class="mx-auto" style="max-width: 600px;">
             <img src="/img/galeria/cronica-de-la-copa-catalana-fase-territorial-de-lleida-2026/1r-3a.webp" class="img-fluid rounded shadow mb-2" alt="Pardinyes E - 1rs a 3a Territorial" />
-            <p class="h5">🥇 <strong>Pardinyes E</strong><br/>1rs a 3a Territorial</p>
+            <p class="h5"><strong>Pardinyes E</strong><br/>1rs a 3a Territorial</p>
         </div>
     </div>
     <div class="col-md-6 mb-3">
         <img src="/img/galeria/cronica-de-la-copa-catalana-fase-territorial-de-lleida-2026/2n-2a.webp" class="img-fluid rounded shadow mb-2" alt="Pardinyes C - 2ns a 2a Territorial" />
-        <p class="h6">🥈 <strong>Pardinyes C</strong><br/>2ns a 2a Territorial</p>
+        <p class="h6"><strong>Pardinyes C</strong><br/>2ns a 2a Territorial</p>
     </div>
     <div class="col-md-6 mb-3">
         <img src="/img/galeria/cronica-de-la-copa-catalana-fase-territorial-de-lleida-2026/3r-1a.webp" class="img-fluid rounded shadow mb-2" alt="Pardinyes B1 - 3rs a 1a Territorial" />
-        <p class="h6">🥉 <strong>Pardinyes B1</strong><br/>3rs a 1a Territorial</p>
+        <p class="h6"><strong>Pardinyes B1</strong><br/>3rs a 1a Territorial</p>
     </div>
 </div>
 
@@ -80,16 +80,16 @@ Por su parte, el Pardinyes C consiguió una meritoria segunda posición en Segun
     <div class="col-12 mb-4">
         <div class="mx-auto" style="max-width: 600px;">
             <img src="/img/galeria/cronica-de-la-copa-catalana-fase-territorial-de-lleida-2026/1r-3a.webp" class="img-fluid rounded shadow mb-2" alt="Pardinyes E - 1ros en 3ª Territorial" />
-            <p class="h5">🥇 <strong>Pardinyes E</strong><br/>1ros en 3ª Territorial</p>
+            <p class="h5"><strong>Pardinyes E</strong><br/>1ros en 3ª Territorial</p>
         </div>
     </div>
     <div class="col-md-6 mb-3">
         <img src="/img/galeria/cronica-de-la-copa-catalana-fase-territorial-de-lleida-2026/2n-2a.webp" class="img-fluid rounded shadow mb-2" alt="Pardinyes C - 2ndos en 2ª Territorial" />
-        <p class="h6">🥈 <strong>Pardinyes C</strong><br/>2ndos en 2ª Territorial</p>
+        <p class="h6"><strong>Pardinyes C</strong><br/>2ndos en 2ª Territorial</p>
     </div>
     <div class="col-md-6 mb-3">
         <img src="/img/galeria/cronica-de-la-copa-catalana-fase-territorial-de-lleida-2026/3r-1a.webp" class="img-fluid rounded shadow mb-2" alt="Pardinyes B1 - 3ros en 1ª Territorial" />
-        <p class="h6">🥉 <strong>Pardinyes B1</strong><br/>3ros en 1ª Territorial</p>
+        <p class="h6"><strong>Pardinyes B1</strong><br/>3ros en 1ª Territorial</p>
     </div>
 </div>
 
@@ -119,16 +119,16 @@ For its part, Pardinyes C achieved a meritorious second position in Second Terri
     <div class="col-12 mb-4">
         <div class="mx-auto" style="max-width: 600px;">
             <img src="/img/galeria/cronica-de-la-copa-catalana-fase-territorial-de-lleida-2026/1r-3a.webp" class="img-fluid rounded shadow mb-2" alt="Pardinyes E - 1st in 3rd Territorial" />
-            <p class="h5">🥇 <strong>Pardinyes E</strong><br/>1st in 3rd Territorial</p>
+            <p class="h5"><strong>Pardinyes E</strong><br/>1st in 3rd Territorial</p>
         </div>
     </div>
     <div class="col-md-6 mb-3">
         <img src="/img/galeria/cronica-de-la-copa-catalana-fase-territorial-de-lleida-2026/2n-2a.webp" class="img-fluid rounded shadow mb-2" alt="Pardinyes C - 2nd in 2nd Territorial" />
-        <p class="h6">🥈 <strong>Pardinyes C</strong><br/>2nd in 2nd Territorial</p>
+        <p class="h6"><strong>Pardinyes C</strong><br/>2nd in 2nd Territorial</p>
     </div>
     <div class="col-md-6 mb-3">
         <img src="/img/galeria/cronica-de-la-copa-catalana-fase-territorial-de-lleida-2026/3r-1a.webp" class="img-fluid rounded shadow mb-2" alt="Pardinyes B1 - 3rd in 1st Territorial" />
-        <p class="h6">🥉 <strong>Pardinyes B1</strong><br/>3rd in 1st Territorial</p>
+        <p class="h6"><strong>Pardinyes B1</strong><br/>3rd in 1st Territorial</p>
     </div>
 </div>
 

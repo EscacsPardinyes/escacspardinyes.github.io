@@ -14,9 +14,9 @@ export default {
         "en": "Pardinyes worked with CF Pardinyes at their summer camps in July to introduce chess to more children."
     },
     "content": {
-        "ca": "<p>Durant el mes de juliol, des del club vam col·laborar amb el CF Pardinyes a les seves estades d'estiu, amb l'objectiu de donar a conèixer els escacs a més infants. ♟️👧🧒</p><p>Vam gaudir molt veient com els més petits descobrien la màgia d'aquest joc. Gràcies per l'oportunitat! 🙌</p>",
-        "es": "<p>Durante el mes de julio, desde el club colaboramos con el CF Pardinyes en sus campus de verano, con el objetivo de dar a conocer el ajedrez a más niños. ♟️👧🧒</p><p>Disfrutamos mucho viendo cómo los más pequeños descubrían la magia de este juego. ¡Gracias por la oportunidad! 🙌</p>",
-        "en": "<p>During July, the club worked with CF Pardinyes at their summer camps, with the aim of introducing more children to chess. ♟️👧🧒</p><p>We really enjoyed watching the youngest discover the magic of the game. Thanks for the opportunity! 🙌</p>"
+        "ca": "<p>Durant el mes de juliol, des del club vam col·laborar amb el CF Pardinyes a les seves estades d'estiu, amb l'objectiu de donar a conèixer els escacs a més infants.</p><p>Vam gaudir molt veient com els més petits descobrien la màgia d'aquest joc. Gràcies per l'oportunitat!</p>",
+        "es": "<p>Durante el mes de julio, desde el club colaboramos con el CF Pardinyes en sus campus de verano, con el objetivo de dar a conocer el ajedrez a más niños.</p><p>Disfrutamos mucho viendo cómo los más pequeños descubrían la magia de este juego. ¡Gracias por la oportunidad!</p>",
+        "en": "<p>During July, the club worked with CF Pardinyes at their summer camps, with the aim of introducing more children to chess.</p><p>We really enjoyed watching the youngest discover the magic of the game. Thanks for the opportunity!</p>"
     },
     "gallery": [
         "/img/galeria/Noticies/estades-estiu-cf-pardinyes-2024/img1.webp",

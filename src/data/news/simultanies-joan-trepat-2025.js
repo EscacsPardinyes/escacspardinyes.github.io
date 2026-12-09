@@ -14,9 +14,9 @@ export default {
         "en": "Simultaneous games at the club with FIDE Master Joan Trepat Herranz, with players of all ages."
     },
     "content": {
-        "ca": "<p>La nostra jornada de partides simultànies va ser un èxit! 🏆 Vam tenir participants de totes les edats que van gaudir jugant contra el Mestre FIDE Joan Trepat Herranz al Club Escacs Pardinyes.</p><p>Esperem veure-us de nou a les properes activitats! 🗓️</p>",
-        "es": "<p>¡Nuestra jornada de partidas simultáneas fue un éxito! 🏆 Tuvimos participantes de todas las edades que disfrutaron jugando contra el Maestro FIDE Joan Trepat Herranz en el Club Escacs Pardinyes.</p><p>¡Esperamos volver a veros en las próximas actividades! 🗓️</p>",
-        "en": "<p>Our simultaneous exhibition was a success! 🏆 Players of all ages enjoyed taking on FIDE Master Joan Trepat Herranz at Club Escacs Pardinyes.</p><p>We hope to see you again at our next activities! 🗓️</p>"
+        "ca": "<p>La nostra jornada de partides simultànies va ser un èxit! Vam tenir participants de totes les edats que van gaudir jugant contra el Mestre FIDE Joan Trepat Herranz al Club Escacs Pardinyes.</p><p>Esperem veure-us de nou a les properes activitats!</p>",
+        "es": "<p>¡Nuestra jornada de partidas simultáneas fue un éxito! Tuvimos participantes de todas las edades que disfrutaron jugando contra el Maestro FIDE Joan Trepat Herranz en el Club Escacs Pardinyes.</p><p>¡Esperamos volver a veros en las próximas actividades!</p>",
+        "en": "<p>Our simultaneous exhibition was a success! Players of all ages enjoyed taking on FIDE Master Joan Trepat Herranz at Club Escacs Pardinyes.</p><p>We hope to see you again at our next activities!</p>"
     },
     "gallery": [
         "/img/galeria/Noticies/simultanies-joan-trepat-2025/img1.webp",

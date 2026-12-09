@@ -14,9 +14,9 @@ export default {
         "en": "On 19 May we took part in the 43rd Mollerussa Festa Major Team Championship 2024, a day of strategy and good company."
     },
     "content": {
-        "ca": "<p>El diumenge 19 de maig vam participar en el XLIII Campionat per equips de la Festa Major de Mollerussa 2024. Una jornada plena d'emocions, estratègia i bona companyia. Seguim sumant experiències i aprenentatges! ♟️💪</p>",
-        "es": "<p>El domingo 19 de mayo participamos en el XLIII Campeonato por equipos de la Fiesta Mayor de Mollerussa 2024. Una jornada llena de emociones, estrategia y buena compañía. ¡Seguimos sumando experiencias y aprendizajes! ♟️💪</p>",
-        "en": "<p>On Sunday 19 May we took part in the 43rd Mollerussa Festa Major team championship. A day full of excitement, strategy and good company. We keep gaining experience and learning! ♟️💪</p>"
+        "ca": "<p>El diumenge 19 de maig vam participar en el XLIII Campionat per equips de la Festa Major de Mollerussa 2024. Una jornada plena d'emocions, estratègia i bona companyia. Seguim sumant experiències i aprenentatges!</p>",
+        "es": "<p>El domingo 19 de mayo participamos en el XLIII Campeonato por equipos de la Fiesta Mayor de Mollerussa 2024. Una jornada llena de emociones, estrategia y buena compañía. ¡Seguimos sumando experiencias y aprendizajes!</p>",
+        "en": "<p>On Sunday 19 May we took part in the 43rd Mollerussa Festa Major team championship. A day full of excitement, strategy and good company. We keep gaining experience and learning!</p>"
     },
     "gallery": [
         "/img/galeria/Noticies/festa-major-mollerussa-equips-2024/img1.webp",

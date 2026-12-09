@@ -14,9 +14,9 @@ export default {
         "en": "Pardinyes A and B teams at the 2024 Catalan Cup: A finishes 4th in its category and B fights to 8th place."
     },
     "content": {
-        "ca": "<p>Orgull immens dels nostres equips A i B a la Copa Catalana! El nostre equip A va aconseguir una brillant 4a posició en la seva categoria, mentre que el B va lluitar amb coratge fins a la 8a posició.</p><p>Cada partida va ser una demostració de talent, esforç i esperit d'equip. Aquestes experiències ens fan més forts com a club i com a comunitat. 👏</p>",
-        "es": "<p>¡Orgullo inmenso de nuestros equipos A y B en la Copa Catalana! Nuestro equipo A consiguió una brillante 4.ª posición en su categoría, mientras que el B luchó con coraje hasta la 8.ª posición.</p><p>Cada partida fue una demostración de talento, esfuerzo y espíritu de equipo. Estas experiencias nos hacen más fuertes como club y como comunidad. 👏</p>",
-        "en": "<p>Huge pride in our A and B teams at the Catalan Cup! Team A achieved a brilliant 4th place in its category, while team B fought bravely to finish 8th.</p><p>Every game was a display of talent, effort and team spirit. Experiences like this make us stronger as a club and as a community. 👏</p>"
+        "ca": "<p>Orgull immens dels nostres equips A i B a la Copa Catalana! El nostre equip A va aconseguir una brillant 4a posició en la seva categoria, mentre que el B va lluitar amb coratge fins a la 8a posició.</p><p>Cada partida va ser una demostració de talent, esforç i esperit d'equip. Aquestes experiències ens fan més forts com a club i com a comunitat.</p>",
+        "es": "<p>¡Orgullo inmenso de nuestros equipos A y B en la Copa Catalana! Nuestro equipo A consiguió una brillante 4.ª posición en su categoría, mientras que el B luchó con coraje hasta la 8.ª posición.</p><p>Cada partida fue una demostración de talento, esfuerzo y espíritu de equipo. Estas experiencias nos hacen más fuertes como club y como comunidad.</p>",
+        "en": "<p>Huge pride in our A and B teams at the Catalan Cup! Team A achieved a brilliant 4th place in its category, while team B fought bravely to finish 8th.</p><p>Every game was a display of talent, effort and team spirit. Experiences like this make us stronger as a club and as a community.</p>"
     },
     "gallery": [
         "/img/galeria/Noticies/copa-catalana-2024/img1.webp",

@@ -15,9 +15,9 @@ export default {
         "en": "We hosted a children's team tournament with 12 teams and watched our two Pardinyes teams compete with great enthusiasm."
     },
     "content": {
-        "ca": "<p>Ahir vam tenir l'honor d'acollir un gran torneig infantil amb 12 equips. Vam gaudir molt veient el talent i la dedicació dels nostres dos equips infantils, que van competir amb molta il·lusió.</p><p>Aquests moments són la prova que l'esforç i la constància porten els nostres joves a millorar. Continuarem fomentant la passió pels escacs! ❤️</p>",
-        "es": "<p>Ayer tuvimos el honor de acoger un gran torneo infantil con 12 equipos. Disfrutamos mucho viendo el talento y la dedicación de nuestros dos equipos infantiles, que compitieron con mucha ilusión.</p><p>Estos momentos son la prueba de que el esfuerzo y la constancia llevan a nuestros jóvenes a mejorar. ¡Seguiremos fomentando la pasión por el ajedrez! ❤️</p>",
-        "en": "<p>Yesterday we had the honour of hosting a great youth tournament with 12 teams. We really enjoyed watching the talent and dedication of our two youth teams, who competed with great enthusiasm.</p><p>These moments are proof that effort and perseverance help our young players improve. We will keep fostering a passion for chess! ❤️</p>"
+        "ca": "<p>Ahir vam tenir l'honor d'acollir un gran torneig infantil amb 12 equips. Vam gaudir molt veient el talent i la dedicació dels nostres dos equips infantils, que van competir amb molta il·lusió.</p><p>Aquests moments són la prova que l'esforç i la constància porten els nostres joves a millorar. Continuarem fomentant la passió pels escacs!</p>",
+        "es": "<p>Ayer tuvimos el honor de acoger un gran torneo infantil con 12 equipos. Disfrutamos mucho viendo el talento y la dedicación de nuestros dos equipos infantiles, que compitieron con mucha ilusión.</p><p>Estos momentos son la prueba de que el esfuerzo y la constancia llevan a nuestros jóvenes a mejorar. ¡Seguiremos fomentando la pasión por el ajedrez!</p>",
+        "en": "<p>Yesterday we had the honour of hosting a great youth tournament with 12 teams. We really enjoyed watching the talent and dedication of our two youth teams, who competed with great enthusiasm.</p><p>These moments are proof that effort and perseverance help our young players improve. We will keep fostering a passion for chess!</p>"
     },
     "gallery": [
             "/img/galeria/Noticies/minicopa2025/img1.webp",
