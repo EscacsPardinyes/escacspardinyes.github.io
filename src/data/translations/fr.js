@@ -800,6 +800,7 @@ const fr = {
     "arami.p4": "Les places sont limitées à 20 joueurs. Inscris-toi avec le formulaire ci-dessous ou en écrivant à <strong>escacspardinyes@gmail.com</strong>, et mesure-toi à une championne ibéro-américaine !",
     "festamajor.breadcrumb": "Tournoi de la fête du quartier",
     "festamajor.seo_desc": "Nous t'invitons à notre tournoi de la fête du quartier, le samedi 1er août à 10h00.",
+    "festamajor.seo_chronicle": "Chronique et résultats du tournoi de la Festa Major 2026 du Club Escacs Pardinyes.",
     "festamajor.title": "9 RONDES - FÊTE DU QUARTIER",
     "festamajor.subtitle": "Nous t'invitons à notre tournoi de la fête du quartier. Profite d'une journée pleine d'échecs dans notre club !",
     "festamajor.details_title": "Détails du tournoi",

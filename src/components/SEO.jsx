@@ -80,19 +80,6 @@ export default function SEO({ title, description, image, schema: schemaProp, typ
             link.setAttribute('href', pageUrl(pathname, lang === 'x-default' ? 'ca' : lang));
         });
 
-        // Resource Hints
-        const hints = [
-            { rel: 'preconnect', href: 'https://fonts.googleapis.com' }
-        ];
-        hints.forEach(hint => {
-            if (!document.querySelector(`link[rel="${hint.rel}"][href="${hint.href}"]`)) {
-                const link = document.createElement('link');
-                link.rel = hint.rel;
-                link.href = hint.href;
-                document.head.appendChild(link);
-            }
-        });
-
         // Update Meta Description
         let metaDescription = document.querySelector('meta[name="description"]');
         if (!metaDescription) {

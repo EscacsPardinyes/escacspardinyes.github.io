@@ -31,6 +31,8 @@ export default function CircuitPage({ id }) {
         "@type": "Event",
         "name": title,
         "description": description,
+        ...(config.startDate && { "startDate": config.startDate }),
+        ...(config.endDate && { "endDate": config.endDate }),
         "eventStatus": "https://schema.org/EventScheduled",
         "location": {
             "@type": "Place",

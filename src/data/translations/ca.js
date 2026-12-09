@@ -776,6 +776,7 @@ export default {
     "arami.p4": "Els taulers estan limitats a 20 jugadores. Inscriu-te ara mitjançant el formulari de sota o enviant un correu a <strong>escacspardinyes@gmail.com</strong> i posa a prova el teu nivell davant d'una Campiona Iberoamericana!",
     "festamajor.breadcrumb": "Torneig de Festa Major",
     "festamajor.seo_desc": "Us convidem al nostre Torneig de Festa Major, el dissabte 1 d'agost a les 10:00 hores.",
+    "festamajor.seo_chronicle": "Crònica i resultats del Torneig de Festa Major 2026 del Club Escacs Pardinyes.",
     "festamajor.title": "9 RONDES - FESTA MAJOR",
     "festamajor.subtitle": "Us convidem al nostre Torneig de Festa Major. Gaudeix d'una jornada plena d'escacs al nostre club!",
     "festamajor.details_title": "Detalls del Torneig",

@@ -24,9 +24,11 @@ export function stripLangPrefix(pathname) {
 export function localizePath(path, lang) {
     if (typeof path !== 'string' || !path.startsWith('/') || path.startsWith('//')) return path;
     const [, pathname, rest] = path.match(/^([^?#]*)(.*)$/);
-    const base = stripLangPrefix(pathname);
+    // Routes end with a slash (same as the canonical URL); files such as /docs/a.pdf are left alone
+    const plain = stripLangPrefix(pathname);
+    const base = /\.\w+$/.test(plain) ? plain : withTrailingSlash(plain);
     if (lang === DEFAULT_LANGUAGE) return base + rest;
-    return `/${lang}${base === '/' ? '/' : base}${rest}`;
+    return `/${lang}${base}${rest}`;
 }
 
 // GitHub Pages serves /about/index.html at /about/ and 301-redirects /about there,

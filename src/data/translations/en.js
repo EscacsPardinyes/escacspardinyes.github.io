@@ -786,6 +786,7 @@ export default {
     "arami.p4": "Boards are limited to 20 players. Register now using the form below or by sending an email to <strong>escacspardinyes@gmail.com</strong> and test your skills against an Ibero-American Champion!",
     "festamajor.breadcrumb": "Main Festival Tournament",
     "festamajor.seo_desc": "We invite you to our Main Festival Tournament, on Saturday, August 1st at 10:00 hours.",
+    "festamajor.seo_chronicle": "Report and results of the 2026 Festa Major Tournament of Club Escacs Pardinyes.",
     "festamajor.title": "9 ROUNDS - MAIN FESTIVAL",
     "festamajor.subtitle": "We invite you to our Main Festival Tournament. Enjoy a day full of chess at our club!",
     "festamajor.details_title": "Tournament Details",

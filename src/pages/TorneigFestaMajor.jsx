@@ -28,7 +28,7 @@ export default function TorneigFestaMajor() {
         <>
             <SEO 
                 title={t('festamajor.breadcrumb')} 
-                description="Crònica i resultats del Torneig de Festa Major 2026 del Club Escacs Pardinyes." 
+                description={t('festamajor.seo_chronicle')} 
                 breadcrumbs={breadcrumbs}
             />
             <PageHeader title={t('festamajor.breadcrumb')} breadcrumbs={breadcrumbs} />

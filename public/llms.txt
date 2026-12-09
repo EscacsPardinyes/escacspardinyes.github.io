@@ -9,7 +9,7 @@
 - **Adreça:** Carrer Sant Pere Claver, 1, 2a planta, 25005 Lleida, Catalunya, Espanya (barri de Pardinyes)
 - **Email:** escacspardinyes@gmail.com
 - **Telèfon:** +34 641 91 52 66
-- **Idiomes de la web:** català (/), castellà (/es/), anglès (/en/)
+- **Idiomes de la web:** català (/), castellà (/es/), anglès (/en/), francès (/fr/)
 
 ## Preus i requisits
 | Concepte | Import |
@@ -34,6 +34,13 @@ Per assistir a les classes cal ser soci del club o estar-hi federat. Edat mínim
 2. **Competicions:** equips a la lliga catalana d'escacs (FCE) i tornejos propis: Torneig de Festa Major, Tancats GM/MI (normes internacionals, Setmana Santa i agost), tornejos de ràpides i de Nadal.
 3. **Activitats:** simultànies amb jugadors titulats, masterclasses d'obertures, campionats socials.
 4. **Extraescolars:** programa d'escacs per a escoles i AMPA de Lleida.
+
+## Propers esdeveniments
+- **IV Torneig de Nadal** (fins a 16 anys, Elo màxim 1.700): 3 de gener de 2027, Orvepard, Lleida. Inscripció gratuïta. [Informació](https://escacspardinyes.com/torneig-nadal-2027/)
+- **II Tancats per a normes de GM, MI i MC:** Setmana Santa 2027 (22-26 de març), al club. [Informació](https://escacspardinyes.com/tancats-setmana-santa-2027/)
+- **Premi Actiu FM Lleida** (partides ràpides, un dia): 9 de maig de 2027. [Informació](https://escacspardinyes.com/gran-premi-actiu-festa-major/)
+- **I Open Internacional «Ciutat de Lleida» i Tancat:** del 3 a l'11 de juliol de 2027. [Open](https://escacspardinyes.com/open-internacional-ciutat-de-lleida/), [Tancat](https://escacspardinyes.com/tancat-open-ciutat-de-lleida/)
+- **Torneig de Festa Major de Pardinyes:** 1 d'agost de 2027. [Informació](https://escacspardinyes.com/torneig-festa-major-pardinyes-2027/)
 
 ## Pàgines principals
 - [Escola d'escacs](https://escacspardinyes.com/school/): horaris, preus i inscripció

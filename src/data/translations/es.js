@@ -786,6 +786,7 @@ export default {
     "arami.p4": "Los tableros están limitados a 20 jugadoras. ¡Inscríbete ahora mediante el formulario de abajo o enviando un correo a <strong>escacspardinyes@gmail.com</strong> y pon a prueba tu nivel ante una Campeona Iberoamericana!",
     "festamajor.breadcrumb": "Torneo de Fiesta Mayor",
     "festamajor.seo_desc": "Os invitamos a nuestro Torneo de Fiesta Mayor, el sábado 1 de agosto a las 10:00 horas.",
+    "festamajor.seo_chronicle": "Crónica y resultados del Torneo de Fiesta Mayor 2026 del Club Escacs Pardinyes.",
     "festamajor.title": "9 RONDAS - FIESTA MAYOR",
     "festamajor.subtitle": "Os invitamos a nuestro Torneo de Fiesta Mayor. ¡Disfruta de una jornada llena de ajedrez en nuestro club!",
     "festamajor.details_title": "Detalles del Torneo",
