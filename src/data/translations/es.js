@@ -460,6 +460,7 @@ export default {
     "alcarras2.previous_title": "¿Participaste en la 1ª edición?",
     "alcarras2.previous_text": "Consulta los resultados, la crónica y la galería de imágenes del 1r Torneo.",
     "alcarras2.previous_btn": "Ver la edición anterior",
+    "event.past_notice": "Este torneo ya se ha celebrado. Gracias a todos los participantes y colaboradores.",
     "privacy.header": "Política de Privacidad",
     "patrocini.header": "Dossier de patrocinio",
     "patrocini.description": "Dossier de patrocinio del 35.º aniversario del Club Escacs Pardinyes: cómo puedes colaborar y qué ofrecemos a las empresas patrocinadoras.",

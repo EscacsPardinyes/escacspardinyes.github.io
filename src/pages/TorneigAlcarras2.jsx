@@ -2,6 +2,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { Link } from '../components/LocalizedLink';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import PastEventNotice from '../components/PastEventNotice';
 
 export default function TorneigAlcarras2() {
     const { t, tHtml } = useLanguage();
@@ -44,6 +45,7 @@ export default function TorneigAlcarras2() {
                 breadcrumbs={breadcrumbs}
             />
             <PageHeader title={t('alcarras2.header')} breadcrumbs={breadcrumbs} />
+            <PastEventNotice end="2026-12-08T20:00:00+01:00" />
 
             {/* Contingut Principal del Torneig */}
             <div className="container pb-5">

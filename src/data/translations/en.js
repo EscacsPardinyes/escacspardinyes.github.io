@@ -448,6 +448,7 @@ export default {
     "alcarras2.previous_title": "Did you participate in the 1st edition?",
     "alcarras2.previous_text": "Check out the results, report, and photo gallery of the 1st Tournament.",
     "alcarras2.previous_btn": "View previous edition",
+    "event.past_notice": "This tournament has already taken place. Thank you to all the players and collaborators.",
     "privacy.header": "Privacy Policy",
     "patrocini.header": "Sponsorship dossier",
     "patrocini.description": "Sponsorship dossier for the 35th anniversary of Club Escacs Pardinyes: how you can support us and what we offer our sponsors.",

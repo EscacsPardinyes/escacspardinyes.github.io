@@ -2,6 +2,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { Link } from '../components/LocalizedLink';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import PastEventNotice from '../components/PastEventNotice';
 
 export default function TorneigBordeta() {
     const { t, tHtml } = useLanguage();
@@ -43,6 +44,7 @@ export default function TorneigBordeta() {
                 breadcrumbs={breadcrumbs}
             />
             <PageHeader title={t('bordeta.header')} breadcrumbs={breadcrumbs} />
+            <PastEventNotice end="2026-09-24T21:00:00+02:00" />
 
             {/* Contingut Principal del Torneig */}
             <div className="container pb-5">

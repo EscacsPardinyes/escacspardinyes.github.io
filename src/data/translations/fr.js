@@ -656,6 +656,7 @@ const fr = {
     "alcarras2.previous_title": "Tu as participé à la 1re édition ?",
     "alcarras2.previous_text": "Consulte les résultats, la chronique et la galerie photo du Ier Tournoi.",
     "alcarras2.previous_btn": "Voir l'édition précédente",
+    "event.past_notice": "Ce tournoi a déjà eu lieu. Merci à tous les participants et collaborateurs.",
     "privacy.header": "Politique de confidentialité",
     "patrocini.header": "Dossier de sponsoring",
     "patrocini.description": "Dossier de sponsoring pour les 35 ans du Club Escacs Pardinyes : comment nous soutenir et ce que nous offrons à nos sponsors.",

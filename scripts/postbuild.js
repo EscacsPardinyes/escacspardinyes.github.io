@@ -178,6 +178,40 @@ ${entries.join('\n')}
     console.log(`Sitemap generat: ${entries.length} URLs (${pages.length} pagines x ${LANGUAGES.length} idiomes)`);
 }
 
+
+// RSS feed with the latest news (Catalan), generated from src/data/news
+function generateFeed() {
+    const latest = [...news].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
+    const date = (d) => new Date(`${d}T00:00:00Z`).toUTCString();
+    const items = latest.map(n => {
+        const link = pageUrl(`/noticies/${n.id}`, 'ca');
+        return `  <item>
+    <title>${escapeHtml(stripEmoji(n.title.ca))}</title>
+    <link>${link}</link>
+    <description>${escapeHtml(stripEmoji(n.summary.ca))}</description>
+    <pubDate>${date(n.date)}</pubDate>
+    <guid isPermaLink="true">${link}</guid>
+  </item>`;
+    });
+
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>${SITE_NAME} - Notícies i Tornejos</title>
+  <link>${BASE_URL}/</link>
+  <description>Notícies, cròniques i tornejos del club d'escacs de Lleida fundat el 1992.</description>
+  <language>ca</language>
+  <lastBuildDate>${date(latest[0].date)}</lastBuildDate>
+  <atom:link href="${BASE_URL}/feed.xml" rel="self" type="application/rss+xml" />
+${items.join('\n')}
+</channel>
+</rss>
+`;
+    fs.writeFileSync(path.join(DIST_DIR, 'feed.xml'), xml, 'utf8');
+    fs.writeFileSync(path.join(PUBLIC_DIR, 'feed.xml'), xml, 'utf8');
+    console.log(`Feed RSS generat: ${items.length} notícies`);
+}
+
 // ── 2. GENERATE STATIC META HTML FILES (Social Sharing / SEO bots) ───────────
 // Tags present in index.html that are replaced per route (instead of duplicated)
 const MANAGED_TAGS = [
@@ -226,6 +260,7 @@ function generateStaticMetaFiles() {
                 `    <link rel="canonical" href="${url}">`,
                 ...LANGUAGES.map(l => `    <link rel="alternate" hreflang="${l}" href="${escapeHtml(pageUrl(page.path, l))}">`),
                 `    <link rel="alternate" hreflang="x-default" href="${escapeHtml(pageUrl(page.path, 'ca'))}">`,
+                `    <link rel="alternate" type="application/rss+xml" title="${SITE_NAME} - Notícies i Tornejos" href="${BASE_URL}/feed.xml">`,
                 `    <meta property="og:type" content="${page.type || 'website'}">`,
                 `    <meta property="og:locale" content="${OG_LOCALES[lang]}">`,
                 `    <meta property="og:url" content="${url}">`,
@@ -282,6 +317,7 @@ function generateNewsRedirects() {
 
 // ── RUN ───────────────────────────────────────────────────────────────────────
 generateSitemap();
+generateFeed();
 const generatedRoutes = generateStaticMetaFiles();
 generateNewsRedirects();
 // 3. Fill each HTML file with the rendered page content

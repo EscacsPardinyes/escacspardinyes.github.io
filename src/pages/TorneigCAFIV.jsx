@@ -2,6 +2,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { Link } from '../components/LocalizedLink';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import PastEventNotice from '../components/PastEventNotice';
 
 const organizers = [
     { src: '/img/galeria/logos/logo.webp', key: 'cafiv.organizer_pardinyes', alt: 'Club Escacs Pardinyes', col: 'col-sm-5' },
@@ -64,6 +65,7 @@ export default function TorneigCAFIV() {
                 breadcrumbs={breadcrumbs}
             />
             <PageHeader title={t('cafiv.header')} breadcrumbs={breadcrumbs} />
+            <PastEventNotice end="2026-11-25T20:00:00+01:00" />
 
             <div className="container pb-5">
                 <h2 className="text-center font-weight-bold mb-5">{t('cafiv.title')}</h2>

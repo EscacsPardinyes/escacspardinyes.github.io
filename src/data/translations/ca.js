@@ -454,6 +454,7 @@ export default {
     "alcarras2.previous_title": "Vas participar en la 1a edició?",
     "alcarras2.previous_text": "Consulta els resultats, la crònica i la galeria d'imatges del 1r Torneig.",
     "alcarras2.previous_btn": "Veure l'edició anterior",
+    "event.past_notice": "Aquest torneig ja s'ha celebrat. Gràcies a tots els participants i col·laboradors.",
     "privacy.header": "Política de Privacitat",
     "patrocini.header": "Dossier de patrocini",
     "patrocini.description": "Dossier de patrocini del 35è aniversari del Club Escacs Pardinyes: com pots col·laborar-hi i què oferim a les empreses patrocinadores.",
