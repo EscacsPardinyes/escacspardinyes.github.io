@@ -1,9 +1,9 @@
 export default {
     "id": "inici-individual-lleida-2026",
     "title": {
-        "ca": "🏠 Comença l'Individual de Lleida 2026 a casa nostra",
-        "es": "🏠 Empieza el Individual de Lleida 2026 en nuestra casa",
-        "en": "🏠 The 2026 Lleida Individual Championship starts at our club"
+        "ca": "Comença l'Individual de Lleida 2026 a casa nostra",
+        "es": "Empieza el Individual de Lleida 2026 en nuestra casa",
+        "en": "The 2026 Lleida Individual Championship starts at our club"
     },
     "date": "2026-10-07",
     "category": "torneig",

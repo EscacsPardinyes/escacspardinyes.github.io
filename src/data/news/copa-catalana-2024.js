@@ -1,9 +1,9 @@
 export default {
     "id": "copa-catalana-2024",
     "title": {
-        "ca": "🏆 Els equips A i B a la Copa Catalana 2024",
-        "es": "🏆 Los equipos A y B en la Copa Catalana 2024",
-        "en": "🏆 Teams A and B at the 2024 Catalan Cup"
+        "ca": "Els equips A i B a la Copa Catalana 2024",
+        "es": "Los equipos A y B en la Copa Catalana 2024",
+        "en": "Teams A and B at the 2024 Catalan Cup"
     },
     "date": "2024-01-14",
     "category": "torneig",

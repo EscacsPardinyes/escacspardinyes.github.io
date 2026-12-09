@@ -1,9 +1,9 @@
 export default {
     "id": "campionat-edats-lleida-2024",
     "title": {
-        "ca": "🌟 Èxits dels nostres joves al Campionat d'Edats 2024",
-        "es": "🌟 Éxitos de nuestros jóvenes en el Campeonato de Edades 2024",
-        "en": "🌟 Success for our young players at the 2024 Age-Group Championship"
+        "ca": "Èxits dels nostres joves al Campionat d'Edats 2024",
+        "es": "Éxitos de nuestros jóvenes en el Campeonato de Edades 2024",
+        "en": "Success for our young players at the 2024 Age-Group Championship"
     },
     "date": "2024-02-25",
     "category": "torneig",

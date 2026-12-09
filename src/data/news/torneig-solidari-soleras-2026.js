@@ -2,9 +2,9 @@ export default {
     "id": "torneig-solidari-soleras-2026",
     "oldIds": ["soleras-2026"],
     "title": {
-        "ca": "🐉 Torneig solidari i simultànies al Soleràs",
-        "es": "🐉 Torneo solidario y simultáneas en El Soleràs",
-        "en": "🐉 Charity tournament and simultaneous exhibition in El Soleràs"
+        "ca": "Torneig solidari i simultànies al Soleràs",
+        "es": "Torneo solidario y simultáneas en El Soleràs",
+        "en": "Charity tournament and simultaneous exhibition in El Soleràs"
     },
     "date": "2026-07-14",
     "category": "torneig",

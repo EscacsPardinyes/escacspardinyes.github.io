@@ -1,9 +1,9 @@
 export default {
     "id": "cap-de-setmana-escacs-abril-2025",
     "title": {
-        "ca": "🏰 Cap de setmana d'escacs intens: Montoliu, Castellterçol i Osca",
-        "es": "🏰 Fin de semana de ajedrez intenso: Montoliu, Castellterçol y Huesca",
-        "en": "🏰 A busy chess weekend: Montoliu, Castellterçol and Huesca"
+        "ca": "Cap de setmana d'escacs intens: Montoliu, Castellterçol i Osca",
+        "es": "Fin de semana de ajedrez intenso: Montoliu, Castellterçol y Huesca",
+        "en": "A busy chess weekend: Montoliu, Castellterçol and Huesca"
     },
     "date": "2025-04-28",
     "category": "torneig",

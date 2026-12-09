@@ -1,9 +1,9 @@
 export default {
     "id": "torneig-primavera-flix-2025",
     "title": {
-        "ca": "🌸 I Torneig de Primavera a Flix",
-        "es": "🌸 I Torneo de Primavera en Flix",
-        "en": "🌸 1st Spring Tournament in Flix"
+        "ca": "I Torneig de Primavera a Flix",
+        "es": "I Torneo de Primavera en Flix",
+        "en": "1st Spring Tournament in Flix"
     },
     "date": "2025-04-19",
     "category": "torneig",

@@ -2,9 +2,9 @@ export default {
     "id": "sant-jordi-2026-escacs-pardinyes",
     "oldIds": ["santjordi2026"],
     "title": {
-        "ca": "🌹 Sant Jordi 2026 a Pardinyes: escacs, llibres i roses al barri",
-        "es": "🌹 Sant Jordi 2026 en Pardinyes: ajedrez, libros y rosas en el barrio",
-        "en": "🌹 Sant Jordi 2026 in Pardinyes: chess, books and roses"
+        "ca": "Sant Jordi 2026 a Pardinyes: escacs, llibres i roses al barri",
+        "es": "Sant Jordi 2026 en Pardinyes: ajedrez, libros y rosas en el barrio",
+        "en": "Sant Jordi 2026 in Pardinyes: chess, books and roses"
     },
     "date": "2026-04-22",
     "category": 'altres',

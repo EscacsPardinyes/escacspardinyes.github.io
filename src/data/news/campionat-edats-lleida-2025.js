@@ -1,9 +1,9 @@
 export default {
     "id": "campionat-edats-lleida-2025",
     "title": {
-        "ca": "🥉 Podi Sub-8 al Campionat d'Edats de Lleida 2025",
-        "es": "🥉 Podio Sub-8 en el Campeonato de Edades de Lleida 2025",
-        "en": "🥉 U-8 podium at the 2025 Lleida Age-Group Championship"
+        "ca": "Podi Sub-8 al Campionat d'Edats de Lleida 2025",
+        "es": "Podio Sub-8 en el Campeonato de Edades de Lleida 2025",
+        "en": "U-8 podium at the 2025 Lleida Age-Group Championship"
     },
     "date": "2025-02-28",
     "category": "torneig",

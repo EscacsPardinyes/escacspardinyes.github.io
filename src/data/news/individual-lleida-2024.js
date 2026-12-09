@@ -1,9 +1,9 @@
 export default {
     "id": "individual-lleida-2024",
     "title": {
-        "ca": "🏆 Èxit rotund a l'Individual de Lleida 2024",
-        "es": "🏆 Éxito rotundo en el Individual de Lleida 2024",
-        "en": "🏆 Resounding success at the 2024 Lleida Individual Championship"
+        "ca": "Èxit rotund a l'Individual de Lleida 2024",
+        "es": "Éxito rotundo en el Individual de Lleida 2024",
+        "en": "Resounding success at the 2024 Lleida Individual Championship"
     },
     "date": "2024-12-04",
     "category": "torneig",

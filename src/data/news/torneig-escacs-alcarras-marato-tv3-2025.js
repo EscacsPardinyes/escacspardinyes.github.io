@@ -2,9 +2,9 @@ export default {
     "id": "torneig-escacs-alcarras-marato-tv3-2025",
     "oldIds": ["torneiglamaratotv3-2025"],
     "title": {
-        "ca": "♟️ 1r Torneig d'Escacs Vila d'Alcarràs: 241 € per a La Marató de TV3",
-        "es": "♟️ 1.er Torneo de Ajedrez Vila d'Alcarràs: 241 € para La Marató de TV3",
-        "en": "♟️ 1st Vila d'Alcarràs Chess Tournament: €241 for La Marató de TV3"
+        "ca": "1r Torneig d'Escacs Vila d'Alcarràs: 241 € per a La Marató de TV3",
+        "es": "1.er Torneo de Ajedrez Vila d'Alcarràs: 241 € para La Marató de TV3",
+        "en": "1st Vila d'Alcarràs Chess Tournament: €241 for La Marató de TV3"
     },
     "date": "2025-12-08",
     "category": 'torneig',

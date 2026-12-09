@@ -1,9 +1,9 @@
 export default {
     "id": "ii-torneig-nadal-2025",
     "title": {
-        "ca": "🎄 II Torneig d'Escacs Infantil de Nadal: més de 60 infants",
-        "es": "🎄 II Torneo de Ajedrez Infantil de Navidad: más de 60 niños",
-        "en": "🎄 2nd Children's Christmas Chess Tournament: more than 60 kids"
+        "ca": "II Torneig d'Escacs Infantil de Nadal: més de 60 infants",
+        "es": "II Torneo de Ajedrez Infantil de Navidad: más de 60 niños",
+        "en": "2nd Children's Christmas Chess Tournament: more than 60 kids"
     },
     "date": "2025-01-06",
     "category": "torneig",

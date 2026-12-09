@@ -1,9 +1,9 @@
 export default {
     "id": "memorial-igor-florez-2025",
     "title": {
-        "ca": "🌟 Millor Sub-14 al Memorial Igor H. Florez",
-        "es": "🌟 Mejor Sub-14 en el Memorial Igor H. Florez",
-        "en": "🌟 Best U-14 at the Igor H. Florez Memorial"
+        "ca": "Millor Sub-14 al Memorial Igor H. Florez",
+        "es": "Mejor Sub-14 en el Memorial Igor H. Florez",
+        "en": "Best U-14 at the Igor H. Florez Memorial"
     },
     "date": "2025-05-29",
     "category": "torneig",

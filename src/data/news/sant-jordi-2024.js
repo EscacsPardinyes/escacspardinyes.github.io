@@ -1,9 +1,9 @@
 export default {
     "id": "sant-jordi-2024",
     "title": {
-        "ca": "🌹 Sant Jordi 2024: escacs, llibres i roses",
-        "es": "🌹 Sant Jordi 2024: ajedrez, libros y rosas",
-        "en": "🌹 Sant Jordi 2024: chess, books and roses"
+        "ca": "Sant Jordi 2024: escacs, llibres i roses",
+        "es": "Sant Jordi 2024: ajedrez, libros y rosas",
+        "en": "Sant Jordi 2024: chess, books and roses"
     },
     "date": "2024-04-22",
     "category": "altres",

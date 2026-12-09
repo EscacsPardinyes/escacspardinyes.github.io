@@ -1,9 +1,9 @@
 export default {
     "id": "visita-xavi-estrada-2024",
     "title": {
-        "ca": "🤝 Visita del regidor Xavi Estrada",
-        "es": "🤝 Visita del concejal Xavi Estrada",
-        "en": "🤝 Councillor Xavi Estrada visits the club"
+        "ca": "Visita del regidor Xavi Estrada",
+        "es": "Visita del concejal Xavi Estrada",
+        "en": "Councillor Xavi Estrada visits the club"
     },
     "date": "2024-05-24",
     "category": "altres",

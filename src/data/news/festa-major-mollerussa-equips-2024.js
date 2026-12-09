@@ -1,9 +1,9 @@
 export default {
     "id": "festa-major-mollerussa-equips-2024",
     "title": {
-        "ca": "♟️ Campionat per equips de la Festa Major de Mollerussa 2024",
-        "es": "♟️ Campeonato por equipos de la Fiesta Mayor de Mollerussa 2024",
-        "en": "♟️ 2024 Mollerussa Festa Major team championship"
+        "ca": "Campionat per equips de la Festa Major de Mollerussa 2024",
+        "es": "Campeonato por equipos de la Fiesta Mayor de Mollerussa 2024",
+        "en": "2024 Mollerussa Festa Major team championship"
     },
     "date": "2024-05-21",
     "category": "torneig",

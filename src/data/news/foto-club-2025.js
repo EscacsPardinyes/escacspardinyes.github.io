@@ -1,9 +1,9 @@
 export default {
     "id": "foto-club-2025",
     "title": {
-        "ca": "📸 Foto de club 2025: ja som més de 30 jugadors!",
-        "es": "📸 Foto de club 2025: ¡ya somos más de 30 jugadores!",
-        "en": "📸 2025 club photo: we are now more than 30 players!"
+        "ca": "Foto de club 2025: ja som més de 30 jugadors!",
+        "es": "Foto de club 2025: ¡ya somos más de 30 jugadores!",
+        "en": "2025 club photo: we are now more than 30 players!"
     },
     "date": "2025-02-02",
     "category": "altres",

@@ -1,9 +1,9 @@
 export default {
     "id": "copa-catalana-2025",
     "title": {
-        "ca": "🚩 Inici de temporada a la Copa Catalana 2025",
-        "es": "🚩 Inicio de temporada en la Copa Catalana 2025",
-        "en": "🚩 Season opener at the 2025 Catalan Cup"
+        "ca": "Inici de temporada a la Copa Catalana 2025",
+        "es": "Inicio de temporada en la Copa Catalana 2025",
+        "en": "Season opener at the 2025 Catalan Cup"
     },
     "date": "2025-01-14",
     "category": "torneig",

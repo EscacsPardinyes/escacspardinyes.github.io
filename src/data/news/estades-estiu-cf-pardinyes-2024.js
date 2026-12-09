@@ -1,9 +1,9 @@
 export default {
     "id": "estades-estiu-cf-pardinyes-2024",
     "title": {
-        "ca": "⚽♟️ Escacs a les estades d'estiu del CF Pardinyes",
-        "es": "⚽♟️ Ajedrez en los campus de verano del CF Pardinyes",
-        "en": "⚽♟️ Chess at CF Pardinyes summer camps"
+        "ca": "Escacs a les estades d'estiu del CF Pardinyes",
+        "es": "Ajedrez en los campus de verano del CF Pardinyes",
+        "en": "Chess at CF Pardinyes summer camps"
     },
     "date": "2024-08-06",
     "category": "altres",

@@ -2,9 +2,9 @@ export default {
     "id": "campionat-individual-lleida-2026",
     "oldIds": ["individual2026"],
     "title": {
-        "ca": "🏆 Campionat Individual de Lleida 2026: el Pardinyes, segon millor club",
-        "es": "🏆 Campeonato Individual de Lleida 2026: el Pardinyes, segundo mejor club",
-        "en": "🏆 2026 Lleida Individual Championship: Pardinyes, second-best club"
+        "ca": "Campionat Individual de Lleida 2026: el Pardinyes, segon millor club",
+        "es": "Campeonato Individual de Lleida 2026: el Pardinyes, segundo mejor club",
+        "en": "2026 Lleida Individual Championship: Pardinyes, second-best club"
     },
     "date": "2025-11-04",
     "category": 'torneig',

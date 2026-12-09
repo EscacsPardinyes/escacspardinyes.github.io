@@ -1,9 +1,9 @@
 export default {
     "id": "tornejos-estiu-2025",
     "title": {
-        "ca": "☀️ Estiu de tornejos 2025: Farré, Mollerussa, Vila-seca, el Vendrell i Barcelona",
-        "es": "☀️ Verano de torneos 2025: Farré, Mollerussa, Vila-seca, El Vendrell y Barcelona",
-        "en": "☀️ Summer of tournaments 2025: Farré, Mollerussa, Vila-seca, El Vendrell and Barcelona"
+        "ca": "Estiu de tornejos 2025: Farré, Mollerussa, Vila-seca, el Vendrell i Barcelona",
+        "es": "Verano de torneos 2025: Farré, Mollerussa, Vila-seca, El Vendrell y Barcelona",
+        "en": "Summer of tournaments 2025: Farré, Mollerussa, Vila-seca, El Vendrell and Barcelona"
     },
     "date": "2025-07-16",
     "category": "torneig",

@@ -1,9 +1,9 @@
 export default {
     "id": "tornejos-primavera-2024",
     "title": {
-        "ca": "♟️ Primavera de tornejos: Peñíscola, Memorial Enric Farré i Llampec territorial",
-        "es": "♟️ Primavera de torneos: Peñíscola, Memorial Enric Farré y Relámpago territorial",
-        "en": "♟️ A spring of tournaments: Peñíscola, Enric Farré Memorial and territorial Blitz"
+        "ca": "Primavera de tornejos: Peñíscola, Memorial Enric Farré i Llampec territorial",
+        "es": "Primavera de torneos: Peñíscola, Memorial Enric Farré y Relámpago territorial",
+        "en": "A spring of tournaments: Peñíscola, Enric Farré Memorial and territorial Blitz"
     },
     "date": "2024-06-18",
     "category": "torneig",

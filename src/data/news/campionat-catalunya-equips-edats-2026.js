@@ -2,9 +2,9 @@ export default {
     "id": "campionat-catalunya-equips-edats-2026",
     "oldIds": ["campionat-catalunya-edats-2026"],
     "title": {
-        "ca": "♟️ Campionat de Catalunya d'equips per edats 2026",
-        "es": "♟️ Campeonato de Cataluña de equipos por edades 2026",
-        "en": "♟️ 2026 Catalan Age-Group Team Championship"
+        "ca": "Campionat de Catalunya d'equips per edats 2026",
+        "es": "Campeonato de Cataluña de equipos por edades 2026",
+        "en": "2026 Catalan Age-Group Team Championship"
     },
     "date": "2026-10-18",
     "category": "torneig",

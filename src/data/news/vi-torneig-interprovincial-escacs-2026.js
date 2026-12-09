@@ -2,9 +2,9 @@ export default {
     "id": "vi-torneig-interprovincial-escacs-2026",
     "oldIds": ["interinstituts2026"],
     "title": {
-        "ca": "♟️ VI Torneig Interprovincial d'Escacs: coorganitzat amb l'INS Seròs",
-        "es": "♟️ VI Torneo Interprovincial de Ajedrez: coorganizado con el INS Seròs",
-        "en": "♟️ 6th Interprovincial Chess Tournament: co-organised with INS Seròs"
+        "ca": "VI Torneig Interprovincial d'Escacs: coorganitzat amb l'INS Seròs",
+        "es": "VI Torneo Interprovincial de Ajedrez: coorganizado con el INS Seròs",
+        "en": "6th Interprovincial Chess Tournament: co-organised with INS Seròs"
     },
     "date": "2026-04-19",
     "category": 'torneig',

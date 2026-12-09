@@ -1,9 +1,9 @@
 export default {
     "id": "exits-setembre-2024",
     "title": {
-        "ca": "🏆 Setembre de triomfs: Bellpuig, Alcoletge i Vallfogona",
-        "es": "🏆 Septiembre de triunfos: Bellpuig, Alcoletge y Vallfogona",
-        "en": "🏆 A September of wins: Bellpuig, Alcoletge and Vallfogona"
+        "ca": "Setembre de triomfs: Bellpuig, Alcoletge i Vallfogona",
+        "es": "Septiembre de triunfos: Bellpuig, Alcoletge y Vallfogona",
+        "en": "A September of wins: Bellpuig, Alcoletge and Vallfogona"
     },
     "date": "2024-09-25",
     "category": "torneig",

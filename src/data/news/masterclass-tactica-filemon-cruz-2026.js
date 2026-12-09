@@ -2,9 +2,9 @@ export default {
     "id": "masterclass-tactica-filemon-cruz-2026",
     "oldIds": ["masterclass-cruz-lloret-2026"],
     "title": {
-        "ca": "👑 Rumb a Lloret de Mar com a campions, després d'una masterclass de luxe",
-        "es": "👑 Rumbo a Lloret de Mar como campeones, tras una masterclass de lujo",
-        "en": "👑 Heading to Lloret de Mar as champions, after a top-class masterclass"
+        "ca": "Rumb a Lloret de Mar com a campions, després d'una masterclass de luxe",
+        "es": "Rumbo a Lloret de Mar como campeones, tras una masterclass de lujo",
+        "en": "Heading to Lloret de Mar as champions, after a top-class masterclass"
     },
     "date": "2026-10-08",
     "category": "torneig",

@@ -1,9 +1,9 @@
 export default {
     "id": "jornada-biblioteca-cafiv-2024",
     "title": {
-        "ca": "♟️ Jornada d'escacs a la Biblioteca del CAFIV",
-        "es": "♟️ Jornada de ajedrez en la Biblioteca del CAFIV",
-        "en": "♟️ Chess day at the CAFIV Library"
+        "ca": "Jornada d'escacs a la Biblioteca del CAFIV",
+        "es": "Jornada de ajedrez en la Biblioteca del CAFIV",
+        "en": "Chess day at the CAFIV Library"
     },
     "date": "2024-11-29",
     "category": "altres",

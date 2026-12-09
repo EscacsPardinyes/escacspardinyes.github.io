@@ -2,42 +2,42 @@
 // Les noves es poden generar amb npm run i18n:news (model local) i s'han de revisar.
 export default {
     "escacs-per-a-nens-lleida": {
-        "title": "♟️ Les échecs pour les enfants à Lleida : bienfaits et comment commencer",
+        "title": "Les échecs pour les enfants à Lleida : bienfaits et comment commencer",
         "summary": "Concentration, raisonnement logique et patience : ce que les échecs apportent aux enfants, quand commencer et comment choisir une école d'échecs à Lleida.",
         "content": "<p>Chaque mois de septembre, beaucoup de familles de Lleida se demandent quelle activité extrascolaire choisir. Les échecs sont l'une des plus complètes : on peut commencer très jeune, cela ne dépend pas de la condition physique et cela aide pour des choses qui se remarquent à l'école et à la maison.</p><h2>1. Concentration et attention</h2><p>Une partie demande de rester attentif longtemps et de réfléchir avant de jouer. En jouant, les enfants apprennent à garder leur attention sur une seule tâche.</p><h2>2. Raisonnement logique et planification</h2><p>Aux échecs, on calcule, on prévoit ce que fera l'adversaire et on fait un plan : c'est le même type de raisonnement que pour résoudre des problèmes de maths.</p><h2>3. Patience et maîtrise de soi</h2><p>Jouer trop vite se paie presque toujours. Petit à petit, ils apprennent à attendre, à vérifier et à décider calmement.</p><h2>4. Savoir gagner et savoir perdre</h2><p>Tout le monde perd des parties, même les maîtres. Les échecs apprennent à accepter l'erreur, à comprendre ce qui n'a pas marché et à recommencer, dans le respect de l'adversaire : on se serre la main avant et après chaque partie.</p><h2>5. Une activité pour tous</h2><p>Les enfants de tous âges et de toutes capacités physiques jouent à égalité, et c'est une passion qu'ils peuvent partager toute leur vie avec leurs parents, leurs grands-parents et leurs amis.</p><h2>À partir de quel âge commencer ?</h2><p>Nous conseillons de commencer vers <strong>5 ans</strong>, quand l'enfant peut rester attentif et comprendre les règles de base. Il n'est pas nécessaire de savoir jouer avant de venir.</p><h2>Comment choisir une école d'échecs à Lleida</h2><ul><li><strong>Des groupes par âge et par niveau</strong>, pour que chaque enfant avance à son rythme.</li><li><strong>Un cours d'essai</strong> pour voir si ça lui plaît avant de s'engager.</li><li><strong>La compétition en option</strong> : tournois du club et tournois scolaires pour ceux qui veulent aller plus loin.</li></ul><p>À l'<a href=\"/fr/school\">école d'échecs du Club Escacs Pardinyes</a>, nous avons des groupes dès 5 ans, en primaire, au collège et au lycée, et le premier cours est gratuit. Si vous êtes une école, nous proposons aussi des <a href=\"/fr/extraescolars-escacs-escoles\">activités périscolaires d'échecs dans votre établissement</a>.</p>"
     },
     "com-federar-se-escacs-lleida": {
-        "title": "📋 Comment prendre une licence d'échecs à Lleida : démarches, prix et avantages",
+        "title": "Comment prendre une licence d'échecs à Lleida : démarches, prix et avantages",
         "summary": "Ce qu'est une licence d'échecs, combien elle coûte selon l'âge, ce qu'elle permet et comment l'obtenir à Lleida avec le Club Escacs Pardinyes.",
         "content": "<p>Si tu joues aux échecs et que tu veux passer à la compétition officielle, il te faut la <strong>licence de la Fédération catalane des échecs</strong>. Voici comment l'obtenir à Lleida.</p><h2>Que permet la licence ?</h2><ul><li>Jouer des <strong>tournois officiels</strong> et avoir un Elo catalan, espagnol et FIDE.</li><li>Jouer le <strong>championnat par équipes</strong> avec ton club.</li><li>Une <strong>assurance sportive</strong> pendant les compétitions.</li><li>Dans notre club, suivre les cours sans payer la cotisation de membre.</li></ul><h2>Combien ça coûte ?</h2><p>Le prix dépend de l'âge. Repères annuels :</p><ul><li>Moins de 10 ans : 10 €</li><li>Moins de 14 ans : 15 €</li><li>Moins de 16 ans : 20 €</li><li>De 16 à 20 ans : 40 €</li><li>Plus de 20 ans : 75 €</li><li>Plus de 65 ans : 60 €</li></ul><p>Il existe des tarifs réduits pour les personnes en situation de handicap. Consulte la liste complète sur la page <a href=\"/fr/federat\">Licence</a>.</p><h2>Les étapes</h2><ol><li><strong>Contacte le club</strong> par le formulaire, par e-mail ou par WhatsApp.</li><li><strong>Paie la licence</strong> de ta catégorie : nous t'indiquerons comment.</li><li><strong>Tu es licencié !</strong> Tu peux commencer à jouer des tournois officiels.</li></ol><h2>Questions fréquentes</h2><p><strong>Faut-il la renouveler chaque année ?</strong> Oui, la licence est annuelle et se renouvelle chaque année civile.</p><p><strong>Puis-je prendre une licence seulement pour jouer des tournois ?</strong> Oui, il n'est pas obligatoire de suivre les cours.</p><p><strong>À partir de quel âge un enfant peut-il être licencié ?</strong> Dès 5 ans. Il existe des catégories moins de 8, 10, 14 et 16 ans.</p><p><strong>Et si je veux seulement suivre des cours ?</strong> Alors la licence n'est pas nécessaire : être membre du club (35 € par an) suffit. Découvre nos <a href=\"/fr/school\">cours pour enfants</a> et nos <a href=\"/fr/classes-escacs-adults-lleida\">cours pour adultes</a>.</p>"
     },
     "regles-basiques-escacs-pares": {
-        "title": "📖 Les règles de base des échecs pour les parents",
+        "title": "Les règles de base des échecs pour les parents",
         "summary": "Comment bougent les pièces, ce qu'est l'échec et mat et les coups spéciaux, pour jouer ensemble à la maison.",
         "content": "<p>Pas besoin d'être expert pour jouer avec vos enfants. Avec ces règles de base, vous pourrez jouer à la maison et soutenir ce qu'ils apprennent en cours.</p><h2>L'échiquier</h2><p>Il a 64 cases claires et foncées. Placez-le pour que chaque joueur ait une <strong>case claire dans le coin droit</strong>. Les blancs jouent toujours en premier.</p><h2>Comment bougent les pièces</h2><ul><li><strong>Roi :</strong> une case dans n'importe quelle direction.</li><li><strong>Dame :</strong> autant de cases qu'elle veut, en ligne droite ou en diagonale.</li><li><strong>Tour :</strong> en ligne droite, vers l'avant, vers l'arrière ou sur les côtés.</li><li><strong>Fou :</strong> en diagonale ; chaque fou reste toujours sur la même couleur.</li><li><strong>Cavalier :</strong> en forme de « L » (deux cases et une sur le côté). C'est la seule pièce qui peut sauter par-dessus les autres.</li><li><strong>Pion :</strong> avance d'une case (deux à son premier coup) et prend en diagonale.</li></ul><h2>Échec et échec et mat</h2><p>Faire <strong>échec</strong>, c'est attaquer le roi adverse, qui doit échapper à l'attaque. S'il ne peut pas, c'est <strong>échec et mat</strong> et la partie est finie. Si le joueur qui doit jouer n'a aucun coup légal mais n'est pas en échec, c'est une <strong>nulle par pat</strong>.</p><h2>Trois coups spéciaux</h2><ul><li><strong>Roque :</strong> le roi se déplace de deux cases vers une tour et la tour saute de l'autre côté du roi. C'est permis seulement si aucun des deux n'a encore bougé, s'il n'y a pas de pièce entre eux et si le roi n'est pas en échec et ne passe pas par une case attaquée.</li><li><strong>Promotion :</strong> quand un pion atteint la dernière rangée, il devient une dame, une tour, un fou ou un cavalier.</li><li><strong>Prise en passant :</strong> si un pion avance de deux cases et arrive à côté d'un pion adverse, celui-ci peut le prendre comme s'il n'avait avancé que d'une case, mais seulement au coup suivant.</li></ul><h2>Conseils pour jouer avec vos enfants</h2><ul><li>Laissez-les réfléchir et ne corrigez pas chaque coup.</li><li>Félicitez les bonnes idées, même quand ils perdent.</li><li>Serrez-vous la main avant et après la partie, comme en tournoi.</li></ul><p>Si vous voulez qu'ils apprennent avec un entraîneur, le premier cours à l'<a href=\"/fr/school\">école d'échecs du club</a> est gratuit. Et si vous voulez apprendre vous-même, nous avons des <a href=\"/fr/classes-escacs-adults-lleida\">cours pour adultes</a>.</p>"
     },
     "que-es-un-tancat-gm-mi": {
-        "title": "🏅 Qu'est-ce qu'un tournoi fermé de GM et MI et pourquoi c'est important",
+        "title": "Qu'est-ce qu'un tournoi fermé de GM et MI et pourquoi c'est important",
         "summary": "Comment fonctionnent les tournois à normes de GM et MI, ce qu'est une norme et ce qu'ils apportent à une ville comme Lleida.",
         "content": "<p>Chaque année à Pâques, le club accueille des <strong>tournois fermés à normes de GM et MI</strong> (la prochaine édition aura lieu du 22 au 26 mars 2027). Si tu n'en as jamais entendu parler et que tu te demandes ce que c'est, voici un petit guide.</p><h2>Qu'est-ce qu'un tournoi fermé ?</h2><p>C'est un tournoi <strong>sur invitation</strong>, qui n'est pas ouvert à tous, où un petit groupe de joueurs s'affrontent tous contre tous (format <em>toutes rondes</em>). Comme le groupe est fermé, les organisateurs peuvent contrôler qui participe, et c'est ce qui permet aux résultats de compter pour un titre.</p><h2>Qu'est-ce qu'une norme ?</h2><p>Pour devenir <strong>Maître International (MI)</strong> ou <strong>Grand Maître (GM)</strong>, la FIDE ne demande pas seulement un Elo élevé : il faut le prouver dans des tournois précis. Chaque bon résultat dans un tournoi qui remplit les conditions s'appelle une <strong>norme</strong>. En gros :</p><ul><li>Il faut une <strong>performance minimale</strong> pendant le tournoi (plus haute pour GM que pour MI).</li><li>Une partie des adversaires doivent être titrés et <strong>venir de fédérations différentes</strong>.</li><li>Le tournoi doit avoir un <strong>nombre minimum de parties</strong> et respecter le règlement de la FIDE.</li><li>Pour obtenir le titre, il faut <strong>trois normes</strong> et atteindre aussi un Elo FIDE minimum.</li></ul><p>Les conditions exactes sont fixées par le règlement de la FIDE et révisées de temps en temps ; c'est pourquoi chaque tournoi doit garantir qu'il les respecte.</p><h2>Pourquoi une norme est-elle si difficile à obtenir ?</h2><p>Parce que les occasions sont rares. Un joueur peut avoir le niveau mais il lui faut un tournoi avec assez d'adversaires titrés venus d'autres pays, et ces tournois sont peu nombreux. Beaucoup de jeunes talents voyagent pendant des mois pour en trouver un. C'est pourquoi chaque tournoi fermé organisé est une porte ouverte.</p><h2>Qu'apporte un tournoi fermé à Lleida ?</h2><ul><li><strong>Des jeunes qui peuvent se faire un nom.</strong> Ils peuvent obtenir une norme sans partir loin.</li><li><strong>Des échecs de haut niveau à la maison.</strong> Voir de près des joueurs titrés est une expérience unique, surtout pour les enfants de l'école.</li><li><strong>De la visibilité pour la ville.</strong> Lleida apparaît sur la carte des échecs et les médias en parlent.</li><li><strong>De l'inspiration.</strong> Nos élèves voient jusqu'où peuvent mener l'effort et la persévérance.</li></ul><h2>Comment le vivrons-nous au club ?</h2><p>Chaque partie est une leçon. Les membres et les familles sont les bienvenus dans la salle pour <strong>suivre le tournoi</strong> et, s'ils le souhaitent, rencontrer les joueurs. Tous les détails, l'horaire et le règlement sont sur la page du <a href=\"/fr/tancats-setmana-santa-2026\">tournoi fermé GM et MI, Pâques 2026</a>.</p><p>Si tu es un joueur titré ou proche d'une norme et que tu veux participer à cette édition ou aux suivantes, laisse tes coordonnées dans le formulaire d'intérêt de cette page. Et si tu veux que tes enfants s'entraînent pour atteindre un jour ce niveau, visite l'<a href=\"/fr/school\">école d'échecs</a> : le premier cours est gratuit.</p>"
     },
     "pilota-dor-dels-escacs-chess-oscar": {
-        "title": "🏆 Le Ballon d'Or des échecs : qu'est-ce que l'Oscar des échecs",
+        "title": "Le Ballon d'Or des échecs : qu'est-ce que l'Oscar des échecs",
         "summary": "L'Oscar des échecs récompensait le meilleur joueur de l'année, élu par des journalistes. Kasparov, Karpov, Fischer et Carlsen l'ont tous gagné.",
         "content": "<p>Le football a le Ballon d'Or. Et les échecs ? Ils ont l'<strong>Oscar des échecs</strong> : le prix international du meilleur joueur de l'année.</p><div style=\"max-width:340px;margin:2rem auto;aspect-ratio:9/16;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,0.12)\"><iframe src=\"https://www.youtube-nocookie.com/embed/fQuvkTOJqNg\" title=\"Le Ballon d'Or des échecs - Club Escacs Pardinyes\" style=\"width:100%;height:100%;border:0\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div><h2>Comment ça fonctionnait</h2><p>Il a été créé en 1967 par le journaliste espagnol Jorge Puig avec l'Association internationale de la presse échiquéenne (AIPE). Le vainqueur était élu par des journalistes d'échecs du monde entier, qui envoyaient chacun leur liste des dix meilleurs joueurs de l'année. Le trophée est une statuette en bronze représentant un homme dans une barque.</p><p>Il a été décerné de 1967 à 1988 puis à nouveau à partir de 1995, organisé par la revue russe <em>64</em> jusqu'en 2014. Un Oscar distinct pour la meilleure joueuse existe depuis 1982.</p><h2>Les grands vainqueurs</h2><ul><li><strong>Garry Kasparov :</strong> 11 Oscars.</li><li><strong>Anatoli Karpov :</strong> 9 Oscars.</li><li><strong>Viswanathan Anand :</strong> 6 Oscars.</li><li><strong>Magnus Carlsen :</strong> 5 d'affilée, de 2009 à 2013.</li><li><strong>Bobby Fischer :</strong> 3 d'affilée, de 1970 à 1972. Le premier vainqueur, en 1967, a été Bent Larsen.</li></ul><p>Chez les femmes, Judit Polgár a dominé avec 6 Oscars, suivie de Maia Tchibourdanidze avec 4.</p><h2>Tu veux jouer comme eux ?</h2><p>Ils ont tous commencé en poussant des pions quand ils étaient petits. Le premier cours à l'<a href=\"/fr/school\">école d'échecs du club</a> est gratuit, et si tu joues déjà, découvre comment <a href=\"/fr/federat\">prendre une licence</a>.</p><p>Tu peux aussi regarder notre vidéo sur la <a href=\"https://www.youtube.com/@ClubEscacsPardinyes\" target=\"_blank\" rel=\"noopener noreferrer\">chaîne YouTube du club</a>.</p>"
     },
     "torneig-festa-major-2026": {
-        "title": "🏆 Tournoi de la fête du quartier 2026 à Lleida : vainqueurs et chronique",
+        "title": "Tournoi de la fête du quartier 2026 à Lleida : vainqueurs et chronique",
         "summary": "Chronique du tournoi de la fête du quartier 2026 au Club Escacs Pardinyes : victoire de Daniel Badia et des prix pour nos joueurs locaux.",
         "content": "<p>Le traditionnel tournoi de la fête du quartier du Club Escacs Pardinyes a été un franc succès, tant pour l'organisation que pour la participation. L'édition de cette année a été une grande fête où les échecs et la bonne ambiance du club ont été les vrais protagonistes.</p><p>Nous sommes particulièrement fiers de la belle performance de nos joueurs locaux, qui ont porté haut le nom du club ! 💛🖤 Bravo à <strong>Àngel Blanch</strong>, meilleur joueur local et meilleur vétéran +50, à notre jeune talent <strong>Eloi Canales</strong>, meilleur local moins de 14 ans, à l'infatigable <strong>Velimir Stankov</strong>, meilleur vétéran +65, et à <strong>Aleix Ramon Argiles</strong>, sacré meilleur moins de 16 ans du tournoi.</p><p>Au classement général, le podium a été très serré et s'est joué au départage à 7 points. La victoire absolue est revenue à Daniel Badia, devant Daniel Sastre et Edgar Niubo.</p><p>Les autres vainqueurs ont été Héctor Garcia, Dídac Gómez, Elias Belmonte et Oliver Bencosme dans les tranches Elo, ainsi qu'Arlet Calabria, meilleure joueuse, et Oliver Bencosme, de nouveau meilleur moins de 10 ans.</p><p>Merci beaucoup à tous les membres, bénévoles, participants et familles qui ont rendu possible, une fois de plus, ce magnifique tournoi à la maison. Vous êtes le meilleur club !</p>"
     },
     "campionat-individual-lleida-2026": {
-        "title": "🏆 Championnat individuel de Lleida 2026 : Pardinyes, deuxième meilleur club",
+        "title": "Championnat individuel de Lleida 2026 : Pardinyes, deuxième meilleur club",
         "summary": "Plus de 100 joueurs pendant 8 semaines au tournoi que nous accueillons à Pardinyes. Le club a aligné 29 joueurs et a terminé deuxième meilleur club.",
         "content": "<p>Pendant 8 semaines intenses, plus de 100 joueurs se sont réunis pour disputer le championnat individuel de la délégation territoriale de Lleida de la Fédération catalane des échecs, organisé par le Club Escacs Pardinyes.</p><p>Notre club était représenté par une délégation spectaculaire de 29 joueurs. Grâce à l'effort et à l'engagement de tous, nous avons été sacrés deuxième meilleur club du tournoi ! 🥈👏</p><p>Nous voulons féliciter tout particulièrement les coéquipiers qui ont gagné des prix dans leur catégorie :</p><p>GROUPE II ♟️ Velimir Stankov : 1re place tranche C et 1re place +65 ♟️ Nadal Cabiscol Català : 1re place +50</p><p>PROMOTION (moins de 14 ans) Un podium entièrement à nos couleurs ! 🥇 Angel Alcazar Lozano : 1re place moins de 14 ans 🥈 Aleix Ramon Argiles Pascual : 2e place moins de 14 ans 🥉 Adrian Freddy Mbengono Ngono : 3e place moins de 14 ans</p><p>Bravo à toute l'équipe pour ces beaux résultats et pour faire grandir le club partie après partie ! 💪🖤💛</p>"
     },
     "vi-torneig-interprovincial-escacs-2026": {
-        "title": "♟️ VIe Tournoi interprovincial d'échecs : co-organisé avec l'INS Seròs",
+        "title": "VIe Tournoi interprovincial d'échecs : co-organisé avec l'INS Seròs",
         "summary": "Nous avons co-organisé avec l'INS Seròs le grand tournoi scolaire des Terres de Lleida, avec plusieurs écoles et un jeune de Pardinyes champion.",
         "content": "<p>Nous sommes très fiers d'avoir co-organisé, avec l'INS Seròs, une nouvelle édition de ce tournoi, devenu un rendez-vous de référence dans la région de Lleida.</p><p>Ce fut une superbe journée de concentration et de stratégie, en partageant l'échiquier avec l'Escola Andorrana, le Col·legi Episcopal, l'Institut Nou d’Alcarràs, l'Institut Els Templers, l'Institut La Serra et l'Institut Joan Solà.</p><p>🏆 Et nous avons une grande nouvelle ! Un de nos jeunes joueurs a remporté la première place du tournoi. Bravo pour ce beau résultat, qui montre que l'avenir des échecs ici est entre de bonnes mains !</p><p>Merci à toutes les écoles participantes et surtout à l'INS Seròs pour son accueil exemplaire. 🤝✨</p>"
     },
@@ -47,7 +47,7 @@ export default {
         "content": "<p>Nous terminons la phase régulière de la Ligue 2026 avec une immense fierté. Cette année, nous avons aligné 5 équipes et mobilisé 32 joueurs chaque dimanche, ce qui fait de nous le club de la ville le plus présent devant les échiquiers. 📈</p><p>Voici les temps forts de notre saison :</p><p>🔹 Équipe première : nous sommes revenus en Segona Catalana après 20 ans ! Même si nous n'avons pas pu nous maintenir, l'expérience nous a donné de l'élan. Nous remonterons très vite, comptez sur nous ! 💪</p><p>🔹 Équipe B : mission accomplie ! Nous restons en Primera Provincial.</p><p>🔹 Équipe C : 🔥 CHAMPIONS de Segona Provincial ! Maintenant, tout pour les barrages de montée.</p><p>🔹 Équipe D : beaucoup de combativité et d'apprentissage à chaque ronde.</p><p>🔹 Équipe E : ✨ CHAMPIONS de Tercera Provincial ! Nous aussi, nous attaquons les barrages avec beaucoup d'enthousiasme.</p><p>❤️ Un merci spécial à nos troupes</p><p>Cette croissance ne serait pas possible sans les personnes qui font vivre le club :</p><p>🙌 Aux nouveaux membres : merci de nous avoir choisis. Nous espérons que votre première expérience avec nous a été magnifique et que vous avez aimé apprendre, en individuel comme en équipe.</p><p>🤝 Aux anciens : merci de continuer à faire confiance au projet année après année. Vous êtes la base et le pilier du club : vous aidez les nouveaux à trouver leur place et vous transmettez les valeurs du club.</p><p>Grâce à vous tous, le club grandit sur le plan sportif et en diversité : femmes, hommes, adultes et joueurs de moins de 12 et 14 ans… chacun apporte sa pierre à chaque journée de championnat et à chaque partie.</p><p>Merci, famille du Club Escacs Pardinyes. Le quartier avance pièce par pièce ! 💜</p>"
     },
     "simultanies-mes-internacional-del-joc-2025": {
-        "title": "♟️ Simultanée d'échecs à l'UdL pour le Mois international du jeu",
+        "title": "Simultanée d'échecs à l'UdL pour le Mois international du jeu",
         "summary": "Le 27 novembre, nous avons organisé des parties simultanées avec le MF Joan Trepat à la bibliothèque CAFIV de l'UdL, dans le cadre du Mois international du jeu.",
         "content": "<p>Le matin du 27 novembre, nous avons de nouveau participé au Mois international du jeu. La simultanée d'échecs a connu une très forte participation ! 🚀</p><p>Merci beaucoup à tous ceux qui sont venus jouer, apprendre et profiter d'un moment plein de stratégie, de concentration et de camaraderie.</p><p>Un merci tout spécial au MF Joan Trepat 🌟</p><p>Nous remercions aussi les bibliothèques de l'UdL et la Chaire Échecs, éducation et développement cognitif de l'UdL d'avoir de nouveau fait appel à nous cette année pour organiser des activités d'échecs à l'Université de Lleida.</p><p>📸 Voici quelques photos de l'événement ! 🏆</p>"
     },
@@ -57,7 +57,7 @@ export default {
         "content": "<p>Hier, nous avons eu l'honneur d'accueillir un beau tournoi jeunes avec 12 équipes. Nous avons adoré voir le talent et l'engagement de nos deux équipes jeunes, qui ont joué avec beaucoup d'enthousiasme.</p><p>Ces moments prouvent que l'effort et la persévérance aident nos jeunes joueurs à progresser. Nous continuerons à cultiver la passion des échecs ! ❤️</p>"
     },
     "sant-jordi-2026-escacs-pardinyes": {
-        "title": "🌹 Sant Jordi 2026 à Pardinyes : échecs, livres et roses",
+        "title": "Sant Jordi 2026 à Pardinyes : échecs, livres et roses",
         "summary": "Nous participons à la Semaine culturelle de Pardinyes pour la Sant Jordi : la culture se lit, se vit et se joue aussi, avec des échecs pour tous.",
         "content": "<p>Nous rejoignons la Semaine culturelle du quartier pour fêter une culture qui se lit, se vit et se joue. Que tu préfères les dragons et les roses ou les tours et les cavaliers, nous t'attendons pour partager la meilleure stratégie.</p>"
     },
@@ -67,7 +67,7 @@ export default {
         "content": "<p>C'est la deuxième année que nous participons, et une fois encore ce fut une journée pleine de tradition, de convivialité et de bonne énergie.</p><p>Le groupe de sardane et le Club d’Escacs Pardinyes étaient de nouveau présents pour partager notre quotidien, faire connaître nos activités et profiter de tout ce que proposait cette fête de la culture populaire. 💛🖤♟️💃</p><p>Merci à toutes les associations et à toutes les personnes qui l'ont rendue possible. À la prochaine ! 🙌✨</p>"
     },
     "torneig-escacs-alcarras-marato-tv3-2025": {
-        "title": "♟️ Ier Tournoi d'échecs Vila d'Alcarràs : 241 € pour La Marató de TV3",
+        "title": "Ier Tournoi d'échecs Vila d'Alcarràs : 241 € pour La Marató de TV3",
         "summary": "Des échecs solidaires à Alcarràs : le tournoi a récolté 241 € pour La Marató de TV3, entièrement reversés, dans la salle Lo Casino pleine.",
         "content": "<p>Merci beaucoup à tous ceux qui sont venus hier au Ier Tournoi d'échecs Vila d'Alcarràs. Grâce à votre participation, nous avons récolté 241 € au total, déjà versés intégralement sur le compte de La Marató de TV3.</p><p>Quel plaisir de voir la salle « Lo Casino » pleine d'échiquiers, de stratégie et, surtout, d'envie d'aider.</p><p>Merci aux joueurs, aux familles et aux partenaires qui l'ont rendu possible !</p><p>📍 Club Escacs Pardinyes & mairie d'Alcarràs</p>"
     },
@@ -142,217 +142,217 @@ export default {
         "content": "<img src=\"/img/galeria/JornadaSantJordi2025/cartell-simultanies.webp\" class=\"img-fluid rounded shadow mb-4\" alt=\"Affiche de la simultanée de Sant Jordi 2025 avec Lola Fernández\" />\n🌟 Un après-midi magique pendant la journée de Sant@ Jordi/na ! 🌟\n\nLe 25 avril 2025, la jeune prodige Lola Fernández, à seulement 9 ans, a osé affronter 8 joueurs à la fois dans une spectaculaire partie simultanée ♟️🔥.\n\nEt les résultats ont été impressionnants : 5 victoires, 1 nulle et seulement 2 défaites ! 👏♟️ Une belle démonstration de talent et de courage !\n\nNous avons aussi installé 8 échiquiers de plus pour des parties libres, dans une ambiance vivante, pleine d'énergie et avec beaucoup de monde ! 🙌🎉\n\nMerci à tous d'avoir participé à cette journée spéciale. L'avenir des échecs brille déjà de sa propre lumière ! 💛"
     },
     "absolut-individual-lleida-2023": {
-        "title": "🏆 Clôture du championnat individuel absolu de Lleida 2023",
+        "title": "Clôture du championnat individuel absolu de Lleida 2023",
         "summary": "Après 8 dimanches de compétition, nous avons remis les trophées du tournoi avec l'Association des habitants de Pardinyes.",
         "content": "<p>Cette année, nous avons eu le plaisir d'accueillir le championnat individuel absolu de Lleida 2023. Les joueurs se sont affrontés pendant 8 dimanches pour désigner le champion. ♟️</p><p>Le jour de la clôture, nous avons eu l'honneur de remettre les trophées avec l'Association des habitants de Pardinyes. Les trophées du Pitxitxi territorial d'échecs de Lleida 2023 ont aussi été remis, avec la belle nouvelle que 3 de nos joueurs ont été récompensés. 🏆</p>"
     },
     "sopar-anual-2023": {
-        "title": "🌟 Dîner annuel du club et nouveau président",
+        "title": "Dîner annuel du club et nouveau président",
         "summary": "Un hommage à Canuto Ibáñez après 14 ans de présidence, et la bienvenue au nouveau président, Ramon Duró.",
         "content": "<p>Nous avons célébré le dîner annuel du Club d'Escacs Pardinyes, avec un moment très spécial consacré à notre président sortant, Canuto Ibáñez, pour le remercier au nom de tout le club de ses 14 années de dévouement. En signe de reconnaissance, nous lui avons remis une plaque commémorative.</p><p>Nous souhaitons la bienvenue à notre nouveau président, Ramon Duró. Que cette transition soit un nouveau coup stratégique vers plus de succès et de plaisir aux échecs ! ♞♖</p>"
     },
     "i-torneig-nadal-2024": {
-        "title": "🎄 Ier Tournoi d'échecs de Noël pour enfants",
+        "title": "Ier Tournoi d'échecs de Noël pour enfants",
         "summary": "Plus de 50 jeunes, dont beaucoup jouaient leur première compétition, à notre premier tournoi de Noël, avec le soutien de l'Association des habitants de Pardinyes.",
         "content": "<p>Nous avons commencé l'année avec notre premier tournoi d'échecs de Noël pour enfants. Avec plus de 50 jeunes enthousiastes, dont beaucoup jouaient leur première compétition, ce fut un début d'année mémorable. 🎉</p><p>Un merci tout particulier à l'Association des habitants de Pardinyes (Orvepard) pour son soutien essentiel, qui a offert à ces jeunes joueurs une expérience de compétition unique.</p><p>Le journal Segre en a aussi parlé en page 26. Merci de reconnaître l'effort et la passion de nos jeunes joueurs ! 📰</p>"
     },
     "copa-catalana-2024": {
-        "title": "🏆 Les équipes A et B à la Coupe de Catalogne 2024",
+        "title": "Les équipes A et B à la Coupe de Catalogne 2024",
         "summary": "Les équipes A et B de Pardinyes à la Coupe de Catalogne 2024 : l'A termine 4e de sa catégorie et la B se bat jusqu'à la 8e place.",
         "content": "<p>Très fiers de nos équipes A et B à la Coupe de Catalogne ! L'équipe A a obtenu une brillante 4e place dans sa catégorie, tandis que l'équipe B s'est battue avec courage pour terminer 8e.</p><p>Chaque partie a été une démonstration de talent, d'effort et d'esprit d'équipe. Des expériences comme celle-ci nous rendent plus forts en tant que club et en tant que communauté. 👏</p>"
     },
     "campionat-edats-lleida-2024": {
-        "title": "🌟 Succès pour nos jeunes au championnat par âge 2024",
+        "title": "Succès pour nos jeunes au championnat par âge 2024",
         "summary": "Deux champions, moins de 18 et moins de 14 ans, et une troisième place moins de 18 ans en individuel : de beaux résultats pour les jeunes de Pardinyes au championnat par âge de Lleida 2024.",
         "content": "<p>Succès pour nos jeunes au championnat par âge ! Bravo à nos champions, l'un en moins de 18 ans et l'autre en moins de 14 ans, pour leurs belles victoires.</p><p>En plus, l'un de nos plus jeunes joueurs a terminé troisième du championnat individuel par âge moins de 18 ans. 🥉 L'avenir des échecs à Pardinyes brille grâce à vous !</p>"
     },
     "lliga-catalana-2024": {
-        "title": "♞ Bilan de la Ligue catalane 2024",
+        "title": "Bilan de la Ligue catalane 2024",
         "summary": "Retour sur la saison 2024 des équipes A et B de Pardinyes en Ligue catalane d'échecs : victoires, nulles et beaucoup d'apprentissage.",
         "content": "<p>Retour sur la saison de nos deux équipes en Ligue catalane d'échecs 2024 :</p><p><strong>Équipe A</strong> : victoire contre Balàfia (1,5 - 8,5), victoire contre Mollerussa (8 - 2), courte défaite contre Lleida B (6 - 4), nulle palpitante contre Baix Segre (5 - 5) et victoire à Ponts (3,5 - 6,5). 🏆</p><p><strong>Équipe B</strong> : victoire contre La Seu (5,5 - 2,5), nulle contre Andorra C (4 - 4), défaites contre Bellpuig (2 - 6), Juneda (0 - 8) et Balaguer B (1,5 - 6,5), large victoire dans le derby contre Lleida C (6,5 - 1,5), victoire contre Flanc de Dama (5½ - 2½) et défaite à la dernière ronde à Ivars (6 - 2).</p><p>Au-delà des résultats, nous saluons l'effort, la passion et l'engagement de chaque joueur tout au long de la compétition. 💪♟️</p>"
     },
     "visita-xavi-palau-2024": {
-        "title": "🤝 Xavi Palau visite le club",
+        "title": "Xavi Palau visite le club",
         "summary": "Nous avons reçu la visite de Xavi Palau, du PP de Lleida, qui s'est intéressé aux échecs et au club.",
         "content": "<p>Nous avons eu l'honneur d'accueillir Xavi Palau, du PP de Lleida, dans notre club. Sa curiosité et son intérêt pour les échecs confirment la valeur de ce jeu dans notre communauté. Merci d'être venu partager ce moment avec nous ! 🤝♟️</p>"
     },
     "queens-superbow-2024": {
-        "title": "👑 Deuxième place au tournoi par paires Queen's SuperBow",
+        "title": "Deuxième place au tournoi par paires Queen's SuperBow",
         "summary": "Deux de nos joueurs ont terminé deuxièmes de la première édition du tournoi par paires du club Flanc de Dama.",
         "content": "<p>Le samedi 16 mars, plusieurs de nos membres ont participé à la première édition du tournoi par paires Queen's SuperBow organisé par Flanc de Dama.</p><p>Deux de nos joueurs ont obtenu une magnifique deuxième place ! Bravo pour ce beau résultat. 🏆</p>"
     },
     "sant-jordi-2024": {
-        "title": "🌹 Sant Jordi 2024 : échecs, livres et roses",
+        "title": "Sant Jordi 2024 : échecs, livres et roses",
         "summary": "Un après-midi d'échecs dans la rue à Pardinyes pour fêter la Sant Jordi avec la bibliothèque du quartier et le plan éducatif de quartier.",
         "content": "<p>Nous avons fêté la Sant Jordi avec des échecs et des livres à Pardinyes ! Un après-midi plein de coups, grâce à la bibliothèque de Pardinyes, au plan éducatif de quartier de Lleida et à Carlota. 🌹📚</p><p>La passion du jeu et de la lecture nous rassemble et fait grandir notre quartier. 🏰♟️</p>"
     },
     "festa-major-mollerussa-equips-2024": {
-        "title": "♟️ Championnat par équipes de la fête de Mollerussa 2024",
+        "title": "Championnat par équipes de la fête de Mollerussa 2024",
         "summary": "Le 19 mai, nous avons participé au 43e championnat par équipes de la fête de Mollerussa 2024, une journée de stratégie et de bonne compagnie.",
         "content": "<p>Le dimanche 19 mai, nous avons participé au 43e championnat par équipes de la fête de Mollerussa. Une journée pleine d'émotion, de stratégie et de bonne compagnie. Nous continuons à gagner en expérience et à apprendre ! ♟️💪</p>"
     },
     "visita-xavi-estrada-2024": {
-        "title": "🤝 Le conseiller municipal Xavi Estrada visite le club",
+        "title": "Le conseiller municipal Xavi Estrada visite le club",
         "summary": "Le conseiller municipal d'ERC à la mairie de Lleida a découvert les besoins du club et a joué quelques parties avec nous.",
         "content": "<p>Le lundi 20 mai, nous avons eu l'honneur d'accueillir Xavi Estrada, conseiller municipal d'ERC à la mairie de Lleida. Pendant la visite, nous lui avons présenté nos besoins en tant que club et nous avons joué quelques parties d'échecs ensemble. ♟️</p><p>Nous sommes heureux de voir des élus locaux s'intéresser à notre club et à ses activités. Nous continuons à travailler pour promouvoir les échecs à Lleida ! 💪</p>"
     },
     "tornejos-primavera-2024": {
-        "title": "♟️ Un printemps de tournois : Peñíscola, Mémorial Enric Farré et blitz territorial",
+        "title": "Un printemps de tournois : Peñíscola, Mémorial Enric Farré et blitz territorial",
         "summary": "Nos joueurs ont participé à l'IRT moins de 1800 à Peñíscola, au IIIe Mémorial Enric Farré et au championnat territorial de blitz.",
         "content": "<p>Quelques mois de compétition bien remplis pour nos joueurs :</p><p>🏨 Notre joueur José Antonio a participé à l'IRT moins de 1800 au Gran Hotel Peñíscola, une très belle expérience.</p><p>👏 Trois joueurs du club ont participé au IIIe Mémorial Enric Farré.</p><p>⚡ Quatre joueurs ont disputé le championnat individuel de blitz de la territoriale de Lleida.</p><p>Chaque tournoi est une occasion de grandir et d'apprendre ! 🌟</p>"
     },
     "i-torneig-festa-major-pardinyes-2024": {
-        "title": "🎉 Ier Tournoi de blitz de la fête de Pardinyes : près de 100 joueurs !",
+        "title": "Ier Tournoi de blitz de la fête de Pardinyes : près de 100 joueurs !",
         "summary": "Le 3 août, nous avons organisé le premier tournoi d'échecs de la fête du quartier de Pardinyes, et ce fut un franc succès.",
         "content": "<p>Le 3 août, nous avons organisé le tournoi d'échecs de la fête du quartier de Pardinyes et ce fut un franc succès, avec près de 100 joueurs ! 🏆</p><p>Merci à tous les participants qui en ont fait une journée inoubliable. 🙌 Nous remercions la mairie de Lleida, Esports Lleida et Lleida Jove pour leur soutien constant.</p><p>Nous sommes déterminés à continuer d'organiser des tournois pour faire de Lleida une référence des échecs !</p>"
     },
     "estiu-tornejos-2024": {
-        "title": "☀️ Un été de tournois : Golmés, El Vendrell, Vallfogona et plus",
+        "title": "Un été de tournois : Golmés, El Vendrell, Vallfogona et plus",
         "summary": "Deuxième au blitz des piscines de Golmés, deuxième d'une tranche Elo à la fête de Golmés et beaucoup d'autres tournois.",
         "content": "<p>Le club n'a pas arrêté de jouer cet été :</p><p>🏆 Au tournoi de blitz des piscines de Golmés 2024, l'un de nos joueurs a terminé deuxième.</p><p>♟️ Le 13 juillet, nous avons participé au IVe Open international Vila del Vendrell.</p><p>🔥 Le 21 juillet, nous avons joué le 17e championnat de parties rapides de Vallfogona.</p><p>🥈 Le 4 août, au VIe tournoi de la fête de Golmés, l'un de nos joueurs a terminé deuxième de sa tranche Elo.</p><p>🌍 Et le 25 août, nous avons joué 4 tournois le même jour : deux de blitz, un de parties actives et un en cadence classique, à Balàfia, Alcalá de Henares et Sants (Barcelone).</p>"
     },
     "estades-estiu-cf-pardinyes-2024": {
-        "title": "⚽♟️ Les échecs aux stages d'été du CF Pardinyes",
+        "title": "Les échecs aux stages d'été du CF Pardinyes",
         "summary": "Pardinyes a collaboré avec le CF Pardinyes lors de ses stages d'été en juillet pour faire découvrir les échecs à plus d'enfants.",
         "content": "<p>En juillet, le club a collaboré avec le CF Pardinyes lors de ses stages d'été, pour faire découvrir les échecs à plus d'enfants. ♟️👧🧒</p><p>Nous avons adoré voir les plus petits découvrir la magie du jeu. Merci pour cette occasion ! 🙌</p>"
     },
     "exits-setembre-2024": {
-        "title": "🏆 Un mois de septembre de victoires : Bellpuig, Alcoletge et Vallfogona",
+        "title": "Un mois de septembre de victoires : Bellpuig, Alcoletge et Vallfogona",
         "summary": "Première place au Mémorial Josep M. Roselló à Bellpuig, champions à Alcoletge et premier d'une tranche Elo à l'Open de Vallfogona.",
         "content": "<p>Un mois de septembre plein de succès pour le club :</p><p>🥇 Le 8 septembre, l'un de nos joueurs a remporté le Mémorial Josep M. Roselló - parties rapides de la fête de Bellpuig 2024.</p><p>🏆 Au tournoi de la fête d'Alcoletge, un joueur du club a pris la première place du général et un autre a été premier de sa catégorie d'âge.</p><p>♟️ Au 30e Open international d'échecs actifs de Vallfogona 2024, l'un de nos joueurs a terminé premier de sa tranche Elo.</p><p>Nous continuons à accumuler les victoires ! 💪</p>"
     },
     "festa-major-lleida-2024": {
-        "title": "🎉 Tournoi d'échecs de la fête de Lleida 2024",
+        "title": "Tournoi d'échecs de la fête de Lleida 2024",
         "summary": "Plus de 60 participants au tournoi d'échecs organisé par Pardinyes pendant la fête de Lleida 2024.",
         "content": "<p>Pendant la fête de Lleida, le Club d'Escacs Pardinyes a organisé un tournoi spectaculaire où plus de 60 joueurs ont montré leur talent et leur passion pour le jeu ! 🥳♟️</p><p>Merci à tous les joueurs, aux familles et aux amis qui en ont fait une journée inoubliable. Ce succès nous motive à continuer d'organiser des activités pour promouvoir les échecs dans notre ville. 💖</p>"
     },
     "tamborinada-2024": {
-        "title": "🎉 Les échecs à la Tamborinada de Lleida",
+        "title": "Les échecs à la Tamborinada de Lleida",
         "summary": "Petits et grands ont joué aux échecs à la Tamborinada de Lleida, sur la Plaça Blas Infante, lors d'une journée de culture et de vie de quartier.",
         "content": "<p>Nous avons eu le plaisir de participer à la Tamborinada de Lleida, sur la Plaça Blas Infante, une journée pleine d'activités, de culture et de vie de quartier. 🌟</p><p>Petits et grands ont aimé jouer aux échecs et découvrir un monde plein de stratégie et de plaisir. Merci à tous les participants, aux organisateurs et aux associations qui l'ont rendue possible ! 👏</p>"
     },
     "jornada-biblioteca-cafiv-2024": {
-        "title": "♟️ Journée d'échecs à la bibliothèque CAFIV",
+        "title": "Journée d'échecs à la bibliothèque CAFIV",
         "summary": "Le 26 novembre, nous avons organisé une journée d'échecs à la bibliothèque CAFIV de l'UdL, dans le cadre du Mois international du jeu, pour tous les niveaux.",
         "content": "<p>Le mardi 26 novembre, nous avons profité d'une journée pleine de stratégie et de plaisir à la bibliothèque CAFIV, dans le cadre du Mois international du jeu. 🙌</p><p>Merci à tous les participants, des plus jeunes aux experts, venus jouer, apprendre et partager leur passion pour les échecs. 🧠💡</p>"
     },
     "individual-lleida-2024": {
-        "title": "🏆 Grand succès au championnat individuel de Lleida 2024",
+        "title": "Grand succès au championnat individuel de Lleida 2024",
         "summary": "Des trophées dans les trois groupes du championnat individuel de Lleida 2024 et la reconnaissance comme deuxième meilleur club du tournoi.",
         "content": "<p>Notre club avait des joueurs dans les trois groupes du championnat individuel de Lleida 2024, et les résultats n'auraient pas pu être meilleurs. Nous avons gagné des trophées dans chacun d'eux :</p><p>🏆 Groupe A : 1re place, tranche A<br>🏅 Groupe B : 2e place au général<br>🏅 Groupe B : meilleur vétéran +50<br>🥉 Groupe promotion : 3e place moins de 8 ans</p><p>En plus, nous avons été reconnus <strong>2e meilleur club du tournoi</strong> ! 🥈 Nous continuons à travailler pour garder le club au sommet. 💪</p>"
     },
     "llampec-equips-lleida-2024": {
-        "title": "🥈 Deuxièmes au championnat de Lleida de blitz par équipes 2024",
+        "title": "Deuxièmes au championnat de Lleida de blitz par équipes 2024",
         "summary": "Le Club Escacs Pardinyes termine à une magnifique deuxième place au championnat de Lleida d'échecs blitz par équipes 2024.",
         "content": "<p>Le Club Escacs Pardinyes a obtenu une magnifique deuxième place au championnat de Lleida d'échecs blitz par équipes 2024 ! 🥈♟️</p><p>Nous continuons à grandir en tant que club et à porter haut les couleurs de Pardinyes ! 💪</p>"
     },
     "ii-torneig-nadal-2025": {
-        "title": "🎄 IIe Tournoi d'échecs de Noël pour enfants : plus de 60 enfants",
+        "title": "IIe Tournoi d'échecs de Noël pour enfants : plus de 60 enfants",
         "summary": "Plus de 60 enfants de toute la Catalogne ont participé au IIe Tournoi d'échecs de Noël pour enfants de Pardinyes, au début de 2025.",
         "content": "<p>Nous avons commencé 2025 en beauté ! Le club a atteint ses premiers objectifs de l'année avec la 2e édition du tournoi d'échecs pour enfants. 👏</p><p>Plus de 60 enfants de toute la Catalogne sont venus jouer et profiter d'une journée passionnante dans le quartier de Pardinyes, qui devient un lieu de rencontre du sport et de la culture à Lleida. 💛</p><p>Nous voulons faire de Lleida une référence des échecs, et des événements comme celui-ci nous en rapprochent ! 🚀</p>"
     },
     "copa-catalana-2025": {
-        "title": "🚩 Début de saison à la Coupe de Catalogne 2025",
+        "title": "Début de saison à la Coupe de Catalogne 2025",
         "summary": "Le Club Escacs Pardinyes lance la saison 2025 à la phase de Lleida de la Coupe de Catalogne, une journée pleine d'émotion et de beaux coups.",
         "content": "<p>Le Club Escacs Pardinyes a commencé la nouvelle saison en participant à la Coupe de Catalogne – phase de Lleida 2025. 🏆♟️</p><p>Ce fut une journée pleine d'émotion, de coups brillants et de passion pour les échecs. Nous sommes une équipe !</p>"
     },
     "foto-club-2025": {
-        "title": "📸 Photo du club 2025 : nous sommes déjà plus de 30 joueurs !",
+        "title": "Photo du club 2025 : nous sommes déjà plus de 30 joueurs !",
         "summary": "Photo d'équipe 2025 du Club Escacs Pardinyes : nous sommes déjà plus de 30 joueurs et nous continuons à grandir.",
         "content": "<p>Nous commençons cette année plus forts que jamais ! Nous sommes déjà plus de 30 joueurs et nous continuons à grandir en tant que communauté. 💛🖤</p><p>Merci à tous les joueurs, aux familles et à ceux qui nous soutiennent et rendent ce projet possible. Sans vous, le Club Escacs Pardinyes ne serait pas ce qu'il est aujourd'hui !</p>"
     },
     "escacs-al-carrer-2025": {
-        "title": "♟️ Les échecs dans la rue : un succès malgré la météo",
+        "title": "Les échecs dans la rue : un succès malgré la météo",
         "summary": "Beaucoup de monde sur la Plaça Josep Pinyol, avec la visite de représentants de cinq partis politiques.",
         "content": "<p>Nous avons emmené les échecs sur la Plaça Josep Pinyol et, même si la météo ne nous a pas aidés, il y a eu beaucoup de monde ! De nombreux joueurs sont venus, et nous avons aussi reçu la visite de représentants de cinq partis politiques différents, preuve de l'intérêt pour la promotion des échecs dans la ville.</p><p>Avec l'arrivée du beau temps, nous voulons en faire une activité régulière. ♟️☀️</p>"
     },
     "campionat-edats-lleida-2025": {
-        "title": "🥉 Podium moins de 8 ans au championnat par âge de Lleida 2025",
+        "title": "Podium moins de 8 ans au championnat par âge de Lleida 2025",
         "summary": "Un jeune talent de Pardinyes prend la 3e place en catégorie moins de 8 ans au championnat par âge de Lleida 2025.",
         "content": "<p>Le championnat par âge de Lleida 2025 est terminé. Notre club était présent, et l'un de nos jeunes talents a réussi un bel exploit : la 3e place en catégorie moins de 8 ans ! 🥉♟️</p><p>En route vers de nouvelles compétitions et de nouveaux défis ! 🔥</p>"
     },
     "campions-preferent-2025": {
-        "title": "🏆 Champions de Préférente et montée en Segona Catalana !",
+        "title": "Champions de Préférente et montée en Segona Catalana !",
         "summary": "Pardinyes est sacré champion de Préférente après une belle remontée et monte en Segona Catalana, un exploit relayé par le journal Segre.",
         "content": "<p>Le Club Escacs Pardinyes est entré dans l'histoire ! 💪 Après une saison pleine d'émotion et d'efforts, nous avons été sacrés champions de Préférente et avons obtenu la montée après une belle remontée.</p><p>Malgré un début marqué par une courte défaite contre Almenar (4½ - 5½), l'équipe a montré du caractère et de la détermination, enchaînant victoire après victoire jusqu'à assurer la première place avec un succès 4 - 6 contre le Club d'Escacs Lleida lors de la dernière journée.</p><p>Cette réussite reflète aussi la forte croissance du club : de plus en plus de jeunes ont rejoint le projet, et certains ont déjà gagné leurs premiers trophées. 🏅</p><p>Le journal Segre a aussi parlé de notre montée en Segona Catalana. 📰</p><p>Merci à tous nos joueurs, membres et supporters, ainsi qu'à Orvepard, à la mairie de Lleida et au Conseil provincial de Lleida pour leur soutien à notre projet. Cette victoire appartient à tous ! 🔥</p>"
     },
     "circuit-enrocat-2024-25": {
-        "title": "♟️ Nos jeunes au Circuit EnroCA'T 2024/25",
+        "title": "Nos jeunes au Circuit EnroCA'T 2024/25",
         "summary": "Les jeunes de Pardinyes au Circuit EnroCA'T 2024/25 : des trophées à Sidamon et au Palau d'Anglesola et huit joueurs en compétition à Fondarella.",
         "content": "<p>Nos jeunes joueurs ont été très actifs dans le Circuit EnroCA'T 2024/25 :</p><p>🏆 <strong>Sidamon</strong> : l'un de nos joueurs a gagné un trophée en catégorie moins de 8 ans.</p><p>🥇 <strong>El Palau d'Anglesola</strong> : plusieurs joueurs du club ont participé, avec une mention spéciale pour Manases, premier de sa catégorie.</p><p>💪 <strong>Fondarella</strong> : le samedi 3 mai, huit jeunes du club ont participé à une belle journée de compétition et d'apprentissage.</p><p>Bravo à tous pour leur engagement et leur niveau de jeu ! 💛🖤</p>"
     },
     "torneig-primavera-flix-2025": {
-        "title": "🌸 Ier Tournoi de printemps à Flix",
+        "title": "Ier Tournoi de printemps à Flix",
         "summary": "Pardinyes a joué le Ier Tournoi de printemps à Flix, à l'espace jeunes « Lo Refugi », avec des parties intenses et une super ambiance.",
         "content": "<p>Nous avons passé un super après-midi d'échecs à Flix, en participant au Ier Tournoi de printemps à l'espace jeunes « Lo Refugi », avec des parties intenses et une très bonne ambiance.</p><p>Merci au club d'échecs de Flix et au service jeunesse de Flix pour l'invitation. Une expérience enrichissante pour nos jeunes joueurs, qui continuent à grandir sur l'échiquier et en dehors.</p>"
     },
     "cap-de-setmana-escacs-abril-2025": {
-        "title": "🏰 Un week-end d'échecs bien rempli : Montoliu, Castellterçol et Huesca",
+        "title": "Un week-end d'échecs bien rempli : Montoliu, Castellterçol et Huesca",
         "summary": "Trois tournois en un week-end à Montoliu de Lleida, Castellterçol et Huesca, avec Ian deuxième meilleur moins de 12 ans à Castellterçol.",
         "content": "<p>Ce week-end, le Club Escacs Pardinyes a participé à plusieurs tournois :</p><p>🔹 Le samedi, 10 joueurs ont participé à la VIe Rencontre d'échecs intercommunale du Segrià à Montoliu de Lleida.</p><p>🔹 Le dimanche, nous sommes allés à Castellterçol pour le Torneig al Castell, où Ian a réalisé un beau 5/8 et a terminé deuxième meilleur moins de 12 ans ! 🥈</p><p>🔹 Le dimanche aussi, deux joueurs sont allés à Huesca pour disputer le Ve tournoi d'échecs de la Fondation Ramón Rey Ardid.</p><p>Un week-end plein d'expériences, d'apprentissage et de passion pour notre sport ! 💛♟️</p>"
     },
     "memorial-igor-florez-2025": {
-        "title": "🌟 Meilleur moins de 14 ans au Mémorial Igor H. Florez",
+        "title": "Meilleur moins de 14 ans au Mémorial Igor H. Florez",
         "summary": "Nos jeunes ont brillé au 25e tournoi scolaire Mémorial Igor H. Florez, et trois joueurs ont participé à l'Open Joviat à Manresa.",
         "content": "<p>Le samedi 17 mai, plusieurs de nos jeunes talents ont participé au 25e tournoi d'échecs scolaire Mémorial Igor H. Florez. Ce fut une journée pleine d'apprentissage et de compétition, avec une mention spéciale pour notre jeune joueur, <strong>meilleur moins de 14 ans du tournoi</strong> ! 🏆</p><p>Par ailleurs, le 1er mai, trois joueurs du club ont participé au VIe Open international d'échecs actifs de la Fundació Joviat, à l'Escola Joviat de Manresa. Une belle expérience dans un cadre de haut niveau ! 👏</p>"
     },
     "torneig-collegi-episcopal-2025": {
-        "title": "♟️ Tournoi et simultanée avec le MF Joan Trepat au Col·legi Episcopal",
+        "title": "Tournoi et simultanée avec le MF Joan Trepat au Col·legi Episcopal",
         "summary": "Le 7 juin, nous avons co-organisé un tournoi pour enfants au Col·legi Episcopal et accueilli le Maître FIDE Joan Trepat.",
         "content": "<p>Le samedi 7 juin a été une journée pleine de stratégie et d'émotion au Col·legi Episcopal ! Nous avons organisé le tournoi d'échecs co-organisé par le Col·legi Episcopal et le Club Escacs Pardinyes, où l'ingéniosité et la concentration ont été à l'honneur. Bravo à tous les enfants pour leur engagement !</p><p>Le même jour, nous avons accueilli le Maître FIDE Joan Trepat ✨. Élèves et familles ont profité d'une partie simultanée, une occasion unique d'apprendre et de tester leurs compétences. Merci beaucoup d'être venu !</p>"
     },
     "tornejos-estiu-2025": {
-        "title": "☀️ Un été de tournois 2025 : Farré, Mollerussa, Vila-seca, El Vendrell et Barcelone",
+        "title": "Un été de tournois 2025 : Farré, Mollerussa, Vila-seca, El Vendrell et Barcelone",
         "summary": "Premier d'une tranche Elo au IVe Mémorial Enric Farré, deuxième place à la finale de la Ligue scolaire en ligne et un prix de tranche à El Vendrell.",
         "content": "<p>Le début de l'été a été plein de compétition :</p><p>🏆 <strong>IVe Mémorial Enric Farré</strong> : 6 joueurs nous ont représentés et l'un d'eux a terminé premier de sa tranche Elo.</p><p>🥈 <strong>Barcelone</strong> : deux de nos jeunes talents de l'Escola Alba ont participé à la finale de la Ligue scolaire d'échecs en ligne 2025, et l'un d'eux a terminé deuxième au général.</p><p>♟️ <strong>Ve Open international Ciutat de Mollerussa</strong> : 3 joueurs ont représenté le club dans un cadre international.</p><p>😄 <strong>Bon Company d'Escacs de Vila-seca</strong> : nous avons présenté deux équipes et, malgré la chaleur, c'est la super ambiance qui a marqué la journée. Bravo au CE Vila-seca pour ses 50 ans !</p><p>🏅 <strong>Ve Open international Vila del Vendrell - Mémorial Josep M. Pellicer</strong> : le 13 juillet, l'un de nos joueurs a gagné un prix de tranche bien mérité.</p>"
     },
     "residencia-balafia-2025": {
-        "title": "🤩 Mini-tournoi à la résidence Balafia II",
+        "title": "Mini-tournoi à la résidence Balafia II",
         "summary": "Un après-midi d'échecs intergénérationnel avec les résidents de la maison de retraite Balafia II.",
         "content": "<p>Quel bel après-midi nous avons passé le mardi 22 juillet à la résidence Balafia II ! Nous avons organisé un mini-tournoi où des personnes de tous âges se sont réunies pour jouer et partager un moment merveilleux avec les résidents.</p><p>Quel plaisir de voir que le plaisir de jouer n'a pas d'âge et que de si beaux liens se créent ! 🤩</p>"
     },
     "ian-novell-estiu-2025": {
-        "title": "🥈🥉 Double podium pour Ian Novell cet été",
+        "title": "Double podium pour Ian Novell cet été",
         "summary": "Deuxième au Ier Tournoi pour enfants de Montblanc et troisième moins de 10 ans au 35e Tournoi international de San Lorenzo.",
         "content": "<p>Bravo à notre jeune talent Ian Novell, 9 ans !</p><p>🥈 Il a terminé deuxième du Ier Tournoi pour enfants du stage d'été Escacs Montblanc 2025.</p><p>🥉 Et au 35e Tournoi international de San Lorenzo 2025, il est monté sur le podium avec une 3e place bien méritée en catégorie moins de 10 ans, dans une compétition où tous nos joueurs ont montré un très bon niveau.</p><p>Son engagement et son talent sont un exemple pour nous tous. Quelle fierté de le voir grandir ! 💪</p>"
     },
     "simultanies-joan-trepat-2025": {
-        "title": "🏆 Simultanée avec le MF Joan Trepat au club",
+        "title": "Simultanée avec le MF Joan Trepat au club",
         "summary": "Parties simultanées au club avec le Maître FIDE Joan Trepat Herranz, avec des joueurs de tous âges.",
         "content": "<p>Notre simultanée a été un succès ! 🏆 Des joueurs de tous âges ont aimé affronter le Maître FIDE Joan Trepat Herranz au Club Escacs Pardinyes.</p><p>Nous espérons vous revoir lors de nos prochaines activités ! 🗓️</p>"
     },
     "cloenda-curs-2025-26": {
-        "title": "♟️ Fin de la saison 2025/26 avec un tournoi par paires",
+        "title": "Fin de la saison 2025/26 avec un tournoi par paires",
         "summary": "Plus de 40 joueurs, membres et amis ont dit au revoir à la saison en partageant des échiquiers et une super ambiance.",
         "content": "<p>Le samedi 20 juin, nous avons terminé la saison d'échecs 2025/26 de la meilleure façon. Plus de 40 joueurs, membres et amis du club se sont réunis pour dire au revoir à la saison, en partageant échiquiers, rires et beaucoup de passion pour les échecs. 🤝🔥</p><p>Pour finir en beauté, nous avons organisé un tournoi par paires amusant où la bonne ambiance comptait plus que tout. 🏆🎉</p><p>Merci à tous ceux qui ont fait partie de cette saison, des débutants aux vétérans. Place au repos avant la saison prochaine ! 🚀</p>"
     },
     "obert-mollerussa-2026": {
-        "title": "♟️ Belle participation au VIe Open international Ciutat de Mollerussa",
+        "title": "Belle participation au VIe Open international Ciutat de Mollerussa",
         "summary": "Cinq joueurs de Pardinyes ont participé au VIe Open international de Mollerussa, un tournoi de très haut niveau.",
         "content": "<p>5 de nos joueurs ont tout donné au VIe Open international d'échecs Ciutat de Mollerussa, un tournoi de très haut niveau. Ce fut un week-end de grande concentration, de stratégie et, surtout, de plaisir avec des échecs de premier plan. 🧠🔥</p><p>Très fiers de votre participation et de la façon dont vous avez représenté le club ! 🏆👏</p>"
     },
     "llampec-lleida-cloenda-lliga-2026": {
-        "title": "🏆 Succès au championnat de blitz de Lleida et à la clôture de la Ligue",
+        "title": "Succès au championnat de blitz de Lleida et à la clôture de la Ligue",
         "summary": "Deuxièmes par équipes, une deuxième place en individuel et 4 prix de la Ligue catalane pour clore une saison historique.",
         "content": "<p>Bellpuig a accueilli le championnat de blitz de Lleida, qui clôt officiellement la saison territoriale, et notre club est rentré avec de beaux succès !</p><p><strong>📈 Une année de croissance historique</strong><br>L'an dernier, nous avions inscrit seulement 2 équipes en compétition ; cette année, nous en avons inscrit 5 ! Nous sommes plus nombreux que jamais, plus unis, et le club est plus vivant que jamais.</p><p><strong>⚡ Championnat de blitz</strong><br>Ferran Gutiérrez a réalisé un incroyable 8/9, à égalité avec le vainqueur, et a pris la deuxième place au général. Grâce à la performance collective, Pardinyes a terminé deuxième meilleure équipe du tournoi.</p><p><strong>🍽️ Repas du club et prix de la Ligue</strong><br>🥇 Champions de 2e Catégorie<br>🥇 Champions de 3e Catégorie<br>🏅 Meilleur 4e échiquier en 3e Catégorie<br>🏅 5e meilleur joueur en 2e Catégorie</p><p>Bravo à tous nos joueurs, membres et supporters. Ce n'est que le début. Allez Pardinyes ! ♟️🔥</p>"
     },
     "torneig-solidari-soleras-2026": {
-        "title": "🐉 Tournoi solidaire et simultanée à El Soleràs",
+        "title": "Tournoi solidaire et simultanée à El Soleràs",
         "summary": "Plus de 65 personnes au tournoi d'échecs solidaire Drac Artcai 2026 et 20 joueurs courageux à la simultanée.",
         "content": "<p>Nous sommes très heureux d'avoir co-organisé le <strong>tournoi d'échecs solidaire Drac Artcai 2026</strong> ! Une journée incroyable avec plus de 65 personnes réparties en deux groupes : un pour les joueurs licenciés et un pour les non-licenciés. 🤝</p><p>Nous avons aussi profité d'une superbe <strong>partie simultanée</strong> à El Soleràs, où jusqu'à 20 joueurs et amateurs ont tenté de battre l'un de nos joueurs. 🔥</p><p>Un grand merci à tous les participants, accompagnateurs et partenaires qui ont rendu possibles ces belles journées d'échecs et de solidarité. Ensemble, on va plus loin ! 🖤</p>"
     },
     "inici-individual-lleida-2026": {
-        "title": "🏠 Le championnat individuel de Lleida 2026 commence dans notre club",
+        "title": "Le championnat individuel de Lleida 2026 commence dans notre club",
         "summary": "Pour la 3e fois en 4 ans, le club accueille le tournoi, avec 3 joueurs dans le groupe A, 19 dans le groupe B et beaucoup d'autres dans le groupe promotion.",
         "content": "<p>Le championnat individuel a commencé ! 🔥 Et le Club Escacs Pardinyes le fête d'une façon très spéciale : nous sommes de nouveau le lieu d'accueil. C'est la 3e fois en 4 ans que nous avons le plaisir d'accueillir ce grand tournoi dans notre club ! 🙌</p><p>Pendant 8 dimanches, vous nous trouverez en train de jouer et de tout donner à la maison. Cette année, nous sommes très bien représentés : ♟️ 3 joueurs dans le groupe A, ♟️ 19 joueurs dans le groupe B et 🏆 beaucoup d'autres en catégorie promotion.</p><p>Pour nous, l'Individuel n'est pas qu'un tournoi : c'est le moment de se rasseoir devant l'échiquier, de jouer, d'apprendre, de partager et, surtout, de profiter des échecs ! ❤️♟️ Bonne chance à tous nos joueurs !</p>"
     },
     "masterclass-tactica-filemon-cruz-2026": {
-        "title": "👑 En route pour Lloret de Mar en champions, après une masterclass de haut niveau",
+        "title": "En route pour Lloret de Mar en champions, après une masterclass de haut niveau",
         "summary": "Qualifiées à la première place en moins de 10 ans et moins de 18/20 ans, nos équipes se sont préparées avec le MI Filemón Cruz et le MF Jonathan Cruz.",
         "content": "<p>Pour ce long week-end d'octobre, nous partons jouer à Lloret de Mar, et nous le faisons en beauté ! Grâce à nos beaux résultats, le Club Escacs Pardinyes s'est qualifié <strong>à la première place en catégories moins de 10 ans et moins de 18/20 ans</strong>. 🥇♟️</p><p>Pour préparer ce défi, le samedi 3 octobre, nous avons organisé au club une masterclass de tactique avec deux entraîneurs de grande qualité : le Maître International <strong>Filemón Cruz</strong>, quatre fois olympien avec le Pérou, et le Maître FIDE <strong>Jonathan Cruz</strong>, champion de Catalogne de parties rapides. 🇵🇪</p><p>Après cet entraînement de haut niveau, nos jeunes sont plus que prêts à montrer leur talent. Bonne chance à tous nos joueurs qui partent à Lloret ! 💪👑</p>"
     },
     "campionat-catalunya-equips-edats-2026": {
-        "title": "♟️ Championnat de Catalogne par équipes et par âge 2026",
+        "title": "Championnat de Catalogne par équipes et par âge 2026",
         "summary": "Une délégation de 10 joueurs a défendu les couleurs du club en catégories moins de 10, moins de 16 et moins de 20 ans.",
         "content": "<p>Quel long week-end d'octobre intense et plein d'apprentissage ! 🤯 Le Club d'Escacs Pardinyes a participé au championnat de Catalogne par équipes et par âge, et nous ne pourrions pas être plus fiers de nos joueurs. 🙌</p><p>Une délégation de 10 vraies stars a tout donné (neurones compris 🧠) pour défendre les couleurs du club dans trois catégories très exigeantes : 👦👧 moins de 10 ans, ⚡ moins de 16 ans et 🔥 moins de 20 ans.</p><p>Au-delà des résultats, nous retiendrons l'effort, la concentration, l'esprit d'équipe et toute l'expérience vécue. L'avenir des échecs à Pardinyes est entre de très bonnes mains ! 💪</p>"
     }

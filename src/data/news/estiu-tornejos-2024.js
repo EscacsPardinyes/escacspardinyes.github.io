@@ -1,9 +1,9 @@
 export default {
     "id": "estiu-tornejos-2024",
     "title": {
-        "ca": "☀️ Un estiu de tornejos: Golmés, el Vendrell, Vallfogona i més",
-        "es": "☀️ Un verano de torneos: Golmés, El Vendrell, Vallfogona y más",
-        "en": "☀️ A summer of tournaments: Golmés, El Vendrell, Vallfogona and more"
+        "ca": "Un estiu de tornejos: Golmés, el Vendrell, Vallfogona i més",
+        "es": "Un verano de torneos: Golmés, El Vendrell, Vallfogona y más",
+        "en": "A summer of tournaments: Golmés, El Vendrell, Vallfogona and more"
     },
     "date": "2024-08-25",
     "category": "torneig",

@@ -1,9 +1,9 @@
 export default {
     "id": "llampec-equips-lleida-2024",
     "title": {
-        "ca": "🥈 Segons al Campionat Llampec per Equips de Lleida 2024",
-        "es": "🥈 Segundos en el Campeonato Relámpago por Equipos de Lleida 2024",
-        "en": "🥈 Runners-up at the 2024 Lleida Team Blitz Championship"
+        "ca": "Segons al Campionat Llampec per Equips de Lleida 2024",
+        "es": "Segundos en el Campeonato Relámpago por Equipos de Lleida 2024",
+        "en": "Runners-up at the 2024 Lleida Team Blitz Championship"
     },
     "date": "2024-12-31",
     "category": "torneig",

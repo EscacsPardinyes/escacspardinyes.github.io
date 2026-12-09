@@ -1,9 +1,9 @@
 export default {
     "id": "obert-mollerussa-2026",
     "title": {
-        "ca": "♟️ Gran paper al VI Obert Internacional Ciutat de Mollerussa",
-        "es": "♟️ Gran papel en el VI Abierto Internacional Ciutat de Mollerussa",
-        "en": "♟️ Strong showing at the 6th Ciutat de Mollerussa International Open"
+        "ca": "Gran paper al VI Obert Internacional Ciutat de Mollerussa",
+        "es": "Gran papel en el VI Abierto Internacional Ciutat de Mollerussa",
+        "en": "Strong showing at the 6th Ciutat de Mollerussa International Open"
     },
     "date": "2026-07-01",
     "category": "torneig",

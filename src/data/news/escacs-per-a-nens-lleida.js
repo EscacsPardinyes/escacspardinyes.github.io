@@ -2,9 +2,9 @@ export default {
     "id": "escacs-per-a-nens-lleida",
     "oldIds": ["beneficis-escacs-nens"],
     "title": {
-        "ca": "♟️ Escacs per a nens a Lleida: beneficis i per on començar",
-        "es": "♟️ Ajedrez para niños en Lleida: beneficios y cómo empezar",
-        "en": "♟️ Chess for children in Lleida: benefits and how to start"
+        "ca": "Escacs per a nens a Lleida: beneficis i per on començar",
+        "es": "Ajedrez para niños en Lleida: beneficios y cómo empezar",
+        "en": "Chess for children in Lleida: benefits and how to start"
     },
     "date": "2026-10-06",
     "category": 'guia',

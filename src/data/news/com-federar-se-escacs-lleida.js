@@ -1,9 +1,9 @@
 export default {
     "id": "com-federar-se-escacs-lleida",
     "title": {
-        "ca": "📋 Com federar-se a escacs a Lleida: passos, preus i avantatges",
-        "es": "📋 Cómo federarse en ajedrez en Lleida: pasos, precios y ventajas",
-        "en": "📋 How to get a chess licence in Lleida: steps, prices and benefits"
+        "ca": "Com federar-se a escacs a Lleida: passos, preus i avantatges",
+        "es": "Cómo federarse en ajedrez en Lleida: pasos, precios y ventajas",
+        "en": "How to get a chess licence in Lleida: steps, prices and benefits"
     },
     "date": "2026-09-29",
     "category": 'guia',

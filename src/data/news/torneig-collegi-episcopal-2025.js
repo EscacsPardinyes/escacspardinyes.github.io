@@ -1,9 +1,9 @@
 export default {
     "id": "torneig-collegi-episcopal-2025",
     "title": {
-        "ca": "♟️ Torneig i simultànies amb el MF Joan Trepat al Col·legi Episcopal",
-        "es": "♟️ Torneo y simultáneas con el MF Joan Trepat en el Col·legi Episcopal",
-        "en": "♟️ Tournament and simultaneous exhibition with FM Joan Trepat at Col·legi Episcopal"
+        "ca": "Torneig i simultànies amb el MF Joan Trepat al Col·legi Episcopal",
+        "es": "Torneo y simultáneas con el MF Joan Trepat en el Col·legi Episcopal",
+        "en": "Tournament and simultaneous exhibition with FM Joan Trepat at Col·legi Episcopal"
     },
     "date": "2025-06-13",
     "category": "torneig",

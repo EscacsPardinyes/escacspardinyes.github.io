@@ -1,9 +1,9 @@
 export default {
     "id": "sopar-anual-2023",
     "title": {
-        "ca": "🌟 Sopar anual del club i relleu a la presidència",
-        "es": "🌟 Cena anual del club y relevo en la presidencia",
-        "en": "🌟 Annual club dinner and a new president"
+        "ca": "Sopar anual del club i relleu a la presidència",
+        "es": "Cena anual del club y relevo en la presidencia",
+        "en": "Annual club dinner and a new president"
     },
     "date": "2023-12-22",
     "category": "altres",

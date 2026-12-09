@@ -1,9 +1,9 @@
 export default {
     "id": "simultanies-joan-trepat-2025",
     "title": {
-        "ca": "🏆 Simultànies amb el MF Joan Trepat al club",
-        "es": "🏆 Simultáneas con el MF Joan Trepat en el club",
-        "en": "🏆 Simultaneous exhibition with FM Joan Trepat at the club"
+        "ca": "Simultànies amb el MF Joan Trepat al club",
+        "es": "Simultáneas con el MF Joan Trepat en el club",
+        "en": "Simultaneous exhibition with FM Joan Trepat at the club"
     },
     "date": "2025-08-04",
     "category": "simultanies",

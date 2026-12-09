@@ -1,9 +1,9 @@
 export default {
     "id": "festa-major-lleida-2024",
     "title": {
-        "ca": "🎉 Torneig d'escacs de la Festa Major de Lleida 2024",
-        "es": "🎉 Torneo de ajedrez de la Fiesta Mayor de Lleida 2024",
-        "en": "🎉 2024 Lleida Festa Major chess tournament"
+        "ca": "Torneig d'escacs de la Festa Major de Lleida 2024",
+        "es": "Torneo de ajedrez de la Fiesta Mayor de Lleida 2024",
+        "en": "2024 Lleida Festa Major chess tournament"
     },
     "date": "2024-09-29",
     "category": "torneig",

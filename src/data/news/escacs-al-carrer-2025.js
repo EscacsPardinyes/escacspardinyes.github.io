@@ -1,9 +1,9 @@
 export default {
     "id": "escacs-al-carrer-2025",
     "title": {
-        "ca": "♟️ Escacs al carrer: un èxit malgrat el temps",
-        "es": "♟️ Ajedrez en la calle: un éxito a pesar del tiempo",
-        "en": "♟️ Street chess: a success despite the weather"
+        "ca": "Escacs al carrer: un èxit malgrat el temps",
+        "es": "Ajedrez en la calle: un éxito a pesar del tiempo",
+        "en": "Street chess: a success despite the weather"
     },
     "date": "2025-02-16",
     "category": "altres",

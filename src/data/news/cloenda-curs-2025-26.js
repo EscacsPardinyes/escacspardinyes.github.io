@@ -1,9 +1,9 @@
 export default {
     "id": "cloenda-curs-2025-26",
     "title": {
-        "ca": "♟️ Cloenda del curs 2025/26 amb torneig per parelles",
-        "es": "♟️ Clausura del curso 2025/26 con torneo por parejas",
-        "en": "♟️ End of the 2025/26 season with a pairs tournament"
+        "ca": "Cloenda del curs 2025/26 amb torneig per parelles",
+        "es": "Clausura del curso 2025/26 con torneo por parejas",
+        "en": "End of the 2025/26 season with a pairs tournament"
     },
     "date": "2026-07-01",
     "category": "altres",

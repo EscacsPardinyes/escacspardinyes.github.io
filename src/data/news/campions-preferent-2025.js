@@ -1,9 +1,9 @@
 export default {
     "id": "campions-preferent-2025",
     "title": {
-        "ca": "🏆 Campions de Preferent i ascens a Segona Catalana!",
-        "es": "🏆 ¡Campeones de Preferente y ascenso a Segunda Catalana!",
-        "en": "🏆 Preferent champions and promotion to Segona Catalana!"
+        "ca": "Campions de Preferent i ascens a Segona Catalana!",
+        "es": "¡Campeones de Preferente y ascenso a Segunda Catalana!",
+        "en": "Preferent champions and promotion to Segona Catalana!"
     },
     "date": "2025-03-03",
     "category": "torneig",

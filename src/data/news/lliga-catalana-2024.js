@@ -1,9 +1,9 @@
 export default {
     "id": "lliga-catalana-2024",
     "title": {
-        "ca": "♞ Resum de la Lliga Catalana 2024",
-        "es": "♞ Resumen de la Liga Catalana 2024",
-        "en": "♞ 2024 Catalan League round-up"
+        "ca": "Resum de la Lliga Catalana 2024",
+        "es": "Resumen de la Liga Catalana 2024",
+        "en": "2024 Catalan League round-up"
     },
     "date": "2024-03-19",
     "category": "torneig",

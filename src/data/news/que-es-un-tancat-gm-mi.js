@@ -1,9 +1,9 @@
 export default {
     "id": "que-es-un-tancat-gm-mi",
     "title": {
-        "ca": "🏅 Què és un torneig tancat de GM i MI i per què és tan important",
-        "es": "🏅 Qué es un torneo cerrado de GM y MI y por qué es tan importante",
-        "en": "🏅 What is a GM and IM closed tournament and why it matters"
+        "ca": "Què és un torneig tancat de GM i MI i per què és tan important",
+        "es": "Qué es un torneo cerrado de GM y MI y por qué es tan importante",
+        "en": "What is a GM and IM closed tournament and why it matters"
     },
     "date": "2026-03-10",
     "category": 'guia',

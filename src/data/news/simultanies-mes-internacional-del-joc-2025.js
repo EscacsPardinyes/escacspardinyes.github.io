@@ -2,9 +2,9 @@ export default {
     "id": "simultanies-mes-internacional-del-joc-2025",
     "oldIds": ["mes-internacional-del-joc-2026"],
     "title": {
-        "ca": "♟️ Simultànies d'escacs al Mes Internacional del Joc a la UdL",
-        "es": "♟️ Simultáneas de ajedrez en el Mes Internacional del Juego en la UdL",
-        "en": "♟️ Simultaneous chess at the UdL for International Games Month"
+        "ca": "Simultànies d'escacs al Mes Internacional del Joc a la UdL",
+        "es": "Simultáneas de ajedrez en el Mes Internacional del Juego en la UdL",
+        "en": "Simultaneous chess at the UdL for International Games Month"
     },
     "date": "2025-11-27",
     "category": 'altres',

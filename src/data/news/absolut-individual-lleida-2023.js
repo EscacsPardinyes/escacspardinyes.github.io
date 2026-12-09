@@ -1,9 +1,9 @@
 export default {
     "id": "absolut-individual-lleida-2023",
     "title": {
-        "ca": "🏆 Cloenda de l'Absolut Individual de Lleida 2023",
-        "es": "🏆 Clausura del Absoluto Individual de Lleida 2023",
-        "en": "🏆 Closing ceremony of the 2023 Lleida Individual Championship"
+        "ca": "Cloenda de l'Absolut Individual de Lleida 2023",
+        "es": "Clausura del Absoluto Individual de Lleida 2023",
+        "en": "Closing ceremony of the 2023 Lleida Individual Championship"
     },
     "date": "2023-12-03",
     "category": "torneig",

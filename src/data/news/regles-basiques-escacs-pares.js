@@ -1,9 +1,9 @@
 export default {
     "id": "regles-basiques-escacs-pares",
     "title": {
-        "ca": "📖 Regles bàsiques dels escacs per a pares i mares",
-        "es": "📖 Reglas básicas del ajedrez para padres y madres",
-        "en": "📖 Basic chess rules for parents"
+        "ca": "Regles bàsiques dels escacs per a pares i mares",
+        "es": "Reglas básicas del ajedrez para padres y madres",
+        "en": "Basic chess rules for parents"
     },
     "date": "2026-09-22",
     "category": 'guia',

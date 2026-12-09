@@ -1,9 +1,9 @@
 export default {
     "id": "tamborinada-2024",
     "title": {
-        "ca": "🎉 Escacs a la Tamborinada de Lleida",
-        "es": "🎉 Ajedrez en la Tamborinada de Lleida",
-        "en": "🎉 Chess at the Lleida Tamborinada"
+        "ca": "Escacs a la Tamborinada de Lleida",
+        "es": "Ajedrez en la Tamborinada de Lleida",
+        "en": "Chess at the Lleida Tamborinada"
     },
     "date": "2024-11-25",
     "category": "altres",

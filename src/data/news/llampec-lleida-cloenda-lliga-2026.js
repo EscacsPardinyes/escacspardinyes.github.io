@@ -1,9 +1,9 @@
 export default {
     "id": "llampec-lleida-cloenda-lliga-2026",
     "title": {
-        "ca": "🏆 Èxit al Campionat Llampec de Lleida i a la cloenda de la Lliga",
-        "es": "🏆 Éxito en el Campeonato Relámpago de Lleida y en la clausura de la Liga",
-        "en": "🏆 Success at the Lleida Blitz Championship and the League closing ceremony"
+        "ca": "Èxit al Campionat Llampec de Lleida i a la cloenda de la Lliga",
+        "es": "Éxito en el Campeonato Relámpago de Lleida y en la clausura de la Liga",
+        "en": "Success at the Lleida Blitz Championship and the League closing ceremony"
     },
     "date": "2026-07-08",
     "category": "torneig",

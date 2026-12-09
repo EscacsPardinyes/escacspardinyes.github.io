@@ -1,9 +1,9 @@
 export default {
     "id": "pilota-dor-dels-escacs-chess-oscar",
     "title": {
-        "ca": "🏆 La Pilota d'Or dels escacs: què és el Chess Oscar",
-        "es": "🏆 El Balón de Oro del ajedrez: qué es el Chess Oscar",
-        "en": "🏆 The Golden Ball of chess: what is the Chess Oscar"
+        "ca": "La Pilota d'Or dels escacs: què és el Chess Oscar",
+        "es": "El Balón de Oro del ajedrez: qué es el Chess Oscar",
+        "en": "The Golden Ball of chess: what is the Chess Oscar"
     },
     "date": "2026-10-27",
     "category": 'altres',

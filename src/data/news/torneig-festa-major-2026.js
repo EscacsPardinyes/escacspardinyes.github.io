@@ -1,9 +1,9 @@
 export default {
     "id": "torneig-festa-major-2026",
     "title": {
-        "ca": "🏆 Torneig de Festa Major 2026 a Lleida: guanyadors i crònica",
-        "es": "🏆 Torneo de Fiesta Mayor 2026 en Lleida: ganadores y crónica",
-        "en": "🏆 2026 Festa Major Tournament in Lleida: winners and report"
+        "ca": "Torneig de Festa Major 2026 a Lleida: guanyadors i crònica",
+        "es": "Torneo de Fiesta Mayor 2026 en Lleida: ganadores y crónica",
+        "en": "2026 Festa Major Tournament in Lleida: winners and report"
     },
     "date": "2026-08-02",
     "category": 'torneig',

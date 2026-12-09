@@ -1,9 +1,9 @@
 export default {
     "id": "circuit-enrocat-2024-25",
     "title": {
-        "ca": "♟️ Els nostres joves al Circuit EnroCA'T 2024/25",
-        "es": "♟️ Nuestros jóvenes en el Circuito EnroCA'T 2024/25",
-        "en": "♟️ Our young players at the 2024/25 EnroCA'T Circuit"
+        "ca": "Els nostres joves al Circuit EnroCA'T 2024/25",
+        "es": "Nuestros jóvenes en el Circuito EnroCA'T 2024/25",
+        "en": "Our young players at the 2024/25 EnroCA'T Circuit"
     },
     "date": "2025-05-04",
     "category": "torneig",

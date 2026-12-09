@@ -1,9 +1,9 @@
 export default {
     "id": "i-torneig-festa-major-pardinyes-2024",
     "title": {
-        "ca": "🎉 I Torneig Llampec de la Festa Major de Pardinyes: gairebé 100 participants!",
-        "es": "🎉 I Torneo Relámpago de la Fiesta Mayor de Pardinyes: ¡casi 100 participantes!",
-        "en": "🎉 1st Pardinyes Festa Major Blitz Tournament: almost 100 players!"
+        "ca": "I Torneig Llampec de la Festa Major de Pardinyes: gairebé 100 participants!",
+        "es": "I Torneo Relámpago de la Fiesta Mayor de Pardinyes: ¡casi 100 participantes!",
+        "en": "1st Pardinyes Festa Major Blitz Tournament: almost 100 players!"
     },
     "date": "2024-08-04",
     "category": "torneig",

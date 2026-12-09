@@ -1,9 +1,9 @@
 export default {
     "id": "i-torneig-nadal-2024",
     "title": {
-        "ca": "🎄 I Torneig d'Escacs de Nadal per a infants",
-        "es": "🎄 I Torneo de Ajedrez de Navidad para niños",
-        "en": "🎄 1st Christmas Chess Tournament for children"
+        "ca": "I Torneig d'Escacs de Nadal per a infants",
+        "es": "I Torneo de Ajedrez de Navidad para niños",
+        "en": "1st Christmas Chess Tournament for children"
     },
     "date": "2024-01-04",
     "category": "torneig",

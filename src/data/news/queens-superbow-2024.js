@@ -1,9 +1,9 @@
 export default {
     "id": "queens-superbow-2024",
     "title": {
-        "ca": "👑 Segon lloc al torneig per parelles Queen's SuperBow",
-        "es": "👑 Segundo puesto en el torneo por parejas Queen's SuperBow",
-        "en": "👑 Second place at the Queen's SuperBow pairs tournament"
+        "ca": "Segon lloc al torneig per parelles Queen's SuperBow",
+        "es": "Segundo puesto en el torneo por parejas Queen's SuperBow",
+        "en": "Second place at the Queen's SuperBow pairs tournament"
     },
     "date": "2024-03-19",
     "category": "torneig",

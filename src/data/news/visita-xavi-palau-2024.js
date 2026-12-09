@@ -1,9 +1,9 @@
 export default {
     "id": "visita-xavi-palau-2024",
     "title": {
-        "ca": "🤝 Visita de Xavi Palau al club",
-        "es": "🤝 Visita de Xavi Palau al club",
-        "en": "🤝 Xavi Palau visits the club"
+        "ca": "Visita de Xavi Palau al club",
+        "es": "Visita de Xavi Palau al club",
+        "en": "Xavi Palau visits the club"
     },
     "date": "2024-02-12",
     "category": "altres",

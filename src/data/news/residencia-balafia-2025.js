@@ -1,9 +1,9 @@
 export default {
     "id": "residencia-balafia-2025",
     "title": {
-        "ca": "🤩 Mini torneig a la Residència Balafia II",
-        "es": "🤩 Mini torneo en la Residencia Balafia II",
-        "en": "🤩 Mini tournament at the Balafia II care home"
+        "ca": "Mini torneig a la Residència Balafia II",
+        "es": "Mini torneo en la Residencia Balafia II",
+        "en": "Mini tournament at the Balafia II care home"
     },
     "date": "2025-07-24",
     "category": "altres",

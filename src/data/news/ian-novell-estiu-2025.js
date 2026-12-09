@@ -1,9 +1,9 @@
 export default {
     "id": "ian-novell-estiu-2025",
     "title": {
-        "ca": "🥈🥉 Doble podi de l'Ian Novell aquest estiu",
-        "es": "🥈🥉 Doble podio de Ian Novell este verano",
-        "en": "🥈🥉 A double podium for Ian Novell this summer"
+        "ca": "Doble podi de l'Ian Novell aquest estiu",
+        "es": "Doble podio de Ian Novell este verano",
+        "en": "A double podium for Ian Novell this summer"
     },
     "date": "2025-08-05",
     "category": "torneig",
