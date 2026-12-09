@@ -2,6 +2,7 @@ import { Link } from '../components/LocalizedLink';
 import { useLanguage } from '../context/LanguageContext';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import WhatsAppCta from '../components/WhatsAppCta';
 import { masterclassConfig } from '../data/masterclassConfig';
 
 export default function MasterclassList() {
@@ -63,6 +64,9 @@ export default function MasterclassList() {
                         <p className="text-muted">{t('masterclass.no_events')}</p>
                     </div>
                 )}
+            </div>
+            <div className="container text-center my-5">
+                <WhatsAppCta messageKey="wa.msg_masterclass" />
             </div>
         </>
     );

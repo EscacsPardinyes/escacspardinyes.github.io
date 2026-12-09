@@ -5,6 +5,7 @@ import SchoolForm from '../components/SchoolForm';
 import PageHeader from '../components/PageHeader';
 import Accordion from '../components/Accordion';
 import SEO from '../components/SEO';
+import WhatsAppCta from '../components/WhatsAppCta';
 import ScheduleTable from '../components/ScheduleTable';
 
 export default function School() {
@@ -125,6 +126,9 @@ export default function School() {
                         </div>
                     </div>
                 </div>
+            </div>
+            <div className="container text-center my-5">
+                <WhatsAppCta messageKey="wa.msg_school" />
             </div>
         </>
     );

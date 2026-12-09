@@ -2,6 +2,7 @@ import { Link } from '../components/LocalizedLink';
 import { useLanguage } from '../context/LanguageContext';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import WhatsAppCta from '../components/WhatsAppCta';
 
 const LOGO = '/img/galeria/logos/logo.webp';
 
@@ -59,6 +60,9 @@ export default function TornejosList() {
                         </div>
                     ))}
                 </div>
+            </div>
+            <div className="container text-center my-5">
+                <WhatsAppCta messageKey="wa.msg_tournaments" />
             </div>
         </>
     );

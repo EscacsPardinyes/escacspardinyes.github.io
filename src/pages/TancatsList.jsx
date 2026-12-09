@@ -4,6 +4,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { FORM_LANGUAGE_NAMES } from '../utils/i18nRouting';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import WhatsAppCta from '../components/WhatsAppCta';
 import SignupSoon from '../components/SignupSoon';
 import CircuitCard from '../components/CircuitCard';
 import { useCircuitTournament } from '../components/useCircuitTournament';
@@ -181,6 +182,9 @@ export default function TancatsList() {
                         </div>
                     </div>
                 </div>
+            </div>
+            <div className="container text-center my-5">
+                <WhatsAppCta messageKey="wa.msg_tancats" />
             </div>
         </>
     );

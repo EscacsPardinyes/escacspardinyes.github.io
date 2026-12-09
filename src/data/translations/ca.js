@@ -995,5 +995,19 @@ export default {
     "trial.more": "Més informació de les classes",
     "trial.whatsapp_text": "No vols esperar la trucada? Escriu-nos i ho concretem ara mateix.",
     "trial.whatsapp_btn": "Escriu-nos pel WhatsApp",
-    "trial.whatsapp_msg": "Hola! Acabo d'omplir el formulari de la web per fer la primera classe de prova gratuïta."
+    "trial.whatsapp_msg": "Hola! Acabo d'omplir el formulari de la web per fer la primera classe de prova gratuïta.",
+    "wa.btn": "Escriu-nos per WhatsApp",
+    "wa.label": "Escriu-nos",
+    "wa.msg_default": "Hola! Vinc de la web del Club Escacs Pardinyes i voldria demanar informació.",
+    "wa.msg_school": "Hola! He vist la pàgina de l'escola d'escacs del web i voldria informació sobre les classes (edats, horaris i preus).",
+    "wa.msg_adults": "Hola! He vist la pàgina de classes d'escacs per a adults i voldria fer la classe de prova gratuïta.",
+    "wa.msg_where": "Hola! Voldria saber on puc jugar a escacs a Lleida i com fer-me del club.",
+    "wa.msg_extra": "Hola! Soc d'una escola o AMPA i voldria informació sobre les extraescolars d'escacs.",
+    "wa.msg_federat": "Hola! Voldria informació per federar-me amb el Club Escacs Pardinyes.",
+    "wa.msg_sponsor": "Hola! Voldria informació sobre com patrocinar el Club Escacs Pardinyes.",
+    "wa.msg_masterclass": "Hola! Voldria informació sobre les masterclasses del club.",
+    "wa.msg_simul": "Hola! Voldria informació sobre les simultànies del club.",
+    "wa.msg_tancats": "Hola! Voldria informació sobre els Tancats d'escacs.",
+    "wa.msg_circuit": "Hola! Voldria informació sobre el Circuit de tornejos 2027.",
+    "wa.msg_tournaments": "Hola! Voldria informació sobre els tornejos del club."
 };

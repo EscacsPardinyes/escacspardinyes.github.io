@@ -1,3 +1,4 @@
+import { whatsappUrl } from '../utils/whatsapp';
 import { useLanguage } from '../context/LanguageContext';
 import ContactForm from '../components/ContactForm';
 import PageHeader from '../components/PageHeader';
@@ -59,7 +60,7 @@ export default function Contact() {
                                 <i className="fab fa-whatsapp fa-2x text-primary"></i>
                             </div>
                             <h4 className="font-weight-bold mb-3">{t('contact.phone_title')}</h4>
-                            <p className="mb-0"><a href="https://wa.me/34641915266" target="_blank" rel="noopener noreferrer" className="text-dark font-weight-bold">+34 641 91 52 66</a></p>
+                            <p className="mb-0"><a href={whatsappUrl(t('wa.msg_default'))} target="_blank" rel="noopener noreferrer" className="text-dark font-weight-bold">+34 641 91 52 66</a></p>
                             <p className="small text-muted mt-2">{t('contactpage.whatsapp')}</p>
                         </div>
                     </div>

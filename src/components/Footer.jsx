@@ -1,3 +1,4 @@
+import { whatsappUrl } from '../utils/whatsapp';
 import { Link } from './LocalizedLink';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -12,7 +13,7 @@ export default function Footer() {
                         <h4 className="text-primary mb-4 text-uppercase" style={{ letterSpacing: '2px' }}>{t('footer.contact')}</h4>
                         <p className="mb-3 d-flex align-items-center"><i className="fa fa-map-marker-alt mr-3 text-primary"></i>{t('contact.address_val')}</p>
                         <p className="mb-3 d-flex align-items-center">
-                            <a href="https://wa.me/34641915266" target="_blank" rel="noopener noreferrer" className="text-white d-flex align-items-center">
+                            <a href={whatsappUrl(t('wa.msg_default'))} target="_blank" rel="noopener noreferrer" className="text-white d-flex align-items-center">
                                 <i className="fab fa-whatsapp mr-3 text-primary" style={{ fontSize: '1.2rem' }}></i>
                                 +34 641 91 52 66
                             </a>

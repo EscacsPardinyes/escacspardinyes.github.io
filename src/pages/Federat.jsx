@@ -3,6 +3,7 @@ import { useLanguage } from '../context/LanguageContext';
 import Accordion from '../components/Accordion';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import WhatsAppCta from '../components/WhatsAppCta';
 
 const STEPS = [
     { icon: 'flaticon-form', key: 'step1' },
@@ -83,6 +84,9 @@ export default function Federat() {
                 <Accordion id="federatFaq" items={faqItems} />
             </div>
             {/* FAQ End */}
+            <div className="container text-center my-5">
+                <WhatsAppCta messageKey="wa.msg_federat" />
+            </div>
         </>
     );
 }

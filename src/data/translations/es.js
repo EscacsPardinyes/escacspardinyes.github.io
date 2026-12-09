@@ -1005,5 +1005,19 @@ export default {
     "trial.more": "Más información de las clases",
     "trial.whatsapp_text": "¿No quieres esperar la llamada? Escríbenos y lo concretamos ahora mismo.",
     "trial.whatsapp_btn": "Escríbenos por WhatsApp",
-    "trial.whatsapp_msg": "¡Hola! Acabo de rellenar el formulario de la web para hacer la primera clase de prueba gratuita."
+    "trial.whatsapp_msg": "¡Hola! Acabo de rellenar el formulario de la web para hacer la primera clase de prueba gratuita.",
+    "wa.btn": "Escríbenos por WhatsApp",
+    "wa.label": "Escríbenos",
+    "wa.msg_default": "¡Hola! Vengo de la web del Club Escacs Pardinyes y querría pedir información.",
+    "wa.msg_school": "¡Hola! He visto la página de la escuela de ajedrez de la web y querría información sobre las clases (edades, horarios y precios).",
+    "wa.msg_adults": "¡Hola! He visto la página de clases de ajedrez para adultos y querría hacer la clase de prueba gratuita.",
+    "wa.msg_where": "¡Hola! Querría saber dónde puedo jugar al ajedrez en Lleida y cómo hacerme del club.",
+    "wa.msg_extra": "¡Hola! Soy de un colegio o AMPA y querría información sobre las extraescolares de ajedrez.",
+    "wa.msg_federat": "¡Hola! Querría información para federarme con el Club Escacs Pardinyes.",
+    "wa.msg_sponsor": "¡Hola! Querría información sobre cómo patrocinar el Club Escacs Pardinyes.",
+    "wa.msg_masterclass": "¡Hola! Querría información sobre las masterclasses del club.",
+    "wa.msg_simul": "¡Hola! Querría información sobre las simultáneas del club.",
+    "wa.msg_tancats": "¡Hola! Querría información sobre los Cerrados de ajedrez.",
+    "wa.msg_circuit": "¡Hola! Querría información sobre el Circuito de torneos 2027.",
+    "wa.msg_tournaments": "¡Hola! Querría información sobre los torneos del club."
 };

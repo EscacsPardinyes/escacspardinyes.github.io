@@ -3,6 +3,7 @@ import { useLanguage } from '../context/LanguageContext';
 import Accordion from '../components/Accordion';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import WhatsAppCta from '../components/WhatsAppCta';
 
 // Landing page for "classes d'escacs per a adults a Lleida" searches.
 // Times and prices must match ScheduleTable.jsx and the school.* translations.
@@ -83,9 +84,7 @@ export default function AdultClasses() {
 
                 <div className="text-center mb-5">
                     <Link to="/school" className="btn btn-primary btn-lg px-5 mr-sm-3 mb-3">{t('adults.btn_enroll')}</Link>
-                    <a href="https://wa.me/34641915266" target="_blank" rel="noopener noreferrer" className="btn btn-outline-primary btn-lg px-5 mb-3">
-                        <i className="fab fa-whatsapp mr-2" aria-hidden="true"></i>{t('adults.btn_whatsapp')}
-                    </a>
+                    <WhatsAppCta messageKey="wa.msg_adults" className="btn btn-outline-primary btn-lg px-5 mb-3" />
                     <p className="mt-2">
                         <Link to="/on-jugar-escacs-lleida">{t('adults.link_where')}</Link>
                     </p>

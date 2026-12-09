@@ -995,5 +995,19 @@ export default {
     "trial.more": "More about the classes",
     "trial.whatsapp_text": "Don't want to wait for the call? Message us and we'll set it up right now.",
     "trial.whatsapp_btn": "Message us on WhatsApp",
-    "trial.whatsapp_msg": "Hi! I've just filled in the form on the website for the free first trial class."
+    "trial.whatsapp_msg": "Hi! I've just filled in the form on the website for the free first trial class.",
+    "wa.btn": "Message us on WhatsApp",
+    "wa.label": "Message us",
+    "wa.msg_default": "Hi! I'm coming from the Club Escacs Pardinyes website and I'd like some information.",
+    "wa.msg_school": "Hi! I've seen the chess school page on your website and I'd like information about the classes (ages, schedules and prices).",
+    "wa.msg_adults": "Hi! I've seen the adult chess classes page and I'd like to take the free trial class.",
+    "wa.msg_where": "Hi! I'd like to know where I can play chess in Lleida and how to join the club.",
+    "wa.msg_extra": "Hi! I'm from a school or parents' association and I'd like information about the chess after-school classes.",
+    "wa.msg_federat": "Hi! I'd like information about getting a federation licence with Club Escacs Pardinyes.",
+    "wa.msg_sponsor": "Hi! I'd like information about sponsoring Club Escacs Pardinyes.",
+    "wa.msg_masterclass": "Hi! I'd like information about the club's masterclasses.",
+    "wa.msg_simul": "Hi! I'd like information about the club's simultaneous exhibitions.",
+    "wa.msg_tancats": "Hi! I'd like information about the Tancats chess tournaments.",
+    "wa.msg_circuit": "Hi! I'd like information about the 2027 Tournament Circuit.",
+    "wa.msg_tournaments": "Hi! I'd like information about the club's tournaments."
 };

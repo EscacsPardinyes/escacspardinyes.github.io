@@ -1,5 +1,6 @@
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import WhatsAppCta from '../components/WhatsAppCta';
 import SignupSoon from '../components/SignupSoon';
 import CircuitCard from '../components/CircuitCard';
 import { useCircuitTournament } from '../components/useCircuitTournament';
@@ -43,6 +44,9 @@ export default function CircuitInfo() {
                 <ol className="circuit-list">
                     {tournaments.map((tr) => <CircuitCard key={tr.id} tournament={tr} />)}
                 </ol>
+            </div>
+            <div className="container text-center my-5">
+                <WhatsAppCta messageKey="wa.msg_circuit" />
             </div>
         </>
     );

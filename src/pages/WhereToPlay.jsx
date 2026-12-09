@@ -3,6 +3,7 @@ import { useLanguage } from '../context/LanguageContext';
 import Accordion from '../components/Accordion';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import WhatsAppCta from '../components/WhatsAppCta';
 
 // Evergreen guide for "on jugar a escacs a Lleida" / "dónde jugar al ajedrez en Lleida".
 // Each section links to the club page that covers it in depth.
@@ -48,9 +49,7 @@ export default function WhereToPlay() {
                     <h2 className="h4 font-weight-bold mb-3">{t('where.cta_title')}</h2>
                     <p dangerouslySetInnerHTML={tHtml('where.cta_text')}></p>
                     <Link to="/classes-escacs-adults-lleida" className="btn btn-primary mr-sm-3 mb-2">{t('where.cta_adults')}</Link>
-                    <a href="https://wa.me/34641915266" target="_blank" rel="noopener noreferrer" className="btn btn-outline-primary mb-2">
-                        <i className="fab fa-whatsapp mr-2" aria-hidden="true"></i>{t('adults.btn_whatsapp')}
-                    </a>
+                    <WhatsAppCta messageKey="wa.msg_where" className="btn btn-outline-primary mb-2" />
                 </div>
 
                 <h2 className="h3 font-weight-bold text-primary mb-4">{t('where.faq_title')}</h2>

@@ -3,6 +3,7 @@ import { useLanguage } from '../context/LanguageContext';
 import Accordion from '../components/Accordion';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import WhatsAppCta from '../components/WhatsAppCta';
 
 // Landing page for schools and parents' associations (AMPA) looking for chess
 // as an extracurricular activity in Lleida.
@@ -84,9 +85,7 @@ export default function SchoolsProgram() {
                     <a href={`mailto:escacspardinyes@gmail.com?subject=${MAIL_SUBJECT}`} className="btn btn-primary mr-sm-3 mb-2">
                         <i className="fa fa-envelope mr-2" aria-hidden="true"></i>{t('schools.btn_email')}
                     </a>
-                    <a href="https://wa.me/34641915266" target="_blank" rel="noopener noreferrer" className="btn btn-outline-primary mb-2">
-                        <i className="fab fa-whatsapp mr-2" aria-hidden="true"></i>{t('adults.btn_whatsapp')}
-                    </a>
+                    <WhatsAppCta messageKey="wa.msg_extra" className="btn btn-outline-primary mb-2" />
                 </div>
 
                 <div className="mb-5">

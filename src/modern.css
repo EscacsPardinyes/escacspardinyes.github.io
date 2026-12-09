@@ -700,7 +700,7 @@ article img { border-radius: var(--radius-md); }
 /* Header: keep links on one line and tighten spacing before the burger menu takes over (below 1200 px) */
 .nav-bar .nav-link { white-space: nowrap; }
 @media (min-width: 1200px) and (max-width: 1399.98px) {
-    .nav-bar > .navbar { padding-left: 16px; padding-right: 12px; }
+    .nav-bar > .navbar { padding-left: 16px; padding-right: 20px; }
     .navbar-brand span { font-size: 1.1rem !important; }
     .nav-bar .nav-link { padding: 8px 9px !important; font-size: 0.85rem; }
 }
@@ -1120,4 +1120,22 @@ hr.container { box-sizing: border-box; padding: 0; }
     .facts-table, .facts-table tbody, .facts-table tr, .facts-table th, .facts-table td { display: block; width: 100% !important; }
     .facts-table th { border-bottom: 0; padding-bottom: 0; }
     .facts-table td { border-top: 0; }
+}
+
+/* ---------- WhatsApp: etiqueta visible a l'escriptori ---------- */
+.whatsapp-label { display: none; font-size: 0.95rem; font-weight: 700; margin-left: 0.5rem; white-space: nowrap; }
+@media (min-width: 769px) {
+    .whatsapp-float { width: auto; padding: 0 1.2rem 0 1rem; }
+    .whatsapp-label { display: inline; }
+}
+
+/* Header: la lupa (i els botons d'icona) no queden enganxats a la vora de la píndola */
+@media (min-width: 1200px) {
+    .nav-bar > .navbar { padding-right: 20px; }
+    .nav-bar button.nav-link { padding-left: 12px !important; padding-right: 12px !important; }
+}
+
+/* Header a pantalla gran: la píndola creix amb el contingut (abans les icones sobresortien per la dreta) */
+@media (min-width: 1200px) {
+    .nav-bar > .navbar { width: fit-content; max-width: 100%; }
 }

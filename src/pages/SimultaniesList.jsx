@@ -2,6 +2,7 @@ import { Link } from '../components/LocalizedLink';
 import { useLanguage } from '../context/LanguageContext';
 import PageHeader from '../components/PageHeader';
 import SEO from '../components/SEO';
+import WhatsAppCta from '../components/WhatsAppCta';
 import { eventsConfig } from '../data/eventsConfig';
 
 export default function SimultaniesList() {
@@ -64,6 +65,9 @@ export default function SimultaniesList() {
                         </div>
                     ))}
                 </div>
+            </div>
+            <div className="container text-center my-5">
+                <WhatsAppCta messageKey="wa.msg_simul" />
             </div>
         </>
     );
